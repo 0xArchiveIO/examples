@@ -1,0 +1,784 @@
+{
+  "venue": "lighter",
+  "window": [
+    "2026-11-07 00:00 UTC",
+    "2026-12-06 00:00 UTC"
+  ],
+  "every_minutes": 60,
+  "requested_sample_windows": 2088,
+  "used_books_all_markets": 2084,
+  "markets": {
+    "BTC": {
+      "requested_minutes": 696,
+      "missing_minutes": 0,
+      "ambiguous_minutes": 0,
+      "capture_gap_books_excluded": 1,
+      "retained_checkpoints": 695,
+      "used_books": 695,
+      "invalid_or_one_sided_books": 0,
+      "malformed_books": 0,
+      "bid_levels": {
+        "p10": 1205.0,
+        "p50": 1426.0,
+        "p90": 1580.2,
+        "p99": 1749.06
+      },
+      "ask_levels": {
+        "p10": 1737.4,
+        "p50": 1999.0,
+        "p90": 2350.6,
+        "p99": 2883.18
+      },
+      "mid_usd": {
+        "p10": 57821.72,
+        "p50": 61415.7,
+        "p90": 74690.23000000001,
+        "p99": 76042.84300000001
+      },
+      "spread_bps": {
+        "p10": 0.01665741350439946,
+        "p50": 0.4475238767162186,
+        "p90": 0.7778027136719111,
+        "p99": 1.2604180752568208
+      },
+      "bands_bps": {
+        "10": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 3904234.6736916006,
+            "p50": 6630566.312105003,
+            "p90": 8236387.860169601,
+            "p99": 9236995.453348016
+          },
+          "ask_notional_usd": {
+            "p10": 3993595.343691999,
+            "p50": 6920705.016824001,
+            "p90": 8322695.2196277995,
+            "p99": 9415511.423225673
+          },
+          "two_sided_notional_usd": {
+            "p10": 8292345.995085198,
+            "p50": 13669694.977582999,
+            "p90": 16201592.2139606,
+            "p99": 17602613.475945678
+          }
+        },
+        "25": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 11207052.466581,
+            "p50": 16030894.962317992,
+            "p90": 18749595.796611797,
+            "p99": 20790344.207433116
+          },
+          "ask_notional_usd": {
+            "p10": 11187483.386299405,
+            "p50": 15856559.786879998,
+            "p90": 18643007.569833204,
+            "p99": 20692089.002733804
+          },
+          "two_sided_notional_usd": {
+            "p10": 23630735.141103,
+            "p50": 32177826.117755994,
+            "p90": 36086974.174459,
+            "p99": 38459962.67802533
+          }
+        },
+        "50": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 23091749.776764397,
+            "p50": 28927294.213849995,
+            "p90": 34274750.165504195,
+            "p99": 37700236.310275726
+          },
+          "ask_notional_usd": {
+            "p10": 23547217.4395854,
+            "p50": 28991285.559518006,
+            "p90": 34339812.44047079,
+            "p99": 37289677.24518878
+          },
+          "two_sided_notional_usd": {
+            "p10": 47315197.77265261,
+            "p50": 58472060.760148995,
+            "p90": 65923766.37798641,
+            "p99": 70917805.13948846
+          }
+        }
+      },
+      "lowest_depth_25bps_hour": {
+        "hours_utc": [
+          23
+        ],
+        "depth_25bps_usd_p50": 29237476.839435004
+      },
+      "utc_hour_profile": [
+        {
+          "hour_utc": 0,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32077373.383618,
+          "spread_bps_p50": 0.45926685700726405
+        },
+        {
+          "hour_utc": 1,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32028332.997867994,
+          "spread_bps_p50": 0.340432380071764
+        },
+        {
+          "hour_utc": 2,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32577497.56380999,
+          "spread_bps_p50": 0.4799404254592209
+        },
+        {
+          "hour_utc": 3,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 33270037.896290004,
+          "spread_bps_p50": 0.5023551591866249
+        },
+        {
+          "hour_utc": 4,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32728174.62264,
+          "spread_bps_p50": 0.5373731511484816
+        },
+        {
+          "hour_utc": 5,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 33512272.76902399,
+          "spread_bps_p50": 0.4342627914136868
+        },
+        {
+          "hour_utc": 6,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 33255028.628551006,
+          "spread_bps_p50": 0.47367147837869605
+        },
+        {
+          "hour_utc": 7,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 33216763.26447399,
+          "spread_bps_p50": 0.47739015144159674
+        },
+        {
+          "hour_utc": 8,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 30813831.819843996,
+          "spread_bps_p50": 0.3642432591321249
+        },
+        {
+          "hour_utc": 9,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 31403850.407793,
+          "spread_bps_p50": 0.45596761020592025
+        },
+        {
+          "hour_utc": 10,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32289897.490751006,
+          "spread_bps_p50": 0.4472323433013622
+        },
+        {
+          "hour_utc": 11,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32453909.431679994,
+          "spread_bps_p50": 0.46096140191831625
+        },
+        {
+          "hour_utc": 12,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32542170.169750996,
+          "spread_bps_p50": 0.4301826932140887
+        },
+        {
+          "hour_utc": 13,
+          "books_with_complete_25bps": 28,
+          "depth_25bps_usd_p50": 34128420.926410496,
+          "spread_bps_p50": 0.39816608228518247
+        },
+        {
+          "hour_utc": 14,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32743595.544221997,
+          "spread_bps_p50": 0.48178839853419475
+        },
+        {
+          "hour_utc": 15,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 29946845.852197006,
+          "spread_bps_p50": 0.42131484463318475
+        },
+        {
+          "hour_utc": 16,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 30652701.424814995,
+          "spread_bps_p50": 0.5245084781873461
+        },
+        {
+          "hour_utc": 17,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 31422421.433509,
+          "spread_bps_p50": 0.5768265041601839
+        },
+        {
+          "hour_utc": 18,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32626688.96570599,
+          "spread_bps_p50": 0.45356540203064416
+        },
+        {
+          "hour_utc": 19,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 31333838.100630008,
+          "spread_bps_p50": 0.4373253852245489
+        },
+        {
+          "hour_utc": 20,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 32486153.32132499,
+          "spread_bps_p50": 0.46211005613096817
+        },
+        {
+          "hour_utc": 21,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 31600211.042737,
+          "spread_bps_p50": 0.4197618271392811
+        },
+        {
+          "hour_utc": 22,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 31931181.188630994,
+          "spread_bps_p50": 0.3161540786195392
+        },
+        {
+          "hour_utc": 23,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 29237476.839435004,
+          "spread_bps_p50": 0.2579774432682118
+        }
+      ]
+    },
+    "ETH": {
+      "requested_minutes": 696,
+      "missing_minutes": 0,
+      "ambiguous_minutes": 1,
+      "capture_gap_books_excluded": 1,
+      "retained_checkpoints": 694,
+      "used_books": 694,
+      "invalid_or_one_sided_books": 0,
+      "malformed_books": 0,
+      "bid_levels": {
+        "p10": 576.6,
+        "p50": 686.0,
+        "p90": 816.7,
+        "p99": 879.1400000000001
+      },
+      "ask_levels": {
+        "p10": 747.3,
+        "p50": 898.0,
+        "p90": 984.0,
+        "p99": 1095.2800000000002
+      },
+      "mid_usd": {
+        "p10": 1615.6425,
+        "p50": 1725.7075,
+        "p90": 2122.1225000000004,
+        "p99": 2245.0368000000003
+      },
+      "spread_bps": {
+        "p10": 0.06029767123185716,
+        "p50": 0.5662191581392404,
+        "p90": 0.9564580900463497,
+        "p99": 1.5485767389713252
+      },
+      "bands_bps": {
+        "10": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 2651601.2746229996,
+            "p50": 4383299.065102002,
+            "p90": 5702687.462855999,
+            "p99": 6583598.569602389
+          },
+          "ask_notional_usd": {
+            "p10": 2629487.4833828993,
+            "p50": 4469451.289252,
+            "p90": 5766710.1690992,
+            "p99": 6799422.3345046155
+          },
+          "two_sided_notional_usd": {
+            "p10": 5444819.779334098,
+            "p50": 8977163.331759,
+            "p90": 11163033.298462102,
+            "p99": 12581821.765835026
+          }
+        },
+        "25": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 5811963.098517802,
+            "p50": 8865429.113815002,
+            "p90": 11314037.187993705,
+            "p99": 12826523.372275958
+          },
+          "ask_notional_usd": {
+            "p10": 5755478.3832272,
+            "p50": 8880178.3966435,
+            "p90": 11224901.2031736,
+            "p99": 13031025.680388918
+          },
+          "two_sided_notional_usd": {
+            "p10": 12037467.211768901,
+            "p50": 17760613.197552502,
+            "p90": 21867056.3033953,
+            "p99": 24122402.290326126
+          }
+        },
+        "50": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 11077593.5215621,
+            "p50": 15500519.6326155,
+            "p90": 19246243.230300505,
+            "p99": 22130448.924137965
+          },
+          "ask_notional_usd": {
+            "p10": 11082486.9431691,
+            "p50": 15243035.546917502,
+            "p90": 19460805.968963604,
+            "p99": 22235535.362585045
+          },
+          "two_sided_notional_usd": {
+            "p10": 22943606.544701695,
+            "p50": 31341774.102201495,
+            "p90": 37489785.0795435,
+            "p99": 40886212.77379617
+          }
+        }
+      },
+      "lowest_depth_25bps_hour": {
+        "hours_utc": [
+          23
+        ],
+        "depth_25bps_usd_p50": 16760872.741846
+      },
+      "utc_hour_profile": [
+        {
+          "hour_utc": 0,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17648548.034166,
+          "spread_bps_p50": 0.46805523051677533
+        },
+        {
+          "hour_utc": 1,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17253581.119034007,
+          "spread_bps_p50": 0.4661461368134672
+        },
+        {
+          "hour_utc": 2,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17047362.48191,
+          "spread_bps_p50": 0.49455576528338396
+        },
+        {
+          "hour_utc": 3,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 18354891.959830012,
+          "spread_bps_p50": 0.5341095725783288
+        },
+        {
+          "hour_utc": 4,
+          "books_with_complete_25bps": 28,
+          "depth_25bps_usd_p50": 18645454.8832165,
+          "spread_bps_p50": 0.4662991241463452
+        },
+        {
+          "hour_utc": 5,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17894775.798424,
+          "spread_bps_p50": 0.6103058464533038
+        },
+        {
+          "hour_utc": 6,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 18056839.601375006,
+          "spread_bps_p50": 0.552449561355802
+        },
+        {
+          "hour_utc": 7,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17918266.02761,
+          "spread_bps_p50": 0.60538184459793
+        },
+        {
+          "hour_utc": 8,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17300219.231305998,
+          "spread_bps_p50": 0.44929685042866985
+        },
+        {
+          "hour_utc": 9,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 18414758.860444,
+          "spread_bps_p50": 0.5807093628821131
+        },
+        {
+          "hour_utc": 10,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 18240896.974646,
+          "spread_bps_p50": 0.5937889674017958
+        },
+        {
+          "hour_utc": 11,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 18776443.389473,
+          "spread_bps_p50": 0.4863310577088168
+        },
+        {
+          "hour_utc": 12,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 18195152.328328997,
+          "spread_bps_p50": 0.5885260952478661
+        },
+        {
+          "hour_utc": 13,
+          "books_with_complete_25bps": 28,
+          "depth_25bps_usd_p50": 18806137.9220225,
+          "spread_bps_p50": 0.6504593696205223
+        },
+        {
+          "hour_utc": 14,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17281576.066983007,
+          "spread_bps_p50": 0.5496535655730322
+        },
+        {
+          "hour_utc": 15,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 16991587.139422994,
+          "spread_bps_p50": 0.6720204294218323
+        },
+        {
+          "hour_utc": 16,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 16990296.842828996,
+          "spread_bps_p50": 0.5905872208731776
+        },
+        {
+          "hour_utc": 17,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 16763972.363591999,
+          "spread_bps_p50": 0.6001140216649349
+        },
+        {
+          "hour_utc": 18,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17643979.817541998,
+          "spread_bps_p50": 0.5829766338485612
+        },
+        {
+          "hour_utc": 19,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 18037607.986406,
+          "spread_bps_p50": 0.6140695617994022
+        },
+        {
+          "hour_utc": 20,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17727667.07069,
+          "spread_bps_p50": 0.636239725339626
+        },
+        {
+          "hour_utc": 21,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17528490.172293004,
+          "spread_bps_p50": 0.4489499061690613
+        },
+        {
+          "hour_utc": 22,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 17857927.648231007,
+          "spread_bps_p50": 0.5427490238050816
+        },
+        {
+          "hour_utc": 23,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 16760872.741846,
+          "spread_bps_p50": 0.5693382865775269
+        }
+      ]
+    },
+    "SOL": {
+      "requested_minutes": 696,
+      "missing_minutes": 1,
+      "ambiguous_minutes": 0,
+      "capture_gap_books_excluded": 0,
+      "retained_checkpoints": 695,
+      "used_books": 695,
+      "invalid_or_one_sided_books": 0,
+      "malformed_books": 0,
+      "bid_levels": {
+        "p10": 352.0,
+        "p50": 426.0,
+        "p90": 506.0,
+        "p99": 528.1199999999999
+      },
+      "ask_levels": {
+        "p10": 625.0,
+        "p50": 686.0,
+        "p90": 732.6,
+        "p99": 796.1799999999998
+      },
+      "mid_usd": {
+        "p10": 67.7877,
+        "p50": 72.1195,
+        "p90": 86.3241,
+        "p99": 90.14869
+      },
+      "spread_bps": {
+        "p10": 0.13749314777568586,
+        "p50": 0.5422919971265152,
+        "p90": 0.9889984693615173,
+        "p99": 1.6667083507017444
+      },
+      "bands_bps": {
+        "10": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 495904.96913300006,
+            "p50": 930217.2035820003,
+            "p90": 1417296.5669036002,
+            "p99": 1978829.0067162595
+          },
+          "ask_notional_usd": {
+            "p10": 484499.1815856001,
+            "p50": 976855.2346970004,
+            "p90": 1449951.0893532,
+            "p99": 1838621.2558016598
+          },
+          "two_sided_notional_usd": {
+            "p10": 1045740.5220406002,
+            "p50": 1922472.3245370002,
+            "p90": 2712278.0696638003,
+            "p99": 3501441.626483099
+          }
+        },
+        "25": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 2232171.1404375997,
+            "p50": 2942838.736266999,
+            "p90": 3740127.6147398,
+            "p99": 4493765.124506299
+          },
+          "ask_notional_usd": {
+            "p10": 2136083.1709539997,
+            "p50": 2987554.4818199994,
+            "p90": 3719862.1317317993,
+            "p99": 4434432.275130617
+          },
+          "two_sided_notional_usd": {
+            "p10": 4560637.7199938,
+            "p50": 5962643.411308,
+            "p90": 7263671.6917862,
+            "p99": 8327072.337518877
+          }
+        },
+        "50": {
+          "incomplete_bid": 0,
+          "incomplete_ask": 0,
+          "incomplete_either_side": 0,
+          "bid_notional_usd": {
+            "p10": 4986144.6664174,
+            "p50": 6014379.9986390015,
+            "p90": 7136436.298254599,
+            "p99": 8594083.800977433
+          },
+          "ask_notional_usd": {
+            "p10": 4928602.27676,
+            "p50": 6000768.888791999,
+            "p90": 7278790.8378678,
+            "p99": 8351601.365959219
+          },
+          "two_sided_notional_usd": {
+            "p10": 9975290.647410799,
+            "p50": 12156640.972978,
+            "p90": 14108205.103758201,
+            "p99": 15842838.819040004
+          }
+        }
+      },
+      "lowest_depth_25bps_hour": {
+        "hours_utc": [
+          15
+        ],
+        "depth_25bps_usd_p50": 5155585.482799001
+      },
+      "utc_hour_profile": [
+        {
+          "hour_utc": 0,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6201694.671589,
+          "spread_bps_p50": 0.4104388275130983
+        },
+        {
+          "hour_utc": 1,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5936933.835955,
+          "spread_bps_p50": 0.35633474085599526
+        },
+        {
+          "hour_utc": 2,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5885812.257624002,
+          "spread_bps_p50": 0.28437771047439014
+        },
+        {
+          "hour_utc": 3,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6236139.622811001,
+          "spread_bps_p50": 0.5532840172840895
+        },
+        {
+          "hour_utc": 4,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6194154.755546001,
+          "spread_bps_p50": 0.17802939265231205
+        },
+        {
+          "hour_utc": 5,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6185937.22944,
+          "spread_bps_p50": 0.5498281786928767
+        },
+        {
+          "hour_utc": 6,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5997335.874367999,
+          "spread_bps_p50": 0.6699045386026398
+        },
+        {
+          "hour_utc": 7,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5835736.089303,
+          "spread_bps_p50": 0.5542837822118876
+        },
+        {
+          "hour_utc": 8,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6045784.239482999,
+          "spread_bps_p50": 0.4202710748432899
+        },
+        {
+          "hour_utc": 9,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6195965.045765999,
+          "spread_bps_p50": 0.46623850430744795
+        },
+        {
+          "hour_utc": 10,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6723734.772816,
+          "spread_bps_p50": 0.2718388539267583
+        },
+        {
+          "hour_utc": 11,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6131008.667855,
+          "spread_bps_p50": 0.621878945043992
+        },
+        {
+          "hour_utc": 12,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5954104.203975001,
+          "spread_bps_p50": 0.5636104887918851
+        },
+        {
+          "hour_utc": 13,
+          "books_with_complete_25bps": 28,
+          "depth_25bps_usd_p50": 5753525.372442,
+          "spread_bps_p50": 0.5734186248134838
+        },
+        {
+          "hour_utc": 14,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5961377.762944,
+          "spread_bps_p50": 0.5732383668445935
+        },
+        {
+          "hour_utc": 15,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5155585.482799001,
+          "spread_bps_p50": 0.40852176399699247
+        },
+        {
+          "hour_utc": 16,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5574068.710693,
+          "spread_bps_p50": 0.5620345651244454
+        },
+        {
+          "hour_utc": 17,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5877265.313012,
+          "spread_bps_p50": 0.5567231276712117
+        },
+        {
+          "hour_utc": 18,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6322985.656524,
+          "spread_bps_p50": 0.6081726237169629
+        },
+        {
+          "hour_utc": 19,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6011132.010333,
+          "spread_bps_p50": 0.4219438955267074
+        },
+        {
+          "hour_utc": 20,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 6118869.744200001,
+          "spread_bps_p50": 0.6947966677545496
+        },
+        {
+          "hour_utc": 21,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5940363.253805999,
+          "spread_bps_p50": 0.5777040884129503
+        },
+        {
+          "hour_utc": 22,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5750863.797087001,
+          "spread_bps_p50": 0.42633317937970133
+        },
+        {
+          "hour_utc": 23,
+          "books_with_complete_25bps": 29,
+          "depth_25bps_usd_p50": 5896342.745455999,
+          "spread_bps_p50": 0.6921293359002892
+        }
+      ]
+    }
+  },
+  "usage": "2,088 API pages, about 2,088 credits from an empty cache (0 fetched this run, 2,088 read from data/cache)"
+}

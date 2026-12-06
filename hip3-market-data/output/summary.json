@@ -1,0 +1,537 @@
+{
+  "window": [
+    "2026-11-07 00:00 UTC",
+    "2026-12-06 00:00 UTC"
+  ],
+  "deployer_prefixes": {
+    "xyz": "TradeXYZ",
+    "io": "Entropy",
+    "para": "Paragon",
+    "km": "Markets by Kinetiq",
+    "mkts": "Markets by Kinetiq",
+    "flx": "Felix",
+    "vntl": "Ventuals",
+    "hyna": "HyENA",
+    "cash": "Dreamcash",
+    "abcd": "ABCDEx"
+  },
+  "ranking": "Descending 1h traded candle quote_volume summed over window, explicit US equity/index/ETF ticker classification",
+  "units": "quote_volume is in each market's own quote asset; totals sum those values as served, with no currency conversion, and do not imply dollar comparability",
+  "session_volume_rule": "a session with no returned half-hour rows reports null volume and share; 0 means returned rows with zero volume",
+  "instruments_returned": 284,
+  "candidate_markets": 170,
+  "candidates_with_positive_quote_volume": 124,
+  "selected_markets": [
+    "xyz:XYZ100",
+    "xyz:NVDA",
+    "xyz:SP500",
+    "xyz:SOXL",
+    "xyz:SNDK",
+    "xyz:MU",
+    "xyz:SPCX",
+    "xyz:DRAM"
+  ],
+  "regular_hours": "Weekdays 09:30 to 16:00 America/New_York; holidays and early closes ignored",
+  "aggregate_regimes": {
+    "US regular hours": {
+      "quote_volume": 27163916079.272804,
+      "return_count": 960,
+      "volume_share_pct": 47.621088204054125,
+      "average_abs_hourly_return_pct": 0.9415353048436095
+    },
+    "Weekday off-hours": {
+      "quote_volume": 23308715865.409542,
+      "return_count": 2748,
+      "volume_share_pct": 40.862532887769795,
+      "average_abs_hourly_return_pct": 0.6753511663513759
+    },
+    "Weekend": {
+      "quote_volume": 6569147451.195167,
+      "return_count": 1688,
+      "volume_share_pct": 11.51637890817608,
+      "average_abs_hourly_return_pct": 0.3621318540840325
+    }
+  },
+  "total_session_quote_volume": 57041779395.87751,
+  "outside_regular_hours_share_pct": 52.378911795945875,
+  "weekend_moves": {
+    "market_weekend_pairs": 24,
+    "sat_open_to_sun_close": {
+      "average_signed_pct": 2.6149886900694894,
+      "average_abs_pct": 3.3453877146623587
+    },
+    "fri_1600_to_mon_0930": {
+      "average_signed_pct": 6.204332836441725,
+      "average_abs_pct": 9.305602321035623
+    },
+    "mon_0930_to_1030": {
+      "average_signed_pct": -0.5056716358546034,
+      "average_abs_pct": 1.4642222866112062
+    }
+  },
+  "weekend_move_definitions": {
+    "sat_open_to_sun_close": "Saturday 00:00 half-hour open to Sunday 23:30 half-hour close, New York time",
+    "fri_1600_to_mon_0930": "Friday 15:30 half-hour close (16:00 boundary) to Monday 09:30 half-hour open",
+    "mon_0930_to_1030": "Monday 09:30 half-hour open to Monday 10:00 half-hour close (10:30 boundary)",
+    "rule": "fixed clock times, not official cash prints; a pair counts only if all five half-hour bars traded"
+  },
+  "heatmap_peak_cells": [
+    {
+      "weekday": "Mon",
+      "hour_start_new_york": "09:00",
+      "quote_volume": 2700869958.6120853
+    }
+  ],
+  "heatmap_cells_tied_at_peak": 1,
+  "markets": {
+    "xyz:XYZ100": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US equity index or US-listed equity ETF/basket",
+      "ranking_hourly_quote_volume": 14218910003.3329,
+      "hourly_traded_candles": 696,
+      "hours_without_traded_candle": 0,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1392,
+      "half_hours_without_traded_candle": 0,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": 2.220446049250313e-14,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 6571866249.242101,
+          "volume_share_pct": 46.21919857219478,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 0.3627458285531678,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.07411966611414657
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 710,
+          "quote_volume": 5287285846.6165,
+          "volume_share_pct": 37.18488861225765,
+          "hourly_return_count": 344,
+          "average_abs_hourly_return_pct": 0.24756242577999069,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.11028776754468188
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 2359757907.4743,
+          "volume_share_pct": 16.595912815547567,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.14758386098135487,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 0.19019040588384822
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 1.2502084483108744,
+          "average_abs_pct": 1.2502084483108744
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 2.2652238416972987,
+          "average_abs_pct": 3.1149064041107803
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": -0.3579222223321484,
+          "average_abs_pct": 0.4024772292010481
+        }
+      }
+    },
+    "xyz:NVDA": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US-listed equity or ADR",
+      "ranking_hourly_quote_volume": 14017791947.106892,
+      "hourly_traded_candles": 696,
+      "hours_without_traded_candle": 0,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1392,
+      "half_hours_without_traded_candle": 0,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": 0.0,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 6388136753.28402,
+          "volume_share_pct": 45.57163337413107,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 0.7857947469730507,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.18588987634959062
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 710,
+          "quote_volume": 6355748640.11862,
+          "volume_share_pct": 45.34058333937801,
+          "hourly_return_count": 344,
+          "average_abs_hourly_return_pct": 0.6368660321596031,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.25968528133163254
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 1273906553.7042499,
+          "volume_share_pct": 9.087783286490918,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.354157265159508,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 0.649411049991896
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 1.8836382500349913,
+          "average_abs_pct": 1.8836382500349913
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 9.446315373921143,
+          "average_abs_pct": 12.218764494903565
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": 0.9343893174696009,
+          "average_abs_pct": 0.9343893174696009
+        }
+      }
+    },
+    "xyz:SP500": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US equity index or US-listed equity ETF/basket",
+      "ranking_hourly_quote_volume": 10301891273.2873,
+      "hourly_traded_candles": 696,
+      "hours_without_traded_candle": 0,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1392,
+      "half_hours_without_traded_candle": 0,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": 0.0,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 4869941425.9522,
+          "volume_share_pct": 47.2723046357508,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 0.24411019399712094,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.07360792370560507
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 710,
+          "quote_volume": 4176038398.9621,
+          "volume_share_pct": 40.53661884192591,
+          "hourly_return_count": 344,
+          "average_abs_hourly_return_pct": 0.14120715146130075,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.09006813250141375
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 1255911448.3730001,
+          "volume_share_pct": 12.191076522323293,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.10048640714177265,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 0.1243997980945021
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 0.8682857241576544,
+          "average_abs_pct": 0.8682857241576544
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 1.5348284006680943,
+          "average_abs_pct": 1.9263524344238094
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": -0.2435120800930668,
+          "average_abs_pct": 0.38755802799798067
+        }
+      }
+    },
+    "xyz:SOXL": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US equity index or US-listed equity ETF/basket",
+      "ranking_hourly_quote_volume": 6800519968.09347,
+      "hourly_traded_candles": 696,
+      "hours_without_traded_candle": 0,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1392,
+      "half_hours_without_traded_candle": 0,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": 0.0,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 3661137129.11936,
+          "volume_share_pct": 53.83613527048818,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 2.400067325988796,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.22614343102507975
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 710,
+          "quote_volume": 2650276961.65763,
+          "volume_share_pct": 38.97168119632236,
+          "hourly_return_count": 344,
+          "average_abs_hourly_return_pct": 1.6746620206127985,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.4106842956072219
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 489105877.31648,
+          "volume_share_pct": 7.192183533189464,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.790168890762417,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 1.6172906770405704
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 5.079369013073028,
+          "average_abs_pct": 7.379333711845855
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 13.591125997881386,
+          "average_abs_pct": 21.878153506971046
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": -1.7996320368830034,
+          "average_abs_pct": 1.7996320368830034
+        }
+      }
+    },
+    "xyz:SNDK": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US-listed equity or ADR",
+      "ranking_hourly_quote_volume": 3800331993.4245024,
+      "hourly_traded_candles": 693,
+      "hours_without_traded_candle": 3,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1385,
+      "half_hours_without_traded_candle": 7,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": -1.1102230246251565e-14,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 1995049119.6403053,
+          "volume_share_pct": 52.49670615862575,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 1.1920889822535101,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.12963614060658935
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 703,
+          "quote_volume": 1401583912.64918,
+          "volume_share_pct": 36.880565042061086,
+          "hourly_return_count": 340,
+          "average_abs_hourly_return_pct": 0.8972502812922863,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.33613844200352905
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 403698961.135017,
+          "volume_share_pct": 10.622728799313174,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.4693590548913648,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 0.9388827729104493
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 3.2786720989208313,
+          "average_abs_pct": 4.2960464369306814
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 8.134193120822239,
+          "average_abs_pct": 12.406741320694936
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": -3.6287050812070913,
+          "average_abs_pct": 3.6287050812070913
+        }
+      }
+    },
+    "xyz:MU": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US-listed equity or ADR",
+      "ranking_hourly_quote_volume": 3212012733.10425,
+      "hourly_traded_candles": 696,
+      "hours_without_traded_candle": 0,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1392,
+      "half_hours_without_traded_candle": 0,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": 2.220446049250313e-14,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 1501341761.31012,
+          "volume_share_pct": 46.74146356384921,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 1.0611046523101508,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.13257426793665064
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 710,
+          "quote_volume": 1360791781.00161,
+          "volume_share_pct": 42.365703192168624,
+          "hourly_return_count": 344,
+          "average_abs_hourly_return_pct": 0.7240088323093672,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.24064698058748557
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 349879190.79252,
+          "volume_share_pct": 10.892833243982167,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.41661341095919713,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 0.7798532355650314
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 3.093440511129767,
+          "average_abs_pct": 3.9767212682275486
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 5.040073350366718,
+          "average_abs_pct": 8.729794352669588
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": 0.8387047976546361,
+          "average_abs_pct": 2.039473289489413
+        }
+      }
+    },
+    "xyz:SPCX": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US-listed equity or ADR",
+      "ranking_hourly_quote_volume": 2411964821.6513,
+      "hourly_traded_candles": 696,
+      "hours_without_traded_candle": 0,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1392,
+      "half_hours_without_traded_candle": 0,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": 0.0,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 1281421647.7448,
+          "volume_share_pct": 53.12770883894991,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 0.6581811018919784,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.06776011508897732
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 710,
+          "quote_volume": 924337072.8600999,
+          "volume_share_pct": 38.3229914699698,
+          "hourly_return_count": 344,
+          "average_abs_hourly_return_pct": 0.4147116783369711,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.12786857460987575
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 206206101.04639998,
+          "volume_share_pct": 8.549299691080297,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.21787080259440747,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 0.3453701172769833
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 2.1271123088912955,
+          "average_abs_pct": 2.1271123088912955
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 2.6629607539077136,
+          "average_abs_pct": 3.557110035182428
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": 0.5045429197818733,
+          "average_abs_pct": 1.795358077857297
+        }
+      }
+    },
+    "xyz:DRAM": {
+      "deployer": "TradeXYZ",
+      "name_classification": "US equity index or US-listed equity ETF/basket",
+      "ranking_hourly_quote_volume": 2278356655.8768997,
+      "hourly_traded_candles": 696,
+      "hours_without_traded_candle": 0,
+      "hourly_zero_trade_candles_returned": 0,
+      "half_hour_traded_candles": 1392,
+      "half_hours_without_traded_candle": 0,
+      "hourly_funding_buckets": 696,
+      "session_minus_ranking_volume_pct": 2.220446049250313e-14,
+      "regimes": {
+        "US regular hours": {
+          "half_hour_rows_returned": 260,
+          "quote_volume": 895021992.9799,
+          "volume_share_pct": 39.283664858670754,
+          "hourly_return_count": 120,
+          "average_abs_hourly_return_pct": 0.8281896067811007,
+          "hourly_funding_count": 120,
+          "average_abs_funding_bps": 0.1175007131616246
+        },
+        "Weekday off-hours": {
+          "half_hour_rows_returned": 710,
+          "quote_volume": 1152653251.5438,
+          "volume_share_pct": 50.59143170453985,
+          "hourly_return_count": 344,
+          "average_abs_hourly_return_pct": 0.6691211311254448,
+          "hourly_funding_count": 365,
+          "average_abs_funding_bps": 0.20489623247162028
+        },
+        "Weekend": {
+          "half_hour_rows_returned": 422,
+          "quote_volume": 230681411.3532,
+          "volume_share_pct": 10.124903436789387,
+          "hourly_return_count": 211,
+          "average_abs_hourly_return_pct": 0.40081514018223785,
+          "hourly_funding_count": 211,
+          "average_abs_funding_bps": 0.7412871015958841
+        }
+      },
+      "weekend_moves": {
+        "market_weekend_pairs": 3,
+        "sat_open_to_sun_close": {
+          "average_signed_pct": 3.339183166037474,
+          "average_abs_pct": 4.98175556889997
+        },
+        "fri_1600_to_mon_0930": {
+          "average_signed_pct": 6.959941852269203,
+          "average_abs_pct": 10.612996019328834
+        },
+        "mon_0930_to_1030": {
+          "average_signed_pct": -0.2932387012276272,
+          "average_abs_pct": 0.7261852327842155
+        }
+      }
+    }
+  },
+  "usage": "187 API pages, about 187 credits from an empty cache (0 fetched this run, 187 read from data/cache)"
+}

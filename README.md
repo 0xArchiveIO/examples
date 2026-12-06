@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Sixteen projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
 <img alt="python: 3.10+" src="https://img.shields.io/badge/python-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
@@ -11,7 +11,7 @@
 
 </div>
 
-Nine working projects that turn Hyperliquid and Lighter data into analysis: five notebooks and four command-line scripts. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The sixteen projects include five notebooks and eleven command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -35,10 +35,19 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [HIP-3 Asset Dashboard](hip3-asset-dashboard/) | Funding, open interest, trades | Hyperliquid HIP-3 | Any tier; Free covers the most recent 30 days | Dashboard for builder-perp price, flow, and derivatives context |
 | [Lighter Live Stream](lighter-live-stream/) | Live order books and trades over WebSocket | Lighter | Live: Free for an account's first 30 days, then Build; each live message is metered | Top-of-book, spread, depth, and taker-flow views from a short live capture |
 | [Webhook Dashboard](webhook-dashboard/) | Webhook deliveries: liquidations, venue health, watched wallets | Hyperliquid and Lighter | Build or higher (webhook delivery starts on Build) | Live dashboard fed by signed webhook deliveries |
-| [Candles to CSV](hyperliquid-candles-to-csv/) | OHLCV candles, 1m to 1w | Hyperliquid, HIP-3 and Lighter | Any tier; Free covers the most recent 30 days | Every candle in a window as CSV |
+| [Candles to CSV](hyperliquid-candles-to-csv/) | OHLCV candles, 1m to 1w | Hyperliquid, HIP-3 and Lighter | Any tier; Free covers the most recent 30 days | Candle CSV and chart for the selected window; for 1m candles, a list of minutes with no candle |
 | [Lighter Trades History](lighter-trades-history/) | Trades | Lighter and Lighter on Robinhood Chain | Any tier; Free covers the most recent 30 days | Every trade as CSV, taker buy and sell volume, VWAP |
 | [L4 Book at a Chosen Time](l4-book-at-a-chosen-time/) | L4 orders with wallets | Hyperliquid and HIP-3 | Any tier; Free covers the most recent 30 days | The order book at a moment, by price level and by wallet |
 | [WebSocket Live and Replay](websocket-live-and-replay/) | Live trades and replay | Hyperliquid and Lighter | Live: Free for an account's first 30 days, then Build. Replay: Free for the most recent 30 days | A live stream or a replayed window on one socket |
+| [Funding Rate History](hyperliquid-funding-rate-history/) | Funding rates and open interest | Hyperliquid | Any tier; Free covers the most recent 30 days | Average funding ranked across 25 perps, a daily heatmap, BTC funding against open interest |
+| [Funding Spreads, Hyperliquid vs Lighter](hyperliquid-lighter-funding-arbitrage/) | Hourly funding on both venues | Hyperliquid and Lighter | Any tier; Free covers the most recent 30 days | Hourly funding-rate spread for each matched market and modeled carry after fees |
+| [Lighter Order Book History](lighter-order-book-history/) | Historical L2 books | Lighter | Any tier; Free covers the most recent 30 days | Depth within 10, 25 and 50 bps of mid and quoted spread, by UTC hour |
+| [L4 Wallet Concentration](hyperliquid-l4-order-book/) | L4 orders with wallets | Hyperliquid | Any tier; Free covers the most recent 30 days | Share of near-mid size from the ten largest wallets, snapshot by snapshot |
+| [Liquidation Data and Cascades](hyperliquid-liquidation-data/) | Liquidation fills and candles | Hyperliquid | Any tier; Free covers the most recent 30 days | Daily long and short liquidation notional, cascades and the price move around them |
+| [HIP-3 Trading Hours](hip3-market-data/) | HIP-3 candles | Hyperliquid HIP-3 | Any tier; Free covers the most recent 30 days | Volume by hour of week and weekend moves for stock and index perps |
+| [HIP-4 Outcome Prices](hip4-outcome-prices/) | Outcome candles and settlements | Hyperliquid HIP-4 | Any tier; Free covers the most recent 30 days | How well outcome prices predicted settlement, as Brier scores and a calibration chart |
+
+To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
 
 ## Liquidation Heatmap
 

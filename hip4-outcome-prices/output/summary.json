@@ -1,0 +1,306 @@
+{
+  "window": [
+    "2026-11-07 00:00 UTC",
+    "2026-12-06 00:00 UTC"
+  ],
+  "settled_registry_outcomes_all_time": 61007,
+  "instrument_sides_all_time": 122604,
+  "dated_settled_outcomes_in_window": 18575,
+  "settled_flag_with_no_payout_timestamp_and_last_seen_in_window": 14255,
+  "excluded_dated_outcomes": {
+    "one_dated_side": 20
+  },
+  "eligible_binary_outcomes": 18555,
+  "eligible_by_outcome_class": {
+    "unclassified": 18439,
+    "priceBinary": 116
+  },
+  "discovery_pages": 185,
+  "request_budget_credits": 2500,
+  "estimated_credits_for_full_eligible_window": 37295,
+  "sample_limited_by_credit_budget": true,
+  "outcomes_queried": 1157,
+  "outcomes_with_closed_traded_candle": 391,
+  "sides_with_closed_traded_candle": 665,
+  "sides_with_traded_bucket_starting_before_settlement": 1912,
+  "traded_rule": "a side counts as traded only if an hourly candle with trade_count > 0 starting in the window had fully closed by settlement",
+  "traded_sample_by_outcome_class": {
+    "unclassified": 385,
+    "priceBinary": 6
+  },
+  "path_example_count": 8,
+  "settlements_by_day_utc": {
+    "2026-11-07": 418,
+    "2026-11-08": 457,
+    "2026-11-09": 427,
+    "2026-11-10": 534,
+    "2026-11-11": 596,
+    "2026-11-12": 477,
+    "2026-11-13": 533,
+    "2026-11-14": 459,
+    "2026-11-15": 383,
+    "2026-11-16": 410,
+    "2026-11-17": 587,
+    "2026-11-18": 630,
+    "2026-11-19": 633,
+    "2026-11-20": 683,
+    "2026-11-21": 755,
+    "2026-11-22": 630,
+    "2026-11-23": 677,
+    "2026-11-24": 726,
+    "2026-11-25": 678,
+    "2026-11-26": 748,
+    "2026-11-27": 777,
+    "2026-11-28": 926,
+    "2026-11-29": 890,
+    "2026-11-30": 825,
+    "2026-12-01": 852,
+    "2026-12-02": 817,
+    "2026-12-03": 667,
+    "2026-12-04": 704,
+    "2026-12-05": 676
+  },
+  "calibration_by_horizon": {
+    "24h": {
+      "count": 104,
+      "brier_score": 0.1631677172880342,
+      "median_hours_since_candle_end": 0.7259602777777778,
+      "p90_hours_since_candle_end": 38.007446944444446,
+      "buckets": [
+        {
+          "p_min": 0.0,
+          "p_max": 0.1,
+          "count": 6,
+          "mean_implied_probability": 0.05238166666666667,
+          "realized_frequency": 0.0
+        },
+        {
+          "p_min": 0.1,
+          "p_max": 0.2,
+          "count": 7,
+          "mean_implied_probability": 0.1388414285714286,
+          "realized_frequency": 0.0
+        },
+        {
+          "p_min": 0.2,
+          "p_max": 0.3,
+          "count": 15,
+          "mean_implied_probability": 0.24429333333333336,
+          "realized_frequency": 0.26666666666666666
+        },
+        {
+          "p_min": 0.3,
+          "p_max": 0.4,
+          "count": 13,
+          "mean_implied_probability": 0.3459225630769231,
+          "realized_frequency": 0.3076923076923077
+        },
+        {
+          "p_min": 0.4,
+          "p_max": 0.5,
+          "count": 8,
+          "mean_implied_probability": 0.4681775,
+          "realized_frequency": 0.25
+        },
+        {
+          "p_min": 0.5,
+          "p_max": 0.6,
+          "count": 19,
+          "mean_implied_probability": 0.5073510526315789,
+          "realized_frequency": 0.47368421052631576
+        },
+        {
+          "p_min": 0.6,
+          "p_max": 0.7,
+          "count": 8,
+          "mean_implied_probability": 0.63687375,
+          "realized_frequency": 0.625
+        },
+        {
+          "p_min": 0.7,
+          "p_max": 0.8,
+          "count": 11,
+          "mean_implied_probability": 0.7586954545454545,
+          "realized_frequency": 0.7272727272727273
+        },
+        {
+          "p_min": 0.8,
+          "p_max": 0.9,
+          "count": 8,
+          "mean_implied_probability": 0.8601624999999999,
+          "realized_frequency": 1.0
+        },
+        {
+          "p_min": 0.9,
+          "p_max": 1.0,
+          "count": 9,
+          "mean_implied_probability": 0.9766522222222223,
+          "realized_frequency": 1.0
+        }
+      ]
+    },
+    "6h": {
+      "count": 195,
+      "brier_score": 0.18665354858472935,
+      "median_hours_since_candle_end": 0.6885172222222222,
+      "p90_hours_since_candle_end": 11.203388055555543,
+      "buckets": [
+        {
+          "p_min": 0.0,
+          "p_max": 0.1,
+          "count": 14,
+          "mean_implied_probability": 0.044113571428571426,
+          "realized_frequency": 0.0
+        },
+        {
+          "p_min": 0.1,
+          "p_max": 0.2,
+          "count": 11,
+          "mean_implied_probability": 0.1562709090909091,
+          "realized_frequency": 0.18181818181818182
+        },
+        {
+          "p_min": 0.2,
+          "p_max": 0.3,
+          "count": 21,
+          "mean_implied_probability": 0.24927285714285713,
+          "realized_frequency": 0.2857142857142857
+        },
+        {
+          "p_min": 0.3,
+          "p_max": 0.4,
+          "count": 13,
+          "mean_implied_probability": 0.33968794692307686,
+          "realized_frequency": 0.07692307692307693
+        },
+        {
+          "p_min": 0.4,
+          "p_max": 0.5,
+          "count": 10,
+          "mean_implied_probability": 0.443994,
+          "realized_frequency": 0.3
+        },
+        {
+          "p_min": 0.5,
+          "p_max": 0.6,
+          "count": 69,
+          "mean_implied_probability": 0.5066773913043477,
+          "realized_frequency": 0.5652173913043478
+        },
+        {
+          "p_min": 0.6,
+          "p_max": 0.7,
+          "count": 10,
+          "mean_implied_probability": 0.6474230000000001,
+          "realized_frequency": 0.6
+        },
+        {
+          "p_min": 0.7,
+          "p_max": 0.8,
+          "count": 12,
+          "mean_implied_probability": 0.7530466666666666,
+          "realized_frequency": 0.6666666666666666
+        },
+        {
+          "p_min": 0.8,
+          "p_max": 0.9,
+          "count": 18,
+          "mean_implied_probability": 0.8429205555555555,
+          "realized_frequency": 0.8333333333333334
+        },
+        {
+          "p_min": 0.9,
+          "p_max": 1.0,
+          "count": 17,
+          "mean_implied_probability": 0.9883711764705881,
+          "realized_frequency": 0.8823529411764706
+        }
+      ]
+    },
+    "1h": {
+      "count": 207,
+      "brier_score": 0.13994458805899088,
+      "median_hours_since_candle_end": 0.9486530555555556,
+      "p90_hours_since_candle_end": 8.783473166666688,
+      "buckets": [
+        {
+          "p_min": 0.0,
+          "p_max": 0.1,
+          "count": 25,
+          "mean_implied_probability": 0.041393200000000005,
+          "realized_frequency": 0.04
+        },
+        {
+          "p_min": 0.1,
+          "p_max": 0.2,
+          "count": 11,
+          "mean_implied_probability": 0.1309509090909091,
+          "realized_frequency": 0.09090909090909091
+        },
+        {
+          "p_min": 0.2,
+          "p_max": 0.3,
+          "count": 19,
+          "mean_implied_probability": 0.2545173684210526,
+          "realized_frequency": 0.15789473684210525
+        },
+        {
+          "p_min": 0.3,
+          "p_max": 0.4,
+          "count": 10,
+          "mean_implied_probability": 0.341491664,
+          "realized_frequency": 0.1
+        },
+        {
+          "p_min": 0.4,
+          "p_max": 0.5,
+          "count": 7,
+          "mean_implied_probability": 0.4529671428571428,
+          "realized_frequency": 0.0
+        },
+        {
+          "p_min": 0.5,
+          "p_max": 0.6,
+          "count": 62,
+          "mean_implied_probability": 0.5059241935483871,
+          "realized_frequency": 0.5161290322580645
+        },
+        {
+          "p_min": 0.6,
+          "p_max": 0.7,
+          "count": 4,
+          "mean_implied_probability": 0.6459550000000001,
+          "realized_frequency": 0.75
+        },
+        {
+          "p_min": 0.7,
+          "p_max": 0.8,
+          "count": 16,
+          "mean_implied_probability": 0.74814375,
+          "realized_frequency": 0.75
+        },
+        {
+          "p_min": 0.8,
+          "p_max": 0.9,
+          "count": 18,
+          "mean_implied_probability": 0.8517327777777779,
+          "realized_frequency": 0.8888888888888888
+        },
+        {
+          "p_min": 0.9,
+          "p_max": 1.0,
+          "count": 35,
+          "mean_implied_probability": 0.9764342857142858,
+          "realized_frequency": 0.9714285714285714
+        }
+      ]
+    }
+  },
+  "matched_horizon_sides": 104,
+  "matched_horizon_brier": {
+    "24h": 0.1631677172880342,
+    "6h": 0.1965644782869658,
+    "1h": 0.12286580749754274
+  },
+  "usage": "2,499 API pages, about 2,499 credits from an empty cache (0 fetched this run, 2,499 read from data/cache)"
+}
