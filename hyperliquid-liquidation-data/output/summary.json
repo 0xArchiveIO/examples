@@ -1,0 +1,709 @@
+{
+  "window": [
+    "2026-11-07 00:00 UTC",
+    "2026-12-06 00:00 UTC"
+  ],
+  "gap_seconds": 60,
+  "threshold_method": "per_coin_p99_all_utc_minutes",
+  "fill_count": 495896,
+  "notional_usd": 4590887379.985451,
+  "notional_by_position_usd": {
+    "long": 3726228931.6764703,
+    "short": 864658448.3089811,
+    "unclassified": 0.0
+  },
+  "long_share_of_notional_pct": 81.16576651218745,
+  "nonzero_hash_victim_groups_with_multiple_trade_ids": 30235,
+  "rows_without_valid_hash_or_user": 26,
+  "cascade_count": 1272,
+  "largest_utc_day_all_selected_markets": {
+    "markets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "HYPE"
+    ],
+    "date": "2026-12-04",
+    "long": 756818092.820735,
+    "short": 67421205.13632801,
+    "unclassified": 0.0,
+    "total": 824239297.957063
+  },
+  "daily_notional_usd_all_selected_markets": [
+    {
+      "date": "2026-11-07",
+      "long": 581326.50079,
+      "short": 102667.41750000001,
+      "unclassified": 0.0,
+      "total": 683993.91829
+    },
+    {
+      "date": "2026-11-08",
+      "long": 299587512.231259,
+      "short": 3364718.6597700003,
+      "unclassified": 0.0,
+      "total": 302952230.891029
+    },
+    {
+      "date": "2026-11-09",
+      "long": 13219613.77308,
+      "short": 5312949.97393,
+      "unclassified": 0.0,
+      "total": 18532563.74701
+    },
+    {
+      "date": "2026-11-10",
+      "long": 127686387.303782,
+      "short": 5320391.66368,
+      "unclassified": 0.0,
+      "total": 133006778.967462
+    },
+    {
+      "date": "2026-11-11",
+      "long": 5355261.282699999,
+      "short": 15062785.588900002,
+      "unclassified": 0.0,
+      "total": 20418046.871600002
+    },
+    {
+      "date": "2026-11-12",
+      "long": 158328015.51915002,
+      "short": 103611.58218000001,
+      "unclassified": 0.0,
+      "total": 158431627.10133
+    },
+    {
+      "date": "2026-11-13",
+      "long": 273662484.99114996,
+      "short": 9051955.10034,
+      "unclassified": 0.0,
+      "total": 282714440.09149
+    },
+    {
+      "date": "2026-11-14",
+      "long": 389538854.93323,
+      "short": 12058263.31341,
+      "unclassified": 0.0,
+      "total": 401597118.24663997
+    },
+    {
+      "date": "2026-11-15",
+      "long": 55903107.44692999,
+      "short": 96068768.60012,
+      "unclassified": 0.0,
+      "total": 151971876.04705
+    },
+    {
+      "date": "2026-11-16",
+      "long": 11650986.501890002,
+      "short": 23302369.54383,
+      "unclassified": 0.0,
+      "total": 34953356.04572
+    },
+    {
+      "date": "2026-11-17",
+      "long": 37395858.913329996,
+      "short": 23188071.940320004,
+      "unclassified": 0.0,
+      "total": 60583930.85365
+    },
+    {
+      "date": "2026-11-18",
+      "long": 69956234.55467,
+      "short": 8346841.592139999,
+      "unclassified": 0.0,
+      "total": 78303076.14681001
+    },
+    {
+      "date": "2026-11-19",
+      "long": 53369900.42678,
+      "short": 8869948.660169998,
+      "unclassified": 0.0,
+      "total": 62239849.08695
+    },
+    {
+      "date": "2026-11-20",
+      "long": 261587954.83149996,
+      "short": 14503956.43688,
+      "unclassified": 0.0,
+      "total": 276091911.26838
+    },
+    {
+      "date": "2026-11-21",
+      "long": 178722527.32092002,
+      "short": 76271496.78614,
+      "unclassified": 0.0,
+      "total": 254994024.10706002
+    },
+    {
+      "date": "2026-11-22",
+      "long": 9035533.46371,
+      "short": 32177316.0744,
+      "unclassified": 0.0,
+      "total": 41212849.53811
+    },
+    {
+      "date": "2026-11-23",
+      "long": 23156908.97937,
+      "short": 85701626.85586,
+      "unclassified": 0.0,
+      "total": 108858535.83523
+    },
+    {
+      "date": "2026-11-24",
+      "long": 37174072.76685,
+      "short": 3181664.58396,
+      "unclassified": 0.0,
+      "total": 40355737.35081
+    },
+    {
+      "date": "2026-11-25",
+      "long": 49043821.22499,
+      "short": 38446304.70266,
+      "unclassified": 0.0,
+      "total": 87490125.92765
+    },
+    {
+      "date": "2026-11-26",
+      "long": 5328109.8520599995,
+      "short": 29643972.7366,
+      "unclassified": 0.0,
+      "total": 34972082.58866
+    },
+    {
+      "date": "2026-11-27",
+      "long": 43083570.10784,
+      "short": 16796500.13918,
+      "unclassified": 0.0,
+      "total": 59880070.247020006
+    },
+    {
+      "date": "2026-11-28",
+      "long": 7742370.84057,
+      "short": 96859.01011999999,
+      "unclassified": 0.0,
+      "total": 7839229.85069
+    },
+    {
+      "date": "2026-11-29",
+      "long": 28011482.68411,
+      "short": 23401952.216457,
+      "unclassified": 0.0,
+      "total": 51413434.900566995
+    },
+    {
+      "date": "2026-11-30",
+      "long": 16901578.11124,
+      "short": 11505321.934239998,
+      "unclassified": 0.0,
+      "total": 28406900.045479998
+    },
+    {
+      "date": "2026-12-01",
+      "long": 9919979.614990002,
+      "short": 31771115.60472,
+      "unclassified": 0.0,
+      "total": 41691095.21971
+    },
+    {
+      "date": "2026-12-02",
+      "long": 11090340.62352,
+      "short": 23387316.743160002,
+      "unclassified": 0.0,
+      "total": 34477657.36668
+    },
+    {
+      "date": "2026-12-03",
+      "long": 569432001.068191,
+      "short": 102626538.52116999,
+      "unclassified": 0.0,
+      "total": 672058539.5893611
+    },
+    {
+      "date": "2026-12-04",
+      "long": 756818092.820735,
+      "short": 67421205.13632801,
+      "unclassified": 0.0,
+      "total": 824239297.957063
+    },
+    {
+      "date": "2026-12-05",
+      "long": 222945042.987133,
+      "short": 97571957.190816,
+      "unclassified": 0.0,
+      "total": 320517000.177949
+    }
+  ],
+  "markets": {
+    "BTC": {
+      "fill_count": 331322,
+      "rows_returned": 331322,
+      "rows_outside_window": 0,
+      "exact_duplicate_rows_dropped": 0,
+      "trade_ids_on_multiple_rows": 0,
+      "notional_usd": 3467609061.5678406,
+      "notional_by_position_usd": {
+        "long": 2687936318.86668,
+        "short": 779672742.701161,
+        "unclassified": 0.0
+      },
+      "side_direction_counts": [
+        {
+          "side": "A",
+          "direction": "Close Long",
+          "count": 244970
+        },
+        {
+          "side": "B",
+          "direction": "Close Short",
+          "count": 86102
+        },
+        {
+          "side": "A",
+          "direction": "Liquidated Isolated Long",
+          "count": 157
+        },
+        {
+          "side": "A",
+          "direction": "Liquidated Cross Long",
+          "count": 72
+        },
+        {
+          "side": "B",
+          "direction": "Liquidated Isolated Short",
+          "count": 20
+        },
+        {
+          "side": "B",
+          "direction": "Liquidated Cross Short",
+          "count": 1
+        }
+      ],
+      "rows_without_valid_hash_or_user": 12,
+      "nonzero_hash_victim_groups_with_multiple_trade_ids": 19570,
+      "max_distinct_trade_ids_per_nonzero_hash_and_victim": 930,
+      "days_without_reported_fills": 0,
+      "missing_1m_candles": 15,
+      "first_close_usd": 75835.0,
+      "last_close_usd": 43095.0,
+      "cascade_threshold_usd": 1548937.774375891,
+      "cascade_count": 352,
+      "missing_follow_through": {
+        "15m": 0,
+        "60m": 0
+      }
+    },
+    "ETH": {
+      "fill_count": 64077,
+      "rows_returned": 64077,
+      "rows_outside_window": 0,
+      "exact_duplicate_rows_dropped": 0,
+      "trade_ids_on_multiple_rows": 0,
+      "notional_usd": 769630949.3800809,
+      "notional_by_position_usd": {
+        "long": 714487099.789551,
+        "short": 55143849.59053,
+        "unclassified": 0.0
+      },
+      "side_direction_counts": [
+        {
+          "side": "A",
+          "direction": "Close Long",
+          "count": 54427
+        },
+        {
+          "side": "B",
+          "direction": "Close Short",
+          "count": 9407
+        },
+        {
+          "side": "A",
+          "direction": "Liquidated Isolated Long",
+          "count": 181
+        },
+        {
+          "side": "A",
+          "direction": "Liquidated Cross Long",
+          "count": 62
+        }
+      ],
+      "rows_without_valid_hash_or_user": 6,
+      "nonzero_hash_victim_groups_with_multiple_trade_ids": 3891,
+      "max_distinct_trade_ids_per_nonzero_hash_and_victim": 941,
+      "days_without_reported_fills": 0,
+      "missing_1m_candles": 15,
+      "first_close_usd": 2238.5,
+      "last_close_usd": 1329.2,
+      "cascade_threshold_usd": 82053.76679939988,
+      "cascade_count": 306,
+      "missing_follow_through": {
+        "15m": 0,
+        "60m": 0
+      }
+    },
+    "SOL": {
+      "fill_count": 45072,
+      "rows_returned": 45072,
+      "rows_outside_window": 0,
+      "exact_duplicate_rows_dropped": 0,
+      "trade_ids_on_multiple_rows": 0,
+      "notional_usd": 172140767.69014198,
+      "notional_by_position_usd": {
+        "long": 153717252.611882,
+        "short": 18423515.07826,
+        "unclassified": 0.0
+      },
+      "side_direction_counts": [
+        {
+          "side": "A",
+          "direction": "Close Long",
+          "count": 37528
+        },
+        {
+          "side": "B",
+          "direction": "Close Short",
+          "count": 7529
+        },
+        {
+          "side": "A",
+          "direction": "Liquidated Cross Long",
+          "count": 9
+        },
+        {
+          "side": "A",
+          "direction": "Liquidated Isolated Long",
+          "count": 6
+        }
+      ],
+      "rows_without_valid_hash_or_user": 3,
+      "nonzero_hash_victim_groups_with_multiple_trade_ids": 3589,
+      "max_distinct_trade_ids_per_nonzero_hash_and_victim": 434,
+      "days_without_reported_fills": 0,
+      "missing_1m_candles": 17,
+      "first_close_usd": 90.125,
+      "last_close_usd": 56.612,
+      "cascade_threshold_usd": 43577.15552909793,
+      "cascade_count": 319,
+      "missing_follow_through": {
+        "15m": 0,
+        "60m": 0
+      }
+    },
+    "HYPE": {
+      "fill_count": 55425,
+      "rows_returned": 55425,
+      "rows_outside_window": 0,
+      "exact_duplicate_rows_dropped": 0,
+      "trade_ids_on_multiple_rows": 0,
+      "notional_usd": 181506601.34738702,
+      "notional_by_position_usd": {
+        "long": 170088260.408357,
+        "short": 11418340.939030001,
+        "unclassified": 0.0
+      },
+      "side_direction_counts": [
+        {
+          "side": "A",
+          "direction": "Close Long",
+          "count": 49956
+        },
+        {
+          "side": "B",
+          "direction": "Close Short",
+          "count": 5468
+        },
+        {
+          "side": "A",
+          "direction": "Liquidated Cross Long",
+          "count": 1
+        }
+      ],
+      "rows_without_valid_hash_or_user": 5,
+      "nonzero_hash_victim_groups_with_multiple_trade_ids": 3185,
+      "max_distinct_trade_ids_per_nonzero_hash_and_victim": 528,
+      "days_without_reported_fills": 0,
+      "missing_1m_candles": 18,
+      "first_close_usd": 78.536,
+      "last_close_usd": 58.846,
+      "cascade_threshold_usd": 30626.365550397983,
+      "cascade_count": 295,
+      "missing_follow_through": {
+        "15m": 0,
+        "60m": 0
+      }
+    }
+  },
+  "top_cascades": [
+    {
+      "coin": "BTC",
+      "start": "2026-12-04T22:45:12.328000+00:00",
+      "end": "2026-12-04T22:50:05.356000+00:00",
+      "duration_seconds": 293.028,
+      "fill_count": 9787,
+      "notional_usd": 176444895.904696,
+      "notional_share": {
+        "long": 0.9833181751057858,
+        "short": 0.016681824894214253,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 47311.0,
+      "last_fill_price": 46175.0,
+      "move_pct": -2.40113292891716,
+      "follow_through": {
+        "15m": {
+          "close_usd": 45495.0,
+          "move_from_end_pct": -1.4726583649160796
+        },
+        "60m": {
+          "close_usd": 45400.0,
+          "move_from_end_pct": -1.678397401191123
+        }
+      }
+    },
+    {
+      "coin": "ETH",
+      "start": "2026-11-08T21:54:11.017000+00:00",
+      "end": "2026-11-08T21:56:04.617000+00:00",
+      "duration_seconds": 113.6,
+      "fill_count": 5269,
+      "notional_usd": 168416159.932769,
+      "notional_share": {
+        "long": 0.9994247266586017,
+        "short": 0.0005752733413983325,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 2180.6,
+      "last_fill_price": 2119.6,
+      "move_pct": -2.797395212326881,
+      "follow_through": {
+        "15m": {
+          "close_usd": 2118.6,
+          "move_from_end_pct": -0.047178712964712766
+        },
+        "60m": {
+          "close_usd": 2126.6,
+          "move_from_end_pct": 0.33025099075296716
+        }
+      }
+    },
+    {
+      "coin": "BTC",
+      "start": "2026-12-04T23:04:04.950000+00:00",
+      "end": "2026-12-04T23:12:53.137000+00:00",
+      "duration_seconds": 528.187,
+      "fill_count": 11886,
+      "notional_usd": 163297077.02662203,
+      "notional_share": {
+        "long": 0.9306303241887101,
+        "short": 0.06936967581128987,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 45578.0,
+      "last_fill_price": 44635.0,
+      "move_pct": -2.068980648558516,
+      "follow_through": {
+        "15m": {
+          "close_usd": 45098.0,
+          "move_from_end_pct": 1.0373025652514745
+        },
+        "60m": {
+          "close_usd": 44605.0,
+          "move_from_end_pct": -0.06721182928195457
+        }
+      }
+    },
+    {
+      "coin": "BTC",
+      "start": "2026-12-03T09:36:31.531000+00:00",
+      "end": "2026-12-03T09:40:51.063000+00:00",
+      "duration_seconds": 259.532,
+      "fill_count": 6484,
+      "notional_usd": 158784797.642031,
+      "notional_share": {
+        "long": 0.9994519058481517,
+        "short": 0.0005480941518482186,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 55113.0,
+      "last_fill_price": 54409.0,
+      "move_pct": -1.2773755738210602,
+      "follow_through": {
+        "15m": {
+          "close_usd": 52729.0,
+          "move_from_end_pct": -3.0877244573508045
+        },
+        "60m": {
+          "close_usd": 52998.0,
+          "move_from_end_pct": -2.5933209579297567
+        }
+      }
+    },
+    {
+      "coin": "BTC",
+      "start": "2026-11-08T21:52:12.570000+00:00",
+      "end": "2026-11-08T21:55:56.371000+00:00",
+      "duration_seconds": 223.801,
+      "fill_count": 7050,
+      "notional_usd": 102627980.92713,
+      "notional_share": {
+        "long": 0.9995507537936196,
+        "short": 0.00044924620638046625,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 75153.0,
+      "last_fill_price": 73676.0,
+      "move_pct": -1.9653240722259935,
+      "follow_through": {
+        "15m": {
+          "close_usd": 74365.0,
+          "move_from_end_pct": 0.9351756338563444
+        },
+        "60m": {
+          "close_usd": 74411.0,
+          "move_from_end_pct": 0.9976111623866579
+        }
+      }
+    },
+    {
+      "coin": "ETH",
+      "start": "2026-12-04T22:44:35.954000+00:00",
+      "end": "2026-12-04T22:50:44.935000+00:00",
+      "duration_seconds": 368.981,
+      "fill_count": 4443,
+      "notional_usd": 77466514.98373601,
+      "notional_share": {
+        "long": 0.9996109464013408,
+        "short": 0.00038905359865907955,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 1473.9,
+      "last_fill_price": 1413.4,
+      "move_pct": -4.104756089286921,
+      "follow_through": {
+        "15m": {
+          "close_usd": 1389.2,
+          "move_from_end_pct": -1.7121833875760606
+        },
+        "60m": {
+          "close_usd": 1424.2,
+          "move_from_end_pct": 0.7641149002405534
+        }
+      }
+    },
+    {
+      "coin": "BTC",
+      "start": "2026-12-03T09:51:12.175000+00:00",
+      "end": "2026-12-03T09:56:07.451000+00:00",
+      "duration_seconds": 295.276,
+      "fill_count": 4118,
+      "notional_usd": 64065133.462869994,
+      "notional_share": {
+        "long": 0.9836120207944548,
+        "short": 0.016387979205545335,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 53600.0,
+      "last_fill_price": 53122.0,
+      "move_pct": -0.8917910447761246,
+      "follow_through": {
+        "15m": {
+          "close_usd": 53903.0,
+          "move_from_end_pct": 1.470200670155486
+        },
+        "60m": {
+          "close_usd": 52910.0,
+          "move_from_end_pct": -0.3990813598885534
+        }
+      }
+    },
+    {
+      "coin": "BTC",
+      "start": "2026-11-14T20:53:13.284000+00:00",
+      "end": "2026-11-14T20:55:09.510000+00:00",
+      "duration_seconds": 116.226,
+      "fill_count": 2642,
+      "notional_usd": 60223709.74904,
+      "notional_share": {
+        "long": 0.9996215937532749,
+        "short": 0.0003784062467251657,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 65205.0,
+      "last_fill_price": 64900.0,
+      "move_pct": -0.46775554021930565,
+      "follow_through": {
+        "15m": {
+          "close_usd": 64442.0,
+          "move_from_end_pct": -0.7057010785824325
+        },
+        "60m": {
+          "close_usd": 64431.0,
+          "move_from_end_pct": -0.7226502311248106
+        }
+      }
+    },
+    {
+      "coin": "BTC",
+      "start": "2026-12-05T10:28:30.335000+00:00",
+      "end": "2026-12-05T10:38:24.721000+00:00",
+      "duration_seconds": 594.386,
+      "fill_count": 4575,
+      "notional_usd": 59078445.613744006,
+      "notional_share": {
+        "long": 0.8938780040919787,
+        "short": 0.1061219959080213,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 44370.0,
+      "last_fill_price": 44704.0,
+      "move_pct": 0.7527608744647196,
+      "follow_through": {
+        "15m": {
+          "close_usd": 43341.0,
+          "move_from_end_pct": -3.0489441660701555
+        },
+        "60m": {
+          "close_usd": 44185.0,
+          "move_from_end_pct": -1.1609699355762393
+        }
+      }
+    },
+    {
+      "coin": "BTC",
+      "start": "2026-11-12T13:09:42.561000+00:00",
+      "end": "2026-11-12T13:10:19.537000+00:00",
+      "duration_seconds": 36.976,
+      "fill_count": 1899,
+      "notional_usd": 58670593.23814,
+      "notional_share": {
+        "long": 1.0,
+        "short": 0.0,
+        "unclassified": 0.0
+      },
+      "dominant_side": "Long",
+      "first_fill_price": 72632.0,
+      "last_fill_price": 72252.0,
+      "move_pct": -0.5231853728384195,
+      "follow_through": {
+        "15m": {
+          "close_usd": 72637.0,
+          "move_from_end_pct": 0.5328572219454042
+        },
+        "60m": {
+          "close_usd": 72279.0,
+          "move_from_end_pct": 0.037369207772797175
+        }
+      }
+    }
+  ],
+  "usage": "519 API pages, about 519 credits from an empty cache (0 fetched this run, 519 read from data/cache)"
+}

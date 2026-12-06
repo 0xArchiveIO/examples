@@ -1,0 +1,232 @@
+{
+  "venue": "hyperliquid",
+  "market": "BTC",
+  "size_unit": "BTC",
+  "window": [
+    "2026-11-07 00:00 UTC",
+    "2026-12-06 00:00 UTC"
+  ],
+  "every_hours": 6,
+  "scheduled_snapshots": 116,
+  "usable_snapshots": 116,
+  "unusable_snapshots": 0,
+  "orders_per_snapshot": {
+    "min": 44980.0,
+    "p10": 50109.5,
+    "p50": 53974.0,
+    "p90": 59929.5,
+    "max": 62513.0
+  },
+  "wallets_per_snapshot": {
+    "min": 4461.0,
+    "p10": 5272.0,
+    "p50": 6006.5,
+    "p90": 6478.0,
+    "max": 7420.0
+  },
+  "bands_bps": {
+    "10": {
+      "resting_size": {
+        "min": 214.36513,
+        "p10": 497.899375,
+        "p50": 655.6938150000001,
+        "p90": 827.1497499999999,
+        "max": 1020.8874600000005
+      },
+      "top_wallet_share_pct": {
+        "1": {
+          "min": 8.98743481639456,
+          "p10": 11.523163226571048,
+          "p50": 20.299055348309096,
+          "p90": 28.512638178059674,
+          "max": 36.05453012208195
+        },
+        "5": {
+          "min": 36.981125844903495,
+          "p10": 42.73255901223884,
+          "p50": 50.10601654968714,
+          "p90": 58.96934580568758,
+          "max": 65.89696908550881
+        },
+        "10": {
+          "min": 58.3620826841632,
+          "p10": 64.00152188346345,
+          "p50": 70.90370704396449,
+          "p90": 79.3692500235338,
+          "max": 85.09471844671985
+        }
+      },
+      "adjacent_snapshot_pairs": 115,
+      "ranked_wallets": {
+        "min": 78.0,
+        "p10": 121.0,
+        "p50": 144.0,
+        "p90": 182.0,
+        "max": 231.0
+      },
+      "top10_overlap_count": {
+        "min": 3.0,
+        "p10": 4.0,
+        "p50": 7.0,
+        "p90": 9.0,
+        "max": 10.0
+      }
+    },
+    "50": {
+      "resting_size": {
+        "min": 1178.0893199999998,
+        "p10": 1771.215585,
+        "p50": 2191.984885,
+        "p90": 2638.969395,
+        "max": 5129.97308
+      },
+      "top_wallet_share_pct": {
+        "1": {
+          "min": 11.797833437849485,
+          "p10": 14.322708808054525,
+          "p50": 17.110704322411905,
+          "p90": 22.955591101081538,
+          "max": 41.70896740846056
+        },
+        "5": {
+          "min": 43.61610448600355,
+          "p10": 49.09643196020241,
+          "p50": 56.41453171231076,
+          "p90": 63.69814543798894,
+          "max": 69.52146873865945
+        },
+        "10": {
+          "min": 60.34883747982876,
+          "p10": 64.49426037172663,
+          "p50": 72.473085772294,
+          "p90": 81.24826300527505,
+          "max": 88.4629834031604
+        }
+      },
+      "adjacent_snapshot_pairs": 115,
+      "ranked_wallets": {
+        "min": 151.0,
+        "p10": 274.0,
+        "p50": 340.0,
+        "p90": 481.5,
+        "max": 913.0
+      },
+      "top10_overlap_count": {
+        "min": 4.0,
+        "p10": 6.0,
+        "p50": 8.0,
+        "p90": 9.0,
+        "max": 10.0
+      }
+    }
+  },
+  "excluded_by_reason": {},
+  "orders_without_valid_wallet_by_reason": {},
+  "wallet_rank_within_50bps": [
+    {
+      "wallet": "Wallet 1",
+      "summed_resting_size": 39755.07331000001,
+      "snapshots_present_in_book": 116,
+      "snapshots_within_50bps": 116
+    },
+    {
+      "wallet": "Wallet 2",
+      "summed_resting_size": 34141.34037,
+      "snapshots_present_in_book": 113,
+      "snapshots_within_50bps": 113
+    },
+    {
+      "wallet": "Wallet 3",
+      "summed_resting_size": 23697.476289999995,
+      "snapshots_present_in_book": 113,
+      "snapshots_within_50bps": 113
+    },
+    {
+      "wallet": "Wallet 4",
+      "summed_resting_size": 19933.44020999999,
+      "snapshots_present_in_book": 112,
+      "snapshots_within_50bps": 112
+    },
+    {
+      "wallet": "Wallet 5",
+      "summed_resting_size": 17229.471890000015,
+      "snapshots_present_in_book": 114,
+      "snapshots_within_50bps": 111
+    },
+    {
+      "wallet": "Wallet 6",
+      "summed_resting_size": 14284.341609999998,
+      "snapshots_present_in_book": 115,
+      "snapshots_within_50bps": 115
+    },
+    {
+      "wallet": "Wallet 7",
+      "summed_resting_size": 12662.572430000006,
+      "snapshots_present_in_book": 114,
+      "snapshots_within_50bps": 114
+    },
+    {
+      "wallet": "Wallet 8",
+      "summed_resting_size": 6209.222859999996,
+      "snapshots_present_in_book": 115,
+      "snapshots_within_50bps": 115
+    },
+    {
+      "wallet": "Wallet 9",
+      "summed_resting_size": 5278.0440299999955,
+      "snapshots_present_in_book": 116,
+      "snapshots_within_50bps": 116
+    },
+    {
+      "wallet": "Wallet 10",
+      "summed_resting_size": 4357.055490000002,
+      "snapshots_present_in_book": 107,
+      "snapshots_within_50bps": 107
+    },
+    {
+      "wallet": "Wallet 11",
+      "summed_resting_size": 4178.094840000001,
+      "snapshots_present_in_book": 87,
+      "snapshots_within_50bps": 87
+    },
+    {
+      "wallet": "Wallet 12",
+      "summed_resting_size": 4012.01173,
+      "snapshots_present_in_book": 107,
+      "snapshots_within_50bps": 107
+    },
+    {
+      "wallet": "Wallet 13",
+      "summed_resting_size": 3868.479360000001,
+      "snapshots_present_in_book": 113,
+      "snapshots_within_50bps": 113
+    },
+    {
+      "wallet": "Wallet 14",
+      "summed_resting_size": 3212.08633,
+      "snapshots_present_in_book": 112,
+      "snapshots_within_50bps": 112
+    },
+    {
+      "wallet": "Wallet 15",
+      "summed_resting_size": 2941.3960600000005,
+      "snapshots_present_in_book": 87,
+      "snapshots_within_50bps": 87
+    }
+  ],
+  "pooled_within_50bps": {
+    "all_wallets_summed_size_50bps": 256877.96974,
+    "ranked_wallets_summed_size_50bps": 195760.10681,
+    "ranked_wallets": 15,
+    "distinct_wallets_within_50bps": 7482,
+    "ranked_wallets_share_pct": 76.20743305007404
+  },
+  "depth_chart_snapshot": {
+    "timestamp": "2026-11-21 12:00:00+00:00",
+    "mid": 58189.5,
+    "resting_size_50bps": 2110.59219,
+    "top5_size_50bps": 1119.39573,
+    "top5_share_pct": 53.03704502005193
+  },
+  "usage": "116 API pages, about 1,319 credits from an empty cache (0 fetched this run, 116 read from data/cache)"
+}

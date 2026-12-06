@@ -1,0 +1,54 @@
+{
+  "market": "BTC",
+  "venue": "Hyperliquid",
+  "family": "Hyperliquid core perps",
+  "interval": "1m",
+  "window": [
+    "2026-11-07 00:00 UTC",
+    "2026-12-06 00:00 UTC"
+  ],
+  "intervals_in_window": 41760,
+  "candles_from_0xarchive": 41745,
+  "intervals_without_a_candle": 15,
+  "missing_interval_run_count": 7,
+  "missing_interval_runs": [
+    {
+      "start": "2026-11-07 08:18 UTC",
+      "intervals": 3
+    },
+    {
+      "start": "2026-11-12 10:44 UTC",
+      "intervals": 2
+    },
+    {
+      "start": "2026-11-14 08:35 UTC",
+      "intervals": 1
+    },
+    {
+      "start": "2026-11-14 08:37 UTC",
+      "intervals": 1
+    },
+    {
+      "start": "2026-11-21 09:32 UTC",
+      "intervals": 2
+    },
+    {
+      "start": "2026-11-28 08:10 UTC",
+      "intervals": 3
+    },
+    {
+      "start": "2026-12-05 08:40 UTC",
+      "intervals": 3
+    }
+  ],
+  "days_with_a_missing_interval": 6,
+  "hyperliquid_candleSnapshot": {
+    "status": "ok",
+    "requested_at": "2026-12-06 21:45 UTC",
+    "candles_in_window": 3708,
+    "first_candle": "2026-12-03 10:12 UTC",
+    "missing_intervals_after_its_first_candle": 3,
+    "missing_intervals_it_returned_a_candle_for": 3
+  },
+  "usage": "5 API pages, about 5 credits from an empty cache (0 fetched this run, 5 read from data/cache)"
+}
