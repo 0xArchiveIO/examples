@@ -1,0 +1,185 @@
+{
+  "venue": "lighter",
+  "coin": "BTC",
+  "window": {
+    "start_inclusive": "2026-12-10T12:00:00.000Z",
+    "end_exclusive": "2026-12-10T12:03:00.000Z"
+  },
+  "window_rule": "12:00 UTC on the latest whole day finalized by Lighter and before today.",
+  "duration_minutes": "3",
+  "finalized_through": "2026-12-10T23:59:59.999Z",
+  "chart_selection_rule": "First complete 30-second span aligned to :00 or :30 UTC with both a trade exactly on a 15s boundary and an empty 1s slot. Otherwise, show the aligned 30-second span containing the first trade, clipped to the window.",
+  "chart_span": {
+    "start_inclusive": "2026-12-10T12:00:00.000Z",
+    "end_exclusive": "2026-12-10T12:00:30.000Z",
+    "boundary_trade": null,
+    "meets_both_cases": false,
+    "empty_1s_slots": [
+      "2026-12-10T12:00:26.000Z"
+    ],
+    "bars": {
+      "1s": 30,
+      "5s": 6,
+      "15s": 2
+    }
+  },
+  "chart_example": {
+    "boundary_trade": null,
+    "empty_1s_slot": {
+      "timestamp": "2026-12-10T12:00:26.000Z",
+      "trade_count": 0,
+      "volume": "0",
+      "quote_volume": "0",
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "prev_close": "48204.1"
+    }
+  },
+  "tie_order": "Ascending milliseconds, then first occurrence of each trade_id in paged API order.",
+  "trade_rows": {
+    "rows_received": 1938,
+    "rows_in_window": 1938,
+    "tied_milliseconds": 138,
+    "trades_in_tied_milliseconds": 680,
+    "paired_trade_ids": 969,
+    "single_leg_trade_ids": 0,
+    "trade_types_by_id": {
+      "trade": 969
+    },
+    "excluded_trade_ids": 0
+  },
+  "input_totals": {
+    "volume": "22.93157",
+    "quote_volume": "1104874.407110",
+    "trade_count": 969
+  },
+  "intervals": {
+    "1s": {
+      "bars": 180,
+      "empty_bars": 14,
+      "boundary_trades": 0,
+      "open_ties": 50,
+      "close_ties": 57,
+      "either_edge_ties": 75,
+      "open_price_ambiguous": 45,
+      "close_price_ambiguous": 48
+    },
+    "5s": {
+      "bars": 36,
+      "empty_bars": 0,
+      "boundary_trades": 0,
+      "open_ties": 13,
+      "close_ties": 8,
+      "either_edge_ties": 17,
+      "open_price_ambiguous": 11,
+      "close_price_ambiguous": 7
+    },
+    "15s": {
+      "bars": 12,
+      "empty_bars": 0,
+      "boundary_trades": 0,
+      "open_ties": 3,
+      "close_ties": 3,
+      "either_edge_ties": 5,
+      "open_price_ambiguous": 3,
+      "close_price_ambiguous": 2
+    }
+  },
+  "csv_intervals_seconds": [
+    1,
+    5,
+    15
+  ],
+  "skip_empty_csv_rows": false,
+  "checks": {
+    "passed": true,
+    "conservation": {
+      "1s": {
+        "passed": true,
+        "bar_totals": {
+          "volume": "22.93157",
+          "quote_volume": "1104874.407110",
+          "trade_count": 969
+        }
+      },
+      "5s": {
+        "passed": true,
+        "bar_totals": {
+          "volume": "22.93157",
+          "quote_volume": "1104874.407110",
+          "trade_count": 969
+        }
+      },
+      "15s": {
+        "passed": true,
+        "bar_totals": {
+          "volume": "22.93157",
+          "quote_volume": "1104874.407110",
+          "trade_count": 969
+        }
+      }
+    },
+    "rollups": {
+      "1s_to_5s": {
+        "passed": true,
+        "bars_compared": 36,
+        "mismatch_timestamps": []
+      },
+      "5s_to_15s": {
+        "passed": true,
+        "bars_compared": 12,
+        "mismatch_timestamps": []
+      }
+    },
+    "one_minute_reference": {
+      "rule": "Only complete UTC minutes. OHLC and count must match exactly. Accept a volume-only difference within (trade_count + 2) * 2^-52 * max(abs(derived), abs(archive)). This bound does not establish the cause of a difference.",
+      "complete_minutes": 3,
+      "candles_compared": 3,
+      "both_absent": 0,
+      "exact_value_matches": 0,
+      "volume_within_tolerance": [
+        {
+          "timestamp": "2026-12-10T12:00:00.000Z",
+          "differences": {
+            "volume": {
+              "derived": "12.65872",
+              "archive": "12.65871999999999",
+              "absolute_difference": "0.00000000000001",
+              "tolerance": "0.0000000000013548058319656774983741343021392822265625"
+            }
+          }
+        },
+        {
+          "timestamp": "2026-12-10T12:01:00.000Z",
+          "differences": {
+            "volume": {
+              "derived": "7.90597",
+              "archive": "7.905969999999988",
+              "absolute_difference": "0.000000000000012",
+              "tolerance": "0.000000000000542442697426537279170588590204715728759765625"
+            }
+          }
+        },
+        {
+          "timestamp": "2026-12-10T12:02:00.000Z",
+          "differences": {
+            "volume": {
+              "derived": "2.36688",
+              "archive": "2.3668799999999997",
+              "absolute_difference": "0.0000000000000003",
+              "tolerance": "0.00000000000009670173994891229085624217987060546875"
+            }
+          }
+        }
+      ],
+      "mismatches": [],
+      "status": "pass"
+    }
+  },
+  "usage": {
+    "api_pages_from_empty_cache": 4,
+    "estimated_credits_from_empty_cache": 4
+  }
+}

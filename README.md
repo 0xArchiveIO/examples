@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Sixteen projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Seventeen projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
 <img alt="python: 3.10+" src="https://img.shields.io/badge/python-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
@@ -11,7 +11,7 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The sixteen projects include five notebooks and eleven command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The seventeen projects include five notebooks and twelve command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -37,6 +37,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [Webhook Dashboard](webhook-dashboard/) | Webhook deliveries: liquidations, venue health, watched wallets | Hyperliquid and Lighter | Build or higher (webhook delivery starts on Build) | Live dashboard fed by signed webhook deliveries |
 | [Candles to CSV](hyperliquid-candles-to-csv/) | OHLCV candles, 1m to 1w | Hyperliquid, HIP-3 and Lighter | Any tier; Free covers the most recent 30 days | Candle CSV and chart for the selected window; for 1m candles, a list of minutes with no candle |
 | [Lighter Trades History](lighter-trades-history/) | Trades | Lighter and Lighter on Robinhood Chain | Any tier; Free covers the most recent 30 days | Every trade as CSV, taker buy and sell volume, VWAP |
+| [Second Bars from Trades](trades-to-second-bars/) | Trades | Hyperliquid and Lighter | Any tier; Free covers the most recent 30 days | 1s, 5s and 15s OHLCV bars, with seconds that had no trade marked empty |
 | [L4 Book at a Chosen Time](l4-book-at-a-chosen-time/) | L4 orders with wallets | Hyperliquid and HIP-3 | Any tier; Free covers the most recent 30 days | The order book at a moment, by price level and by wallet |
 | [WebSocket Live and Replay](websocket-live-and-replay/) | Live trades and replay | Hyperliquid and Lighter | Live: Free for an account's first 30 days, then Build. Replay: Free for the most recent 30 days | A live stream or a replayed window on one socket |
 | [Funding Rate History](hyperliquid-funding-rate-history/) | Funding rates and open interest | Hyperliquid | Any tier; Free covers the most recent 30 days | Average funding ranked across 25 perps, a daily heatmap, BTC funding against open interest |
