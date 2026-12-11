@@ -23,10 +23,34 @@
       "15s": 2
     }
   },
+  "chart_example": {
+    "boundary_trade": {
+      "timestamp": "2026-12-10T12:00:45.000Z",
+      "price": "48196",
+      "bar_opens": {
+        "1s": "48196",
+        "5s": "48196",
+        "15s": "48196"
+      }
+    },
+    "empty_1s_slot": {
+      "timestamp": "2026-12-10T12:00:41.000Z",
+      "trade_count": 0,
+      "volume": "0",
+      "quote_volume": "0",
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "prev_close": "48196"
+    }
+  },
   "tie_order": "Ascending milliseconds, then first occurrence of each trade_id in paged API order.",
   "trade_rows": {
     "rows_received": 2010,
     "rows_in_window": 2010,
+    "tied_milliseconds": 168,
+    "trades_in_tied_milliseconds": 726,
     "paired_trade_ids": 1005,
     "single_leg_trade_ids": 0,
     "trade_types_by_id": {},
@@ -116,11 +140,12 @@
       }
     },
     "one_minute_reference": {
-      "rule": "Only complete UTC minutes. OHLC and count must match exactly. Any volume difference is recorded; accept only binary64 roundoff within (trade_count + 2) * 2^-52 * max(abs(derived), abs(archive)).",
-      "minutes_compared": 3,
-      "matches": 3,
-      "exact_matches": 0,
-      "rounding_only_matches": [
+      "rule": "Only complete UTC minutes. OHLC and count must match exactly. Accept a volume-only difference within (trade_count + 2) * 2^-52 * max(abs(derived), abs(archive)). This bound does not establish the cause of a difference.",
+      "complete_minutes": 3,
+      "candles_compared": 3,
+      "both_absent": 0,
+      "exact_value_matches": 0,
+      "volume_within_tolerance": [
         {
           "timestamp": "2026-12-10T12:00:00.000Z",
           "differences": {
@@ -128,7 +153,7 @@
               "derived": "34.62551",
               "archive": "34.625510000000006",
               "absolute_difference": "0.000000000000006",
-              "roundoff_bound": "0.000000000003267573267518031909784070876"
+              "tolerance": "0.000000000003267573267518031909784070876412442885339260101318359375"
             }
           }
         },
@@ -139,7 +164,7 @@
               "derived": "12.78739",
               "archive": "12.787390000000002",
               "absolute_difference": "0.000000000000002",
-              "roundoff_bound": "0.0000000000008631687720139781490047425904"
+              "tolerance": "0.00000000000086316877201397814900474259047769010066986083984375"
             }
           }
         },
@@ -150,7 +175,7 @@
               "derived": "19.01836",
               "archive": "19.018360000000005",
               "absolute_difference": "0.000000000000005",
-              "roundoff_bound": "0.000000000001190864633571209509899091472"
+              "tolerance": "0.000000000001190864633571209509899091472107102163136005401611328125"
             }
           }
         }
