@@ -376,12 +376,21 @@ def draw_chart(bars, span, venue, coin, path):
     start, end, boundary = span.start, span.end, span.boundary_trade
     plt = oxa.style()
     style = {"text.parse_math": False, "axes.formatter.useoffset": False, "savefig.bbox": None,
-             "axes.edgecolor": "#D4D4D4", "grid.color": "#E6E6E6", "hatch.linewidth": 1.2}
+             "axes.edgecolor": "#D4D4D4", "grid.color": "#E6E6E6", "hatch.linewidth": 2.2}
     with chart_fonts(plt.rcParams["font.family"][0]) as (family, bold), plt.rc_context(style):
         plt.rcParams["font.family"] = family
-        fig, axes = plt.subplots(3, 1, sharex=True, figsize=(7.5, 8))
+        fig, axes = plt.subplots(3, 1, sharex=True, sharey=True, figsize=(7.5, 8))
         w = 16  # At 160 dpi on a 1200px canvas, 16 pt becomes 11.56 px at 390px wide.
-        left, width = .175, .752
+        stroke = 2.2  # 1.59 px at 390px wide.
+        left, width = .175, .725
+        panel_bottoms, panel_height = (.506, .338, .170), .115
+        duration = (end - start) / 1000
+        points_per_second = 72 * fig.get_figwidth() * width / duration
+        # Give all opens the same small inset. The dot is tangent to the bar,
+        # not painted over it; account for a clipped final boundary slot too.
+        inset = 2.3 / points_per_second
+        if boundary is not None:
+            inset = min(inset, .18 * min(1, (end - boundary.ms) / 1000))
         gray = "#4B4B4B"
         start_time = clock(start) + (f".{start % 1000:03d}" if start % 1000 else "")
         end_time = clock(end) + (f".{end % 1000:03d}" if end % 1000 else "")
@@ -389,8 +398,8 @@ def draw_chart(bars, span, venue, coin, path):
         fig.text(.05, .962, f"{VENUES[venue]} {coin}, 1s, 5s and 15s\nbars from trades",
                  fontsize=24, font=Path(bold), va="top", color=oxa.INK, linespacing=.94)
         fig.text(.05, .846, f"{date}, {start_time} to {end_time} UTC", fontsize=w, va="top", color=gray)
-        fig.text(.05, .801, "Green up, red down, black tick: one price traded in that second.",
-                 fontsize=w, va="top", color=oxa.INK)
+        fig.text(.05, .801, "Green: close above open. Red: close below open.\nBlack: close equals open.",
+                 fontsize=w, va="top", color=oxa.INK, linespacing=1.0)
 
         visible = {sec: [(t, bars[sec][t]) for t in slots(start, end, sec * 1000)] for sec in DEFAULT_INTERVALS}
         prices = [float(p) for items in visible.values() for _, bar in items if not bar.empty
@@ -398,55 +407,68 @@ def draw_chart(bars, span, venue, coin, path):
         spread = max(prices) - min(prices)
         pad = spread * .10 if spread else max(abs(prices[0]) * .0002, 1e-12)
         decimals = max(0, min(12, 1 - math.floor(math.log10(max(spread, pad)))))
-        callouts = []
-        if boundary is not None:
-            at = clock(boundary.ms)
-            callouts.append(((boundary.ms - start) / 1000, f"Trade at {at}.000\nopens the {at} bar", oxa.AMBER))
+        boundary_x = (boundary.ms - start) / 1000 if boundary is not None else None
         gap = next((stamp for stamp, bar in visible[1] if bar.empty), None)
+        gap_x = None
         if gap is not None:
-            mid = (max(start, gap) + min(end, gap + 1000)) / 2
-            callouts.append(((mid - start) / 1000, f"{clock(gap)}:\nno trades, no bar", gray))
-        for ax, (sec, items), (bottom, top) in zip(axes, visible.items(),
-                                                   ((.470, .630), (.314, .413), (.175, .257))):
-            ax.set_position((left, bottom, width, top - bottom))
-            heading = .755 if sec == 1 else top + .043
+            gap_x = ((max(start, gap) + min(end, gap + 1000)) / 2 - start) / 1000
+        for ax, (sec, items), bottom in zip(axes, visible.items(), panel_bottoms):
+            ax.set_position((left, bottom, width, panel_height))
+            heading = .728 if sec == 1 else bottom + panel_height + .040
             fig.text(left, heading, f"{sec}s bars", fontsize=18, font=Path(bold), va="top", color=oxa.INK)
             for stamp, bar in items:
                 lo = (max(start, stamp) - start) / 1000
                 hi = (min(end, stamp + sec * 1000) - start) / 1000
-                mid, body = (lo + hi) / 2, (hi - lo) * (.42 if sec == 1 else .52)
                 if bar.empty:
                     if sec == 1:
-                        ax.axvspan(lo, hi, facecolor="#F0F0F0", edgecolor="#B3B3B3",
-                                   hatch="///", linewidth=0, zorder=0)
+                        ax.axvspan(lo, hi, facecolor="#F0F0F0", edgecolor="#737373",
+                                   hatch="//", linewidth=0, zorder=0)
                     continue
+                body = (hi - lo) * .80
+                body_left = lo + min(inset, (hi - lo) * .18)
+                if hi == boundary_x:
+                    # Leave room for the other half of the dot in the preceding slot.
+                    body_left = max(lo, min(body_left, hi - inset - body))
+                mid = body_left + body / 2
                 o, h, low, c = map(float, (bar.open, bar.high, bar.low, bar.close))
                 color = oxa.GREEN if c > o else oxa.RED if c < o else oxa.INK
                 if low != h:
                     ax.vlines(mid, low, h, color=color, linewidth=2.9, zorder=2)
                 if o == c:
-                    ax.hlines(o, mid - body / 2, mid + body / 2, color=color, linewidth=1.9, zorder=3)
+                    ax.hlines(o, body_left, body_left + body, color=color,
+                              linewidth=stroke, capstyle="butt", zorder=3)
                 else:
-                    ax.add_patch(Rectangle((mid - body / 2, min(o, c)), body, abs(c - o),
-                                           facecolor=color, edgecolor=color, linewidth=.65, zorder=3))
+                    ax.add_patch(Rectangle((body_left, min(o, c)), body, abs(c - o),
+                                           facecolor=color, edgecolor="none", zorder=3))
             if boundary is not None:
-                x = (boundary.ms - start) / 1000
-                ax.axvline(x, color=oxa.AMBER, linestyle="-", linewidth=2, zorder=4)
-                ax.plot(x, float(boundary.price), "o", markersize=8, markerfacecolor=oxa.AMBER,
-                        markeredgecolor="white", markeredgewidth=1.2, zorder=5, clip_on=False)
-            ax.set_ylim(min(prices) - pad, max(prices) + pad)
-            ax.set_xlim(0, (end - start) / 1000)
-            ax.yaxis.set_major_locator(MaxNLocator(2, min_n_ticks=2))
-            ax.yaxis.set_major_formatter(FuncFormatter(lambda y, _: f"{y:,.{decimals}f}"))
-            ax.tick_params(axis="both", labelsize=w, labelcolor=oxa.INK, color="#999999")
-        for index, (x, label, color) in enumerate(sorted(callouts)):
-            label_x = (.27, .72)[index] if len(callouts) == 2 else min(.80, max(.20, x * 1000 / (end - start)))
-            axes[0].annotate(label, xy=(x, 1), xycoords=("data", "axes fraction"),
-                             xytext=(label_x, 1.46), textcoords="axes fraction", annotation_clip=False,
-                             ha="center", va="top", fontsize=w, color=oxa.INK, linespacing=1.0,
-                             arrowprops={"arrowstyle": "-|>" if color == gray else "-", "color": color,
-                                         "linewidth": 1.4, "relpos": (.5, 0), "shrinkA": 2, "shrinkB": 0})
-        fig.supylabel("USD", x=.018, y=.414, fontsize=w, color=gray)
+                ax.axvline(boundary_x, color=oxa.AMBER, linewidth=1.5, zorder=1)
+                ax.plot(boundary_x, float(boundary.price), "o", markersize=2 * inset * points_per_second,
+                        markerfacecolor="#A84C05", markeredgewidth=0, zorder=5, clip_on=False)
+            ax.tick_params(axis="both", labelsize=w, labelcolor=oxa.INK, color="#737373", width=stroke)
+        axes[0].set_ylim(min(prices) - pad, max(prices) + pad)
+        axes[0].set_xlim(0, duration)
+        axes[0].yaxis.set_major_locator(MaxNLocator(2, min_n_ticks=2))
+        axes[0].yaxis.set_major_formatter(FuncFormatter(lambda y, _: f"{y:,.{decimals}f}"))
+
+        def annotate(target, label_x, label, color, *, y, target_y=1.0):
+            axes[0].annotate(label, xy=(target, target_y), xycoords=("data", "axes fraction"),
+                             xytext=(label_x, y), textcoords=("axes fraction", "figure fraction"),
+                             annotation_clip=False, ha="center", va="top", fontsize=w,
+                             color=oxa.INK, linespacing=1.0,
+                             arrowprops={"arrowstyle": "-|>", "color": color, "linewidth": 2.4,
+                                         "relpos": (.5, 0), "shrinkA": 2, "shrinkB": 0})
+
+        if gap is not None:
+            gap_fraction = gap_x / duration
+            # Keep a centered label clear of the 1s heading when the gap is near the left edge.
+            annotate(gap_x, gap_fraction, f"{clock(gap)}:\nno trades, no bar", gray,
+                     y=.723 if gap_fraction >= .30 else .690, target_y=.90)
+        if boundary is not None:
+            at = clock(boundary.ms)
+            label_x = .85 if gap_x is None or gap_x < duration / 2 else .15
+            annotate(boundary_x, label_x, f"Trade at {at}.000\nopens the {at} bar", oxa.AMBER, y=.693)
+        fig.supylabel("USD", x=.018, y=(panel_bottoms[0] + panel_height + panel_bottoms[-1]) / 2,
+                     fontsize=w, color=gray)
         tick_ms = list(range((start + 4999) // 5000 * 5000, end + 1, 5000)) or [start]
         tick_labels = [clock(t) if t in (tick_ms[0], tick_ms[-1]) or t % MINUTE == 0 else utc(t).strftime(":%S")
                        for t in tick_ms]
