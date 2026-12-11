@@ -1,0 +1,158 @@
+{
+  "venue": "hyperliquid",
+  "coin": "BTC",
+  "window": {
+    "start_inclusive": "2026-12-10T12:00:00.000Z",
+    "end_exclusive": "2026-12-10T12:03:00.000Z"
+  },
+  "window_rule": "Yesterday UTC at 12:00.",
+  "duration_minutes": "3",
+  "finalized_through": null,
+  "chart_selection_rule": "First complete UTC minute with a trade on a 15s boundary and an empty 1s slot. Otherwise, show the UTC minute containing the first trade, clipped to the window.",
+  "chart_span": {
+    "start_inclusive": "2026-12-10T12:00:00.000Z",
+    "end_exclusive": "2026-12-10T12:01:00.000Z",
+    "boundary_trade": "2026-12-10T12:00:45.000Z",
+    "meets_both_cases": true
+  },
+  "tie_order": "Ascending milliseconds, then first occurrence of each trade_id in paged API order.",
+  "trade_rows": {
+    "rows_received": 2010,
+    "rows_in_window": 2010,
+    "paired_trade_ids": 1005,
+    "single_leg_trade_ids": 0,
+    "trade_types_by_id": {},
+    "excluded_trade_ids": 0
+  },
+  "input_totals": {
+    "volume": "66.43126",
+    "quote_volume": "3201866.55567",
+    "trade_count": 1005
+  },
+  "intervals": {
+    "1s": {
+      "bars": 180,
+      "empty_bars": 16,
+      "boundary_trades": 4,
+      "open_ties": 73,
+      "close_ties": 50,
+      "either_edge_ties": 89,
+      "open_price_ambiguous": 32,
+      "close_price_ambiguous": 16
+    },
+    "5s": {
+      "bars": 36,
+      "empty_bars": 0,
+      "boundary_trades": 1,
+      "open_ties": 17,
+      "close_ties": 6,
+      "either_edge_ties": 20,
+      "open_price_ambiguous": 9,
+      "close_price_ambiguous": 0
+    },
+    "15s": {
+      "bars": 12,
+      "empty_bars": 0,
+      "boundary_trades": 1,
+      "open_ties": 5,
+      "close_ties": 3,
+      "either_edge_ties": 6,
+      "open_price_ambiguous": 2,
+      "close_price_ambiguous": 0
+    }
+  },
+  "csv_intervals_seconds": [
+    1,
+    5,
+    15
+  ],
+  "skip_empty_csv_rows": false,
+  "checks": {
+    "passed": true,
+    "conservation": {
+      "1s": {
+        "passed": true,
+        "bar_totals": {
+          "volume": "66.43126",
+          "quote_volume": "3201866.55567",
+          "trade_count": 1005
+        }
+      },
+      "5s": {
+        "passed": true,
+        "bar_totals": {
+          "volume": "66.43126",
+          "quote_volume": "3201866.55567",
+          "trade_count": 1005
+        }
+      },
+      "15s": {
+        "passed": true,
+        "bar_totals": {
+          "volume": "66.43126",
+          "quote_volume": "3201866.55567",
+          "trade_count": 1005
+        }
+      }
+    },
+    "rollups": {
+      "1s_to_5s": {
+        "passed": true,
+        "bars_compared": 36,
+        "mismatch_timestamps": []
+      },
+      "5s_to_15s": {
+        "passed": true,
+        "bars_compared": 12,
+        "mismatch_timestamps": []
+      }
+    },
+    "one_minute_reference": {
+      "rule": "Only complete UTC minutes. OHLC and count must match exactly. Any volume difference is recorded; accept only binary64 roundoff within (trade_count + 2) * 2^-52 * max(abs(derived), abs(archive)).",
+      "minutes_compared": 3,
+      "matches": 3,
+      "exact_matches": 0,
+      "rounding_only_matches": [
+        {
+          "timestamp": "2026-12-10T12:00:00.000Z",
+          "differences": {
+            "volume": {
+              "derived": "34.62551",
+              "archive": "34.625510000000006",
+              "absolute_difference": "0.000000000000006",
+              "roundoff_bound": "0.000000000003267573267518031909784070876"
+            }
+          }
+        },
+        {
+          "timestamp": "2026-12-10T12:01:00.000Z",
+          "differences": {
+            "volume": {
+              "derived": "12.78739",
+              "archive": "12.787390000000002",
+              "absolute_difference": "0.000000000000002",
+              "roundoff_bound": "0.0000000000008631687720139781490047425904"
+            }
+          }
+        },
+        {
+          "timestamp": "2026-12-10T12:02:00.000Z",
+          "differences": {
+            "volume": {
+              "derived": "19.01836",
+              "archive": "19.018360000000005",
+              "absolute_difference": "0.000000000000005",
+              "roundoff_bound": "0.000000000001190864633571209509899091472"
+            }
+          }
+        }
+      ],
+      "mismatches": [],
+      "status": "pass"
+    }
+  },
+  "usage": {
+    "api_pages_from_empty_cache": 4,
+    "estimated_credits_from_empty_cache": 4
+  }
+}
