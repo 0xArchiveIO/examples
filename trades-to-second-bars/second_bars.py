@@ -13,6 +13,7 @@ import math
 import re
 from collections import Counter, defaultdict
 from contextlib import contextmanager
+from contextvars import ContextVar
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, DecimalException, Inexact, localcontext
@@ -72,6 +73,19 @@ class InvalidPage(RuntimeError):
 
 
 class BarsClient(oxa.Client):
+    _trade_bounds: ContextVar[tuple[int, int] | None] = ContextVar("trade_bounds", default=None)
+
+    def get(self, path, params=None, kind="rows"):
+        # The shared helper validates before writing the page to its cache.
+        bounds = None
+        if "/trades/" in path and params and "start" in params and "end" in params:
+            bounds = (params["start"], params["end"])
+        token = self._trade_bounds.set(bounds)
+        try:
+            return super().get(path, params, kind)
+        finally:
+            self._trade_bounds.reset(token)
+
     @staticmethod
     def _check(body, path):
         # oxa retries a cache entry on ValueError or SystemExit. An invalid
@@ -96,6 +110,14 @@ class BarsClient(oxa.Client):
         if "symbol" in meta and (not isinstance(meta["symbol"], str)
                                  or quote(meta["symbol"], safe="") != encoded_coin):
             raise InvalidPage(f"Page symbol does not match the requested symbol on {path}.")
+        bounds = BarsClient._trade_bounds.get()
+        if bounds is not None:
+            for row in body["data"]:
+                try:
+                    trade_wire_timestamp(row, *bounds)
+                except ValueError as exc:
+                    # A malformed cached page must not be silently dropped and retried.
+                    raise InvalidPage(str(exc)) from None
 
     def get_fresh(self, path, params):
         # The shared helper has no cache bypass. Keep its transport, retries and
@@ -120,6 +142,8 @@ def validate_grid(start, end, intervals):
 
 
 def choose_window(client, venue, coin, requested_start, duration, now):
+    if requested_start is not None and utc(requested_start + duration) > now:
+        raise ValueError("Window end must not be in the future (UTC).")
     today = utc_ms(now.replace(hour=0, minute=0, second=0, microsecond=0).isoformat())
     day = today - oxa.DAY_MS
     watermark = None
@@ -173,6 +197,16 @@ def trade_decimal(value):
     return finite_decimal(value)
 
 
+def trade_wire_timestamp(row, start, wire_end):
+    try:
+        stamp = utc_ms(row["timestamp"])
+    except (AttributeError, KeyError, TypeError, ValueError):
+        raise ValueError("Expected a UTC trade timestamp at millisecond precision.") from None
+    if not start <= stamp <= wire_end:
+        raise ValueError("The API returned a trade outside the requested wire bounds.")
+    return stamp
+
+
 def pair_trades(rows, start, end, venue, coin):
     groups = defaultdict(list)
     rows_received = 0
@@ -185,8 +219,9 @@ def pair_trades(rows, start, end, venue, coin):
         tid = row["trade_id"]
         if type(tid) is not int:
             raise ValueError("Expected an integer trade_id.")
+        stamp = trade_wire_timestamp(row, start, end - 1)
         # Keep only bar inputs here; the raw page stays in the ignored API cache.
-        groups[tid].append((utc_ms(row["timestamp"]), {k: row[k] for k in fields if k in row}))
+        groups[tid].append((stamp, {k: row[k] for k in fields if k in row}))
 
     trades = []
     types, leg_counts = Counter(), Counter()
@@ -687,6 +722,8 @@ def main():
         "checks": {"passed": True, "conservation": conservation, "rollups": rollups, "one_minute_reference": comparison},
         "usage": {"api_pages_from_empty_cache": client.requests, "estimated_credits_from_empty_cache": client.credits},
     }
+    if comparison["status"] == "skipped":
+        summary["checks"]["skipped"] = ["one_minute_reference"]
     dest, chart = publish(args, intervals, bars, selected, summary)
     print(f"{len(trades):,} trades from {trade_stats['rows_in_window']:,} legs. Saved {dest} and {chart}.")
 

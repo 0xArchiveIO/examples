@@ -23,8 +23,7 @@ def test_boundary_tie_half_open_and_rollups(tmp_path):
     end = start + 60_000
     tied = "2026-12-10T12:00:15.000Z"
     rows = [fill(1, "2026-12-10T12:00:00.010Z"), fill(3, tied, price="101"),
-            fill(3, tied, "A", False, price="101"), fill(2, tied, "B", False, price="102"),
-            fill(4, "2026-12-10T12:01:00Z", price="999")]
+            fill(3, tied, "A", False, price="101"), fill(2, tied, "B", False, price="102")]
     trades, stats = pair_trades(rows, start, end, "hyperliquid", "BTC")
     assert stats["rows_in_window"] == 4
     assert stats["tied_milliseconds"] == 1
@@ -95,7 +94,7 @@ def test_chart_fallback_clips_to_request_and_does_not_invent_boundary():
     ("A", True, "0.125", "2026-12-10T12:00:00.100Z"),
     ("B", False, "0.125", "2026-12-10T12:00:00.100Z"),
     ("A", False, "0.5", "2026-12-10T12:00:00.100Z"),
-    ("A", False, "0.125", "2026-12-10T12:01:00.000Z"),
+    ("A", False, "0.125", "2026-12-10T12:00:00.101Z"),
 ])
 def test_malformed_pair_stops(other_side, other_crossed, size, other_stamp):
     start = utc_ms("2026-12-10T12:00:00Z")
@@ -103,6 +102,18 @@ def test_malformed_pair_stops(other_side, other_crossed, size, other_stamp):
     two = fill(1, other_stamp, other_side, other_crossed, size=size)
     with pytest.raises(ValueError, match="Trade pairing failed"):
         pair_trades([one, two], start, start + 60_000, "hyperliquid", "BTC")
+
+
+@pytest.mark.parametrize("offset", [-1, 0, 999, 1000])
+def test_trade_wire_bounds(offset):
+    start = utc_ms("2026-12-10T12:00:00Z")
+    row = fill(5, second_bars.iso(start + offset))
+    if 0 <= offset < 1000:
+        trades, _ = pair_trades([row], start, start + 1000, "hyperliquid", "BTC")
+        assert [trade.ms for trade in trades] == [start + offset]
+    else:
+        with pytest.raises(ValueError, match="outside the requested wire bounds"):
+            pair_trades([row], start, start + 1000, "hyperliquid", "BTC")
 
 
 def test_lighter_non_candle_types_excluded():
@@ -160,6 +171,21 @@ def test_tiny_partial_empty_window_keeps_slot_without_candle_request():
     assert aggregate(bars, start, end, 5000) == {start - 1201: Bar()}
     assert minute_check(None, "hyperliquid", "BTC", bars, start, end)["status"] == "skipped"
     assert chart_selection([], bars, start, end) is None
+
+
+@pytest.mark.parametrize("venue", ["hyperliquid", "lighter"])
+def test_explicit_future_end_rejected_before_any_request(venue):
+    now = datetime(2026, 12, 11, 12, tzinfo=timezone.utc)
+    start = utc_ms(now.isoformat()) - 15_000
+    with pytest.raises(ValueError, match="Window end must not be in the future"):
+        choose_window(None, venue, "BTC", start, 30_000, now)
+
+
+def test_end_equal_to_now_is_allowed():
+    now = datetime(2026, 12, 11, 12, tzinfo=timezone.utc)
+    end = utc_ms(now.isoformat())
+    actual_start, actual_end, *_ = choose_window(None, "hyperliquid", "BTC", end - 30_000, 30_000, now)
+    assert (actual_start, actual_end) == (end - 30_000, end)
 
 
 @pytest.mark.parametrize("extra_ms", [0, 1])
@@ -295,6 +321,43 @@ def test_invalid_pages_fail_live_or_cached(tmp_path, monkeypatch, body, match, c
         list(client.pages(path, params))
     assert client.requests == 0
     assert sorted(Path("data/cache").iterdir()) == ([entry] if entry is not None else [])
+
+
+@pytest.mark.parametrize("offset", [-1, 60_000])
+def test_cli_rejects_bad_wire_rows_without_writing_files(tmp_path, monkeypatch, offset):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("OXARCHIVE_API_KEY", "test-only")
+    stamp = "2026-12-10T12:00:00Z"
+    monkeypatch.setattr(sys, "argv", ["second_bars.py", "--start", stamp, "--minutes", "1"])
+    good = fill(1, stamp)
+    bad = fill(2, second_bars.iso(utc_ms(stamp) + offset))
+
+    def response(session, url, **kwargs):
+        assert url.endswith("/trades/BTC")
+        return Response(page([good, bad]))
+
+    monkeypatch.setattr(second_bars.oxa.requests.Session, "get", response)
+    with pytest.raises(SystemExit, match="outside the requested wire bounds") as exc:
+        second_bars.main()
+    assert exc.value.code != 0
+    assert not any(path.is_file() for path in tmp_path.rglob("*"))
+
+
+def test_short_window_summary_names_skipped_reference(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("OXARCHIVE_API_KEY", "test-only")
+    stamp = "2026-12-10T12:00:00Z"
+    start = utc_ms(stamp)
+    monkeypatch.setattr(sys, "argv", ["second_bars.py", "--start", stamp, "--minutes", "0.5"])
+    cache_page("/v1/hyperliquid/trades/BTC", {"start": start, "end": start + 29_999, "limit": 1000},
+               page([fill(1, stamp)]))
+    monkeypatch.setattr(second_bars.oxa.requests.Session, "get", lambda *a, **kw: pytest.fail("must use cache"))
+    monkeypatch.setattr(second_bars, "draw_chart", lambda *args: args[-1].touch())
+    second_bars.main()
+    checks = json.loads(Path("output/summary.json").read_text())["checks"]
+    assert checks["passed"] is True
+    assert checks["skipped"] == ["one_minute_reference"]
+    assert checks["one_minute_reference"]["status"] == "skipped"
 
 
 @pytest.mark.parametrize("control,reason", [
