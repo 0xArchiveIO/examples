@@ -8,12 +8,20 @@
   "window_rule": "12:00 UTC on the latest whole day finalized by Lighter and before today.",
   "duration_minutes": "3",
   "finalized_through": "2026-12-10T23:59:59.999Z",
-  "chart_selection_rule": "First complete UTC minute with a trade on a 15s boundary and an empty 1s slot. Otherwise, show the UTC minute containing the first trade, clipped to the window.",
+  "chart_selection_rule": "First complete 30-second span aligned to :00 or :30 UTC with both a trade exactly on a 15s boundary and an empty 1s slot. Otherwise, show the aligned 30-second span containing the first trade, clipped to the window.",
   "chart_span": {
     "start_inclusive": "2026-12-10T12:00:00.000Z",
-    "end_exclusive": "2026-12-10T12:01:00.000Z",
+    "end_exclusive": "2026-12-10T12:00:30.000Z",
     "boundary_trade": null,
-    "meets_both_cases": false
+    "meets_both_cases": false,
+    "empty_1s_slots": [
+      "2026-12-10T12:00:26.000Z"
+    ],
+    "bars": {
+      "1s": 30,
+      "5s": 6,
+      "15s": 2
+    }
   },
   "tie_order": "Ascending milliseconds, then first occurrence of each trade_id in paged API order.",
   "trade_rows": {

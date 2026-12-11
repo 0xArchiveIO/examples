@@ -11,23 +11,27 @@ import csv
 import json
 import math
 from collections import Counter, defaultdict
+from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import quote
 
 import oxa
 
 EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
 MINUTE = 60_000
+CHART_SPAN = 30_000
 DEFAULT_INTERVALS = (1, 5, 15)
 VENUES = {"hyperliquid": "Hyperliquid", "lighter": "Lighter"}
 CANDLE_TYPES = {"trade", "liquidation"}
 ZERO = Decimal(0)
 COMPARE_FIELDS = ("open", "high", "low", "close", "volume", "trade_count")
-CHART_RULE = ("First complete UTC minute with a trade on a 15s boundary and an empty 1s slot. "
-              "Otherwise, show the UTC minute containing the first trade, clipped to the window.")
+CHART_RULE = ("First complete 30-second span aligned to :00 or :30 UTC with both a trade exactly "
+              "on a 15s boundary and an empty 1s slot. Otherwise, show the aligned 30-second span "
+              "containing the first trade, clipped to the window.")
 
 
 def utc_ms(value):
@@ -303,84 +307,157 @@ def minute_check(client, venue, coin, seconds, start, end):
     return {**checks, "status": "fail" if checks["mismatches"] else "pass"}
 
 
+@dataclass(frozen=True)
+class ChartSpan:
+    start: int
+    end: int
+    boundary_trade: Trade | None
+    meets_both_cases: bool
+
+
 def chart_selection(trades, one_second, start, end):
     if not trades:
         return None
-    boundary_by_minute = {}
+    boundary_by_span = {}
     for trade in trades:
         if trade.ms % 15_000 == 0:
-            boundary_by_minute.setdefault(trade.ms // MINUTE * MINUTE, trade.ms)
-    for stamp in full_minutes(start, end):
-        if stamp in boundary_by_minute and any(one_second[t].empty for t in range(stamp, stamp + MINUTE, 1000)):
-            return stamp, stamp + MINUTE, boundary_by_minute[stamp], True
-    first_minute = trades[0].ms // MINUTE * MINUTE
-    return max(start, first_minute), min(end, first_minute + MINUTE), boundary_by_minute.get(first_minute), False
+            boundary_by_span.setdefault(trade.ms // CHART_SPAN * CHART_SPAN, trade)
+    first_complete = (start + CHART_SPAN - 1) // CHART_SPAN * CHART_SPAN
+    for stamp in range(first_complete, end - CHART_SPAN + 1, CHART_SPAN):
+        if stamp in boundary_by_span and any(one_second[t].empty for t in range(stamp, stamp + CHART_SPAN, 1000)):
+            return ChartSpan(stamp, stamp + CHART_SPAN, boundary_by_span[stamp], True)
+    stamp = trades[0].ms // CHART_SPAN * CHART_SPAN
+    return ChartSpan(max(start, stamp), min(end, stamp + CHART_SPAN), boundary_by_span.get(stamp), False)
 
 
-def draw_chart(bars, selection, venue, coin, path):
+def clock(ms):
+    return utc(ms).strftime("%H:%M:%S")
+
+
+def chart_details(bars, span):
+    if span is None:
+        return None
+    return {"start_inclusive": iso(span.start), "end_exclusive": iso(span.end),
+            "boundary_trade": iso(span.boundary_trade.ms) if span.boundary_trade else None,
+            "meets_both_cases": span.meets_both_cases,
+            "empty_1s_slots": [iso(t) for t in slots(span.start, span.end, 1000) if bars[1][t].empty],
+            "bars": {f"{sec}s": len(slots(span.start, span.end, sec * 1000)) for sec in DEFAULT_INTERVALS}}
+
+
+@contextmanager
+def chart_fonts(family):
+    """Keep one family for the chart, including hosts with variable-only Geist."""
+    from fontTools.ttLib import TTFont
+    from fontTools.varLib.instancer import instantiateVariableFont
+    from matplotlib import font_manager as fm
+
+    regular = fm.findfont(fm.FontProperties(family=family), fallback_to_default=False)
+    if any(face.name == family and face.weight == 700 for face in fm.fontManager.ttflist):
+        yield family, fm.findfont(fm.FontProperties(family=family, weight="bold"), fallback_to_default=False)
+        return
+    with TTFont(str(regular)) as font:
+        axes = font["fvar"].axes if "fvar" in font else ()
+        if any(axis.axisTag == "wght" and axis.minValue <= 700 <= axis.maxValue for axis in axes):
+            # Agg otherwise paints only the default weight of this variable face.
+            with TemporaryDirectory(prefix="second-bars-font-") as tmp:
+                bold = Path(tmp) / "Bold.ttf"
+                location = {axis.axisTag: 700 if axis.axisTag == "wght" else axis.defaultValue for axis in axes}
+                instantiateVariableFont(font, location, inplace=True, updateFontNames=True).save(bold)
+                yield family, bold
+            return
+    fallback = "DejaVu Sans"
+    yield fallback, fm.findfont(fm.FontProperties(family=fallback, weight="bold"), fallback_to_default=False)
+
+
+def draw_chart(bars, span, venue, coin, path):
     from matplotlib.patches import Rectangle
     from matplotlib.ticker import FuncFormatter, MaxNLocator
 
-    start, end, boundary, _ = selection
+    start, end, boundary = span.start, span.end, span.boundary_trade
     plt = oxa.style()
-    plt.rcParams.update({"text.parse_math": False, "axes.formatter.useoffset": False})
-    fig, axes = plt.subplots(3, 1, sharex=True, figsize=(10, 7.5))
-    fig.subplots_adjust(left=.145, right=.925, top=.755, bottom=.175, hspace=.54)
-    fig.text(.05, .96, f"{VENUES[venue]} {coin} | Second bars", fontsize=28, weight="bold",
-             va="top", color=oxa.INK, family="DejaVu Sans")
-    if boundary is not None:
-        mark = utc(boundary).strftime("%H:%M:%S")
-        subtitle = f"Trade at {mark}.000 opens the {mark} bar"
-    else:
-        subtitle = "Bars use trade timestamps on the UTC grid"
-    fig.text(.05, .89, subtitle, fontsize=21, va="top", color=oxa.INK)
-    visible = {sec: [(t, bar) for t, bar in bars[sec].items() if t + sec * 1000 > start and t < end]
-               for sec in DEFAULT_INTERVALS}
-    gap_times = [utc(t).strftime("%H:%M:%S") for t, bar in visible[1] if bar.empty]
-    if gap_times:
-        gap_note = f"Hatched: no trades at {gap_times[0]} UTC" if len(gap_times) == 1 else "Hatched slots: no trades"
-        fig.text(.05, .833, gap_note, fontsize=18, va="top", color=oxa.INK)
-    prices = [float(price) for items in visible.values() for _, bar in items if not bar.empty
-              for price in (bar.low, bar.high)]
-    spread = max(prices) - min(prices)
-    pad = spread * .10 if spread else max(abs(prices[0]) * .0002, 1e-12)
-    decimals = max(0, min(12, 1 - math.floor(math.log10(max(spread, pad)))))
-    for ax, (sec, items) in zip(axes, visible.items()):
-        ax.set_title(f"{sec}s bars", fontsize=21, pad=1, color=oxa.INK, family="DejaVu Sans")
-        for stamp, bar in items:
-            left = (max(start, stamp) - start) / 1000
-            right = (min(end, stamp + sec * 1000) - start) / 1000
-            if bar.empty:
-                ax.axvspan(left, right, facecolor="#FFF7ED", edgecolor=oxa.AMBER,
-                           hatch="///", linewidth=0, zorder=0)
-                continue
-            o, h, low, c = map(float, (bar.open, bar.high, bar.low, bar.close))
-            color = oxa.GREEN if c > o else oxa.RED if c < o else oxa.INK
-            mid, width = (left + right) / 2, (right - left) * .64
-            ax.vlines(mid, low, h, color=color, linewidth=1.65, zorder=2)
-            if o == c:
-                ax.hlines(o, mid - width / 2, mid + width / 2, color=color, linewidth=2, zorder=3)
-            else:
-                ax.add_patch(Rectangle((mid - width / 2, min(o, c)), width, abs(c - o),
-                                       facecolor=color, edgecolor=color, linewidth=.65, zorder=3))
+    style = {"text.parse_math": False, "axes.formatter.useoffset": False, "savefig.bbox": None,
+             "axes.edgecolor": "#D4D4D4", "grid.color": "#E6E6E6", "hatch.linewidth": 1.2}
+    with chart_fonts(plt.rcParams["font.family"][0]) as (family, bold), plt.rc_context(style):
+        plt.rcParams["font.family"] = family
+        fig, axes = plt.subplots(3, 1, sharex=True, figsize=(7.5, 8))
+        w = 16  # At 160 dpi on a 1200px canvas, 16 pt becomes 11.56 px at 390px wide.
+        left, width = .175, .752
+        gray = "#4B4B4B"
+        start_time = clock(start) + (f".{start % 1000:03d}" if start % 1000 else "")
+        end_time = clock(end) + (f".{end % 1000:03d}" if end % 1000 else "")
+        date = f"{utc(start):%B} {utc(start).day}, {utc(start):%Y}"
+        fig.text(.05, .962, f"{VENUES[venue]} {coin}, 1s, 5s and 15s\nbars from trades",
+                 fontsize=24, font=Path(bold), va="top", color=oxa.INK, linespacing=.94)
+        fig.text(.05, .846, f"{date}, {start_time} to {end_time} UTC", fontsize=w, va="top", color=gray)
+        fig.text(.05, .801, "Green up, red down, black tick: one price traded in that second.",
+                 fontsize=w, va="top", color=oxa.INK)
+
+        visible = {sec: [(t, bars[sec][t]) for t in slots(start, end, sec * 1000)] for sec in DEFAULT_INTERVALS}
+        prices = [float(p) for items in visible.values() for _, bar in items if not bar.empty
+                  for p in (bar.low, bar.high)]
+        spread = max(prices) - min(prices)
+        pad = spread * .10 if spread else max(abs(prices[0]) * .0002, 1e-12)
+        decimals = max(0, min(12, 1 - math.floor(math.log10(max(spread, pad)))))
+        callouts = []
         if boundary is not None:
-            ax.axvline((boundary - start) / 1000, color=oxa.INK, linestyle=(0, (4, 4)), linewidth=1.45)
-        ax.set_ylim(min(prices) - pad, max(prices) + pad)
-        ax.set_xlim(0, (end - start) / 1000)
-        ax.yaxis.set_major_locator(MaxNLocator(4, min_n_ticks=2))
-        ax.yaxis.set_major_formatter(FuncFormatter(lambda y, _: f"{y:,.{decimals}f}"))
-        ax.tick_params(axis="both", labelsize=18, labelcolor=oxa.INK)
-    ax = axes[-1]
-    tick_ms = [t for t in range((start + 14_999) // 15_000 * 15_000, end + 1, 15_000)]
-    if len(tick_ms) < 2:
-        tick_ms = [start, end] if end - start >= 1000 else [start]
-    ax.set_xticks([(t - start) / 1000 for t in tick_ms], [utc(t).strftime("%H:%M:%S") for t in tick_ms])
-    fig.text(.535, .088, "UTC", fontsize=18, ha="center", color=oxa.INK)
-    fig.text(.05, .027, f"Source: 0xArchive REST trades | {utc(start):%Y-%m-%d}",
-             fontsize=18, color=oxa.MUTED)
-    with plt.rc_context({"savefig.bbox": None}):
+            at = clock(boundary.ms)
+            callouts.append(((boundary.ms - start) / 1000, f"Trade at {at}.000\nopens the {at} bar", oxa.AMBER))
+        gap = next((stamp for stamp, bar in visible[1] if bar.empty), None)
+        if gap is not None:
+            mid = (max(start, gap) + min(end, gap + 1000)) / 2
+            callouts.append(((mid - start) / 1000, f"{clock(gap)}:\nno trades, no bar", gray))
+        for ax, (sec, items), (bottom, top) in zip(axes, visible.items(),
+                                                   ((.470, .630), (.314, .413), (.175, .257))):
+            ax.set_position((left, bottom, width, top - bottom))
+            heading = .755 if sec == 1 else top + .043
+            fig.text(left, heading, f"{sec}s bars", fontsize=18, font=Path(bold), va="top", color=oxa.INK)
+            for stamp, bar in items:
+                lo = (max(start, stamp) - start) / 1000
+                hi = (min(end, stamp + sec * 1000) - start) / 1000
+                mid, body = (lo + hi) / 2, (hi - lo) * (.42 if sec == 1 else .52)
+                if bar.empty:
+                    if sec == 1:
+                        ax.axvspan(lo, hi, facecolor="#F0F0F0", edgecolor="#B3B3B3",
+                                   hatch="///", linewidth=0, zorder=0)
+                    continue
+                o, h, low, c = map(float, (bar.open, bar.high, bar.low, bar.close))
+                color = oxa.GREEN if c > o else oxa.RED if c < o else oxa.INK
+                if low != h:
+                    ax.vlines(mid, low, h, color=color, linewidth=2.9, zorder=2)
+                if o == c:
+                    ax.hlines(o, mid - body / 2, mid + body / 2, color=color, linewidth=1.9, zorder=3)
+                else:
+                    ax.add_patch(Rectangle((mid - body / 2, min(o, c)), body, abs(c - o),
+                                           facecolor=color, edgecolor=color, linewidth=.65, zorder=3))
+            if boundary is not None:
+                x = (boundary.ms - start) / 1000
+                ax.axvline(x, color=oxa.AMBER, linestyle="-", linewidth=2, zorder=4)
+                ax.plot(x, float(boundary.price), "o", markersize=8, markerfacecolor=oxa.AMBER,
+                        markeredgecolor="white", markeredgewidth=1.2, zorder=5, clip_on=False)
+            ax.set_ylim(min(prices) - pad, max(prices) + pad)
+            ax.set_xlim(0, (end - start) / 1000)
+            ax.yaxis.set_major_locator(MaxNLocator(2, min_n_ticks=2))
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda y, _: f"{y:,.{decimals}f}"))
+            ax.tick_params(axis="both", labelsize=w, labelcolor=oxa.INK, color="#999999")
+        for index, (x, label, color) in enumerate(sorted(callouts)):
+            label_x = (.27, .72)[index] if len(callouts) == 2 else min(.80, max(.20, x * 1000 / (end - start)))
+            axes[0].annotate(label, xy=(x, 1), xycoords=("data", "axes fraction"),
+                             xytext=(label_x, 1.46), textcoords="axes fraction", annotation_clip=False,
+                             ha="center", va="top", fontsize=w, color=oxa.INK, linespacing=1.0,
+                             arrowprops={"arrowstyle": "-|>" if color == gray else "-", "color": color,
+                                         "linewidth": 1.4, "relpos": (.5, 0), "shrinkA": 2, "shrinkB": 0})
+        fig.supylabel("USD", x=.018, y=.414, fontsize=w, color=gray)
+        tick_ms = list(range((start + 4999) // 5000 * 5000, end + 1, 5000)) or [start]
+        tick_labels = [clock(t) if t in (tick_ms[0], tick_ms[-1]) or t % MINUTE == 0 else utc(t).strftime(":%S")
+                       for t in tick_ms]
+        axes[-1].set_xticks([(t - start) / 1000 for t in tick_ms], tick_labels)
+        axes[-1].tick_params(axis="x", pad=7)
+        fig.text(.05, .112, "Source: 0xArchive trades API. Empty bars have no open,\n"
+                           "high, low or close; the CSV carries the last trade price\n"
+                           "in a separate prev_close column.",
+                 fontsize=w, va="top", color=gray, linespacing=1.0)
         fig.savefig(path)
-    plt.close(fig)
+        plt.close(fig)
 
 
 def write_csv(path, bars, skip_empty):
@@ -441,10 +518,7 @@ def main():
         "venue": args.venue, "coin": args.coin, "window": {"start_inclusive": iso(start), "end_exclusive": iso(end)},
         "window_rule": window_rule, "duration_minutes": Decimal(args.minutes),
         "finalized_through": iso(watermark) if watermark is not None else None,
-        "chart_selection_rule": CHART_RULE,
-        "chart_span": {"start_inclusive": iso(selected[0]), "end_exclusive": iso(selected[1]),
-                       "boundary_trade": iso(selected[2]) if selected[2] is not None else None,
-                       "meets_both_cases": selected[3]} if selected else None,
+        "chart_selection_rule": CHART_RULE, "chart_span": chart_details(bars, selected),
         "tie_order": "Ascending milliseconds, then first occurrence of each trade_id in paged API order.",
         "trade_rows": trade_stats, "input_totals": input_totals, "intervals": interval_stats,
         "csv_intervals_seconds": intervals, "skip_empty_csv_rows": args.skip_empty,
