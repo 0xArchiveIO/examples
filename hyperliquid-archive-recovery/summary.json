@@ -1,0 +1,1615 @@
+{
+  "archive_latest_day": "2026-12-02",
+  "start": "2026-12-03",
+  "end_exclusive": "2026-12-13",
+  "utc_days": 10,
+  "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "HYPE",
+    "XRP",
+    "DOGE"
+  ],
+  "book_coins": [
+    "BTC"
+  ],
+  "book_days_parameter": null,
+  "book_start": "2026-12-03",
+  "book_days_queried": 10,
+  "run_started_at": "2026-12-13T17:52:28.787Z",
+  "usage": {
+    "credits_if_cache_empty": 2049,
+    "pages_if_cache_empty": 2049,
+    "credits_this_run": 0,
+    "pages_from_api": 0,
+    "pages_from_cache": 2049,
+    "http_attempts": 0,
+    "http_statuses": {},
+    "pages_with_account_credit_header": 0,
+    "account_credit_delta_after_first_response": null,
+    "by_route": {
+      "oi": {
+        "pages": 120,
+        "credits": 120,
+        "fresh_credits": 0
+      },
+      "funding": {
+        "pages": 120,
+        "credits": 120,
+        "fresh_credits": 0
+      },
+      "book": {
+        "pages": 1797,
+        "credits": 1797,
+        "fresh_credits": 0
+      },
+      "trades": {
+        "pages": 12,
+        "credits": 12,
+        "fresh_credits": 0
+      }
+    }
+  },
+  "cold_run": {
+    "started_at": "2026-12-13T17:32:43.101Z",
+    "usage": {
+      "credits_if_cache_empty": 2049,
+      "pages_if_cache_empty": 2049,
+      "credits_this_run": 2049,
+      "pages_from_api": 2049,
+      "pages_from_cache": 0,
+      "http_attempts": 2049,
+      "http_statuses": {
+        "200": 2049
+      },
+      "pages_with_account_credit_header": 2049,
+      "account_credit_delta_after_first_response": 2053,
+      "by_route": {
+        "oi": {
+          "pages": 120,
+          "credits": 120,
+          "fresh_credits": 120
+        },
+        "funding": {
+          "pages": 120,
+          "credits": 120,
+          "fresh_credits": 120
+        },
+        "book": {
+          "pages": 1797,
+          "credits": 1797,
+          "fresh_credits": 1797
+        },
+        "trades": {
+          "pages": 12,
+          "credits": 12,
+          "fresh_credits": 12
+        }
+      }
+    }
+  },
+  "plan_assumptions": {
+    "selected_guard": "free",
+    "free_rolling_days": 30,
+    "free_daily_boundary_utc": "00:00",
+    "free_credits_per_month": 50000,
+    "free_requests_per_second": 15,
+    "free_concurrent_queries": 3,
+    "default_credit_target": 2500,
+    "run_credit_limit": 2500,
+    "rows_per_credit": 1000,
+    "minimum_credits_per_page": 1
+  },
+  "minutes_per_day": 1440,
+  "context_columns": [
+    "time",
+    "coin",
+    "funding",
+    "open_interest",
+    "prev_day_px",
+    "day_ntl_vlm",
+    "premium",
+    "oracle_px",
+    "mark_px",
+    "mid_px",
+    "impact_bid_px",
+    "impact_ask_px"
+  ],
+  "book_depth_cap_per_side": 20,
+  "node_grid_ms": 500,
+  "merged_book_gap_threshold_ms": 1500,
+  "totals": {
+    "contexts": {
+      "cells": 60,
+      "rows_written": 86382,
+      "full_minute_cells": 48,
+      "partial_cells": 12,
+      "empty_cells": 0,
+      "max_inter_row_gap_ms": 220170,
+      "unmatched_rows": 0,
+      "trade_check_windows": 12
+    },
+    "book": {
+      "cells": 10,
+      "rows_written": 1792994,
+      "full_minute_cells": 10,
+      "partial_cells": 0,
+      "empty_cells": 0,
+      "max_inter_row_gap_ms": 12406,
+      "rows_by_source": {
+        "venue": 65827,
+        "node": 1727167
+      },
+      "merged_gaps_over_threshold": 34,
+      "max_venue_inter_row_gap_ms": 173404
+    }
+  },
+  "checks": {
+    "half_open_window": true,
+    "exact_context_join": true,
+    "depth_and_finite_book_decimals": true,
+    "page_integrity": true
+  },
+  "cells": [
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60892,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-03",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60892,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-03",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60892,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-03",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60892,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-03",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60892,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-03",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60892,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-03",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179774,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 8000,
+      "rows_by_source": {
+        "venue": 6992,
+        "node": 172782
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179774
+        },
+        "asks": {
+          "20": 179774
+        }
+      },
+      "max_venue_inter_row_gap_ms": 43115,
+      "merged_gaps_over_threshold": [
+        {
+          "previous_row": "2026-12-03T21:05:02.000Z",
+          "next_row": "2026-12-03T21:05:10.000Z",
+          "gap_ms": 8000
+        },
+        {
+          "previous_row": "2026-12-03T21:57:47.000Z",
+          "next_row": "2026-12-03T21:57:49.000Z",
+          "gap_ms": 2000
+        }
+      ],
+      "day": "2026-12-03",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60877,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-04",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60877,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-04",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60877,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-04",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60877,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-04",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60877,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-04",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60877,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-04",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179783,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 3000,
+      "rows_by_source": {
+        "venue": 6988,
+        "node": 172795
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179783
+        },
+        "asks": {
+          "20": 179783
+        }
+      },
+      "max_venue_inter_row_gap_ms": 54361,
+      "merged_gaps_over_threshold": [
+        {
+          "previous_row": "2026-12-04T21:55:03.500Z",
+          "next_row": "2026-12-04T21:55:06.500Z",
+          "gap_ms": 3000
+        }
+      ],
+      "day": "2026-12-04",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1438,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-05T08:40:00.000Z",
+          "end_exclusive": "2026-12-05T08:42:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 220170,
+      "open_interest_rows": 1438,
+      "funding_rows": 1438,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-05",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1438,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-05T08:40:00.000Z",
+          "end_exclusive": "2026-12-05T08:42:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 220170,
+      "open_interest_rows": 1438,
+      "funding_rows": 1438,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-05",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1438,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-05T08:40:00.000Z",
+          "end_exclusive": "2026-12-05T08:42:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 220170,
+      "open_interest_rows": 1438,
+      "funding_rows": 1438,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-05",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1438,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-05T08:40:00.000Z",
+          "end_exclusive": "2026-12-05T08:42:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 220170,
+      "open_interest_rows": 1438,
+      "funding_rows": 1438,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-05",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1438,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-05T08:40:00.000Z",
+          "end_exclusive": "2026-12-05T08:42:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 220170,
+      "open_interest_rows": 1438,
+      "funding_rows": 1438,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-05",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1438,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-05T08:40:00.000Z",
+          "end_exclusive": "2026-12-05T08:42:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 220170,
+      "open_interest_rows": 1438,
+      "funding_rows": 1438,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-05",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179681,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 12406,
+      "rows_by_source": {
+        "venue": 6972,
+        "node": 172709
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179681
+        },
+        "asks": {
+          "20": 179681
+        }
+      },
+      "max_venue_inter_row_gap_ms": 160560,
+      "merged_gaps_over_threshold": [
+        {
+          "previous_row": "2026-12-05T05:31:37.500Z",
+          "next_row": "2026-12-05T05:31:41.000Z",
+          "gap_ms": 3500
+        },
+        {
+          "previous_row": "2026-12-05T09:15:21.000Z",
+          "next_row": "2026-12-05T09:15:29.253Z",
+          "gap_ms": 8253
+        },
+        {
+          "previous_row": "2026-12-05T09:15:29.253Z",
+          "next_row": "2026-12-05T09:15:41.627Z",
+          "gap_ms": 12374
+        },
+        {
+          "previous_row": "2026-12-05T09:15:41.627Z",
+          "next_row": "2026-12-05T09:15:54.033Z",
+          "gap_ms": 12406
+        },
+        {
+          "previous_row": "2026-12-05T09:15:54.033Z",
+          "next_row": "2026-12-05T09:15:59.000Z",
+          "gap_ms": 4967
+        },
+        {
+          "previous_row": "2026-12-05T17:15:19.000Z",
+          "next_row": "2026-12-05T17:15:21.384Z",
+          "gap_ms": 2384
+        },
+        {
+          "previous_row": "2026-12-05T17:15:21.384Z",
+          "next_row": "2026-12-05T17:15:24.500Z",
+          "gap_ms": 3116
+        }
+      ],
+      "day": "2026-12-05",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60836,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-06",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60836,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-06",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60836,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-06",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60836,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-06",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60836,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-06",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60836,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-06",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179786,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 500,
+      "rows_by_source": {
+        "venue": 6986,
+        "node": 172800
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179786
+        },
+        "asks": {
+          "20": 179786
+        }
+      },
+      "max_venue_inter_row_gap_ms": 78250,
+      "merged_gaps_over_threshold": [],
+      "day": "2026-12-06",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61097,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-07",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61097,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-07",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61097,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-07",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61097,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-07",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61097,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-07",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61097,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-07",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179790,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 500,
+      "rows_by_source": {
+        "venue": 6990,
+        "node": 172800
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179790
+        },
+        "asks": {
+          "20": 179790
+        }
+      },
+      "max_venue_inter_row_gap_ms": 65166,
+      "merged_gaps_over_threshold": [],
+      "day": "2026-12-07",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60913,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-08",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60913,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-08",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60913,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-08",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60913,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-08",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60913,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-08",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60913,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-08",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179795,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 500,
+      "rows_by_source": {
+        "venue": 6995,
+        "node": 172800
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179795
+        },
+        "asks": {
+          "20": 179795
+        }
+      },
+      "max_venue_inter_row_gap_ms": 54230,
+      "merged_gaps_over_threshold": [],
+      "day": "2026-12-08",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61214,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-09",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61214,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-09",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61214,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-09",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61214,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-09",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61214,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-09",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61214,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-09",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179071,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 4000,
+      "rows_by_source": {
+        "venue": 6989,
+        "node": 172082
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179071
+        },
+        "asks": {
+          "20": 179071
+        }
+      },
+      "max_venue_inter_row_gap_ms": 51643,
+      "merged_gaps_over_threshold": [
+        {
+          "previous_row": "2026-12-09T17:18:43.157Z",
+          "next_row": "2026-12-09T17:18:45.000Z",
+          "gap_ms": 1843
+        },
+        {
+          "previous_row": "2026-12-09T17:21:31.000Z",
+          "next_row": "2026-12-09T17:21:33.000Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T17:22:19.000Z",
+          "next_row": "2026-12-09T17:22:23.000Z",
+          "gap_ms": 4000
+        },
+        {
+          "previous_row": "2026-12-09T17:24:15.971Z",
+          "next_row": "2026-12-09T17:24:18.000Z",
+          "gap_ms": 2029
+        },
+        {
+          "previous_row": "2026-12-09T17:32:15.500Z",
+          "next_row": "2026-12-09T17:32:17.908Z",
+          "gap_ms": 2408
+        },
+        {
+          "previous_row": "2026-12-09T18:24:20.500Z",
+          "next_row": "2026-12-09T18:24:22.368Z",
+          "gap_ms": 1868
+        },
+        {
+          "previous_row": "2026-12-09T19:20:49.000Z",
+          "next_row": "2026-12-09T19:20:51.000Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T19:21:22.000Z",
+          "next_row": "2026-12-09T19:21:24.500Z",
+          "gap_ms": 2500
+        },
+        {
+          "previous_row": "2026-12-09T19:21:31.000Z",
+          "next_row": "2026-12-09T19:21:32.971Z",
+          "gap_ms": 1971
+        },
+        {
+          "previous_row": "2026-12-09T19:21:46.000Z",
+          "next_row": "2026-12-09T19:21:48.500Z",
+          "gap_ms": 2500
+        },
+        {
+          "previous_row": "2026-12-09T19:21:57.700Z",
+          "next_row": "2026-12-09T19:21:59.500Z",
+          "gap_ms": 1800
+        },
+        {
+          "previous_row": "2026-12-09T19:23:41.000Z",
+          "next_row": "2026-12-09T19:23:43.000Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T20:33:18.500Z",
+          "next_row": "2026-12-09T20:33:20.500Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T20:35:24.000Z",
+          "next_row": "2026-12-09T20:35:26.500Z",
+          "gap_ms": 2500
+        },
+        {
+          "previous_row": "2026-12-09T20:35:54.154Z",
+          "next_row": "2026-12-09T20:35:56.000Z",
+          "gap_ms": 1846
+        },
+        {
+          "previous_row": "2026-12-09T20:36:36.000Z",
+          "next_row": "2026-12-09T20:36:38.000Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T20:36:43.595Z",
+          "next_row": "2026-12-09T20:36:45.500Z",
+          "gap_ms": 1905
+        },
+        {
+          "previous_row": "2026-12-09T20:37:57.834Z",
+          "next_row": "2026-12-09T20:38:00.500Z",
+          "gap_ms": 2666
+        },
+        {
+          "previous_row": "2026-12-09T20:39:26.500Z",
+          "next_row": "2026-12-09T20:39:29.000Z",
+          "gap_ms": 2500
+        },
+        {
+          "previous_row": "2026-12-09T20:51:35.500Z",
+          "next_row": "2026-12-09T20:51:37.500Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T21:07:00.000Z",
+          "next_row": "2026-12-09T21:07:02.000Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T21:20:19.000Z",
+          "next_row": "2026-12-09T21:20:21.000Z",
+          "gap_ms": 2000
+        },
+        {
+          "previous_row": "2026-12-09T21:21:26.500Z",
+          "next_row": "2026-12-09T21:21:29.000Z",
+          "gap_ms": 2500
+        },
+        {
+          "previous_row": "2026-12-09T21:21:31.000Z",
+          "next_row": "2026-12-09T21:21:33.000Z",
+          "gap_ms": 2000
+        }
+      ],
+      "day": "2026-12-09",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61398,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-10",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61398,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-10",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61398,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-10",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61398,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-10",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61398,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-10",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 61398,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-10",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 179788,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 1000,
+      "rows_by_source": {
+        "venue": 6989,
+        "node": 172799
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 179788
+        },
+        "asks": {
+          "20": 179788
+        }
+      },
+      "max_venue_inter_row_gap_ms": 61386,
+      "merged_gaps_over_threshold": [],
+      "day": "2026-12-10",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60977,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-11",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60977,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-11",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60977,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-11",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60977,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-11",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60977,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-11",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1440,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 60977,
+      "open_interest_rows": 1440,
+      "funding_rows": 1440,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-11",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 178021,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 500,
+      "rows_by_source": {
+        "venue": 5221,
+        "node": 172800
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 178021
+        },
+        "asks": {
+          "20": 178021
+        }
+      },
+      "max_venue_inter_row_gap_ms": 49276,
+      "merged_gaps_over_threshold": [],
+      "day": "2026-12-11",
+      "coin": "BTC",
+      "dataset": "book"
+    },
+    {
+      "rows_written": 1439,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-12T08:04:00.000Z",
+          "end_exclusive": "2026-12-12T08:06:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 190329,
+      "open_interest_rows": 1439,
+      "funding_rows": 1439,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-12",
+      "coin": "BTC",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1439,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-12T08:04:00.000Z",
+          "end_exclusive": "2026-12-12T08:06:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 190329,
+      "open_interest_rows": 1439,
+      "funding_rows": 1439,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-12",
+      "coin": "ETH",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1439,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-12T08:04:00.000Z",
+          "end_exclusive": "2026-12-12T08:06:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 190329,
+      "open_interest_rows": 1439,
+      "funding_rows": 1439,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-12",
+      "coin": "SOL",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1439,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-12T08:04:00.000Z",
+          "end_exclusive": "2026-12-12T08:06:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 190329,
+      "open_interest_rows": 1439,
+      "funding_rows": 1439,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-12",
+      "coin": "HYPE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1439,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-12T08:04:00.000Z",
+          "end_exclusive": "2026-12-12T08:06:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 190329,
+      "open_interest_rows": 1439,
+      "funding_rows": 1439,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-12",
+      "coin": "XRP",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 1439,
+      "minutes_covered": 1438,
+      "minutes_missing": 2,
+      "missing_minute_intervals": [
+        {
+          "start": "2026-12-12T08:04:00.000Z",
+          "end_exclusive": "2026-12-12T08:06:00.000Z",
+          "missing_minutes": 2,
+          "distinct_trade_ids": 0
+        }
+      ],
+      "max_inter_row_gap_ms": 190329,
+      "open_interest_rows": 1439,
+      "funding_rows": 1439,
+      "unmatched": {
+        "open_interest_only": 0,
+        "funding_only": 0
+      },
+      "day": "2026-12-12",
+      "coin": "DOGE",
+      "dataset": "contexts"
+    },
+    {
+      "rows_written": 177505,
+      "minutes_covered": 1440,
+      "minutes_missing": 0,
+      "missing_minute_intervals": [],
+      "max_inter_row_gap_ms": 500,
+      "rows_by_source": {
+        "venue": 4705,
+        "node": 172800
+      },
+      "depth_histogram": {
+        "bids": {
+          "20": 177505
+        },
+        "asks": {
+          "20": 177505
+        }
+      },
+      "max_venue_inter_row_gap_ms": 173404,
+      "merged_gaps_over_threshold": [],
+      "day": "2026-12-12",
+      "coin": "BTC",
+      "dataset": "book"
+    }
+  ],
+  "chart_note": "Dec 5, Dec 12: no trades returned for the missing context minutes (2 min each). Green: data in all 1,440 minutes, not every event."
+}
