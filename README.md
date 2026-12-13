@@ -46,7 +46,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [L4 Wallet Concentration](hyperliquid-l4-order-book/) | L4 orders with wallets | Hyperliquid | Any tier; Free covers the most recent 30 days | Share of near-mid size from the ten largest wallets, snapshot by snapshot |
 | [Liquidation Data and Cascades](hyperliquid-liquidation-data/) | Liquidation fills and candles | Hyperliquid | Any tier; Free covers the most recent 30 days | Daily long and short liquidation notional, cascades and the price move around them |
 | [HIP-3 Trading Hours](hip3-market-data/) | HIP-3 candles | Hyperliquid HIP-3 | Any tier; Free covers the most recent 30 days | Volume by hour of week and weekend moves for stock and index perps |
-| [Hyperliquid Archive Recovery](hyperliquid-archive-recovery/) | Asset contexts and L2 books | Hyperliquid | Any tier; Free covers the most recent 30 days | `asset_ctxs` CSVs and `l2Book` snapshots for the days missing from Hyperliquid's public archive, with a coverage chart |
+| [Hyperliquid Archive Gap Export](hyperliquid-archive-recovery/) | Asset contexts and L2 books | Hyperliquid | Any tier; Free covers the most recent 30 days | `asset_ctxs` CSVs and `l2Book` snapshots for the days missing from Hyperliquid's public archive, with a coverage chart |
 | [HIP-4 Outcome Prices](hip4-outcome-prices/) | Outcome candles and settlements | Hyperliquid HIP-4 | Any tier; Free covers the most recent 30 days | How well outcome prices predicted settlement, as Brier scores and a calibration chart |
 
 To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
@@ -139,9 +139,9 @@ Outputs:
 - Live event tape with per-type counts and deliveries per minute
 - Block-to-server latency split at `observed_at`, and the `late` flag on catch-up deliveries
 
-## Hyperliquid Archive Recovery
+## Hyperliquid Archive Gap Export
 
-Exports Hyperliquid days missing from the public archive bucket from 0xArchive's own data: CSVs with the 12 `asset_ctxs` columns and L2 book snapshots with up to 20 levels per side.
+Exports Hyperliquid core perp days missing from the public archive bucket, from the 0xArchive API: CSVs with the 12 `asset_ctxs` columns and L2 book snapshots with up to 20 levels per side. For December 3 to December 12, 2026, the BTC book has a snapshot in every minute, with 34 gaps longer than 1.5 seconds.
 
 <img alt="Minutes with data per UTC day, December 3 to December 12, 2026. Contexts for six perps have rows in every minute except 2 minutes on each of December 5 and December 12; the BTC book has rows in every minute" src="hyperliquid-archive-recovery/coverage.png" width="400">
 

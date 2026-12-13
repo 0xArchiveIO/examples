@@ -16,7 +16,7 @@ def code(text):
 
 cells = [
     md('''
-    # Recover days missing from the Hyperliquid public archive
+    # Export asset_ctxs and L2 books for the Hyperliquid archive gap
 
     Export `asset_ctxs` columns and L2 book snapshots for Hyperliquid
     core perps from the 0xArchive API. The window starts the day after
@@ -29,8 +29,7 @@ cells = [
     Install with `pip install -r requirements.txt` and put
     `OXARCHIVE_API_KEY` in this folder's `.env` or your environment.
 
-    The output is 0xArchive's own observations, not copies of the
-    archive files:
+    The rows come from 0xArchive's API, not from the archive files:
 
     - the context CSV has the archive's 12 columns in the archive's
       order, with `time` to the second;
@@ -59,6 +58,7 @@ cells = [
     ARCHIVE_LATEST_DAY = "2026-12-02"
     START = date.fromisoformat(ARCHIVE_LATEST_DAY) + timedelta(days=1)
     END = datetime.now(timezone.utc).date()  # 00:00 UTC, exclusive
+    # Published run: END = date(2026, 12, 13)
     COINS = ["BTC", "ETH", "SOL", "HYPE", "XRP", "DOGE"]
     BOOK_COINS = ["BTC"]
     BOOK_DAYS = None  # None = whole window; integer = most recent N days
@@ -70,8 +70,8 @@ cells = [
     md('''
     ## Fetch, check and write the files
 
-    0xArchive records one context row per coin each UTC minute; a few
-    minutes hold none or two. Open interest and funding rows are
+    0xArchive targets one context row per coin each UTC minute; a minute
+    can hold none or several. Open interest and funding rows are
     joined on exact coin and timestamp, and a row without a partner
     stops the run. `funding` is the rate observed that minute, not an
     hourly settlement.
@@ -108,9 +108,9 @@ cells = [
     it does not say why context rows are missing.
     '''),
     code('''
-    plot(summary, Path("coverage.png"))
-    write_summary(Path("summary.json"), summary)
-    display(Image(filename="coverage.png", width=780))
+    plot(summary, Path("data/coverage.png"))
+    write_summary(Path("data/summary.json"), summary)
+    display(Image(filename="data/coverage.png", width=780))
     '''),
 ]
 
