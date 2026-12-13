@@ -39,16 +39,17 @@ def chart_note(cells, minutes):
     text = []
     if silent:
         counts = set.union(*silent.values())
-        amount = f" ({counts.pop()} min each)" if len(counts) == 1 else ""
+        amount = f"{counts.pop()} minutes" if len(counts) == 1 else "minutes"
         text.append(
-            f"{labels(silent)}: no trades returned for the missing context "
-            f"minutes{amount}."
+            f"Amber, {labels(silent)}: {amount} without context rows; "
+            f"the trade API returned no trades in them."
         )
     if other:
-        text.append(f"{labels(other)}: other partial cells are amber.")
+        text.append(f"Amber, {labels(other)}: minutes without rows.")
     if not partial:
         text.append("No partial days in the queried cells.")
-    text.append(f"Green: data in all {minutes:,} minutes, not every event.")
+    text.append("Green: at least one row in every minute of the UTC day, "
+                "not every message.")
     return " ".join(text)
 
 
@@ -87,15 +88,15 @@ def plot(summary, path):
         tracked.append(artist)
         return artist
 
-    text(12, 25, "Hyperliquid data for the days", size=20, weight="bold")
-    text(12, 53, "missing from the public archive", size=20, weight="bold")
+    text(12, 25, "Minutes with data", size=20, weight="bold")
+    text(12, 53, "per UTC day", size=20, weight="bold")
     first, last = days[0], days[-1]
     span = f"{day_label(first)} to {day_label(last)}, {last.year}"
     if first.year != last.year:
         span = (f"{day_label(first)}, {first.year} to "
                 f"{day_label(last)}, {last.year}")
-    text(12, 87, "Minutes with data per UTC day,", size=12, color=SLATE)
-    text(12, 104, f"{span}. Source: 0xArchive API.", size=12, color=SLATE)
+    text(12, 87, f"Hyperliquid core perps, {span}.", size=12, color=SLATE)
+    text(12, 104, "Source: 0xArchive API.", size=12, color=SLATE)
 
     def rect(x, y, w, h, fill):
         fig.add_artist(Rectangle(
@@ -119,7 +120,7 @@ def plot(summary, path):
             row_labels.append(text(12, row_y, label, weight="bold"))
             if dataset == "book":
                 depth = summary["book_depth_cap_per_side"]
-                row_labels.append(text(12, y + 22, f"({depth} levels)",
+                row_labels.append(text(12, y + 22, f"(up to {depth}/side)",
                                        color=SLATE))
             for j, day in enumerate(batch):
                 x = grid_left + j * w
@@ -132,7 +133,8 @@ def plot(summary, path):
                     text(x + (w - 2) / 2, y + 15,
                          "none" if cell is not None else "n/q", ha="center")
                 elif missing:
-                    text(x + (w - 2) / 2, y + 8, f"-{missing}", ha="center")
+                    text(x + (w - 2) / 2, y + 8, f"\u2212{missing}",
+                         ha="center")
                     text(x + (w - 2) / 2, y + 22, "min", ha="center")
     y = top + panel_h * len(panels)
     for i, line in enumerate(footer):

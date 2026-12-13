@@ -182,7 +182,7 @@ class History:
             if not more:
                 break
             if tail is not None:
-                # Audit top-book continuation: start just before the cursor
+                # Tie-safe continuation: start just before the cursor
                 # to re-read the entire possibly clipped timestamp group.
                 assert str(tail) == str(cursor), f"Not a time cursor: {path}"
                 assert tail - 1 > query["start"], f"Stuck L2 boundary: {path}"

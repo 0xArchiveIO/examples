@@ -17,7 +17,7 @@
   "book_days_parameter": null,
   "book_start": "2026-12-03",
   "book_days_queried": 10,
-  "run_started_at": "2026-12-13T17:52:28.787Z",
+  "run_started_at": "2026-12-13T18:17:02.559Z",
   "usage": {
     "credits_if_cache_empty": 2049,
     "pages_if_cache_empty": 2049,
@@ -1611,5 +1611,5 @@
       "dataset": "book"
     }
   ],
-  "chart_note": "Dec 5, Dec 12: no trades returned for the missing context minutes (2 min each). Green: data in all 1,440 minutes, not every event."
+  "chart_note": "Amber, Dec 5, Dec 12: 2 minutes without context rows; the trade API returned no trades in them. Green: at least one row in every minute of the UTC day, not every message."
 }

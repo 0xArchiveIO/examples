@@ -18,20 +18,30 @@ cells = [
     md('''
     # Recover days missing from the Hyperliquid public archive
 
-    Fetch Hyperliquid core perpetuals from the 0xArchive REST API. The
-    default starts after the last reported archive day ([issue #192](
-    https://github.com/hyperliquid-dex/node/issues/192)) and ends at today's
-    UTC midnight, exclusive. Change the dates or symbols below. No S3
-    requests are made. Install with `pip install -r requirements.txt`, then
-    set `OXARCHIVE_API_KEY` in your environment or this folder's `.env`.
+    Export `asset_ctxs` columns and L2 book snapshots for Hyperliquid
+    core perps from the 0xArchive API. The window starts the day after
+    `ARCHIVE_LATEST_DAY`, the latest archive data day reported in
+    [hyperliquid-dex/node#192](
+    https://github.com/hyperliquid-dex/node/issues/192), and ends at
+    00:00 UTC today, so it grows by a day each midnight. Change the dates or coins in the next cell. The
+    notebook makes no S3 requests.
 
-    These are **0xArchive observations, not the original archive bytes**.
-    The context CSV uses the archive's column order. Time is exported to
-    UTC seconds for the importer, after the exact millisecond join. The L2
-    JSONL uses the inner `l2Book` shape plus `source`. `venue` identifies the
-    venue-message lineage; `node` identifies the node-derived 500 ms grid.
-    The API does not return the original outer time, version, or channel.
-    Keep recovered files local; API access does not grant redistribution.
+    Install with `pip install -r requirements.txt` and put
+    `OXARCHIVE_API_KEY` in this folder's `.env` or your environment.
+
+    The output is 0xArchive's own observations, not copies of the
+    archive files:
+
+    - the context CSV has the archive's 12 columns in the archive's
+      order, with `time` to the second;
+    - the book JSONL has the `l2Book` fields plus `source`: `venue`
+      for Hyperliquid's own book messages, `node` for snapshots from
+      0xArchive's Hyperliquid node on a 500 ms grid, up to 20 levels
+      per side;
+    - the archive's outer `time`, `ver_num` and channel fields are not
+      served.
+
+    Keep exported files local, under the 0xArchive Data License.
     '''),
     code('''
     from datetime import date, datetime, timedelta, timezone
@@ -58,21 +68,21 @@ cells = [
     check_parameters(START, END, COINS, BOOK_COINS, BOOK_DAYS, PLAN)
     '''),
     md('''
-    ## Fetch, validate, and write archive-like data
+    ## Fetch, check and write the files
 
-    Open interest and funding are polled near UTC minute +5 seconds.
-    Join them on the exact `(symbol, timestamp)`, not the minute bucket.
-    Unmatched counts are printed and a mismatch stops the run. Funding
-    here is an observation, not an hourly settlement.
+    0xArchive records one context row per coin each UTC minute; a few
+    minutes hold none or two. Open interest and funding rows are
+    joined on exact coin and timestamp, and a row without a partner
+    stops the run. `funding` is the rate observed that minute, not an
+    hourly settlement.
 
-    Pages use inclusive wire end `end - 1 ms` and send `start - 1 ms` to
-    include observations exactly at the requested start. Validate bounds,
-    count, cursor progress, and row shape before publishing files under
-    `data/`. For L2, resume one millisecond before the returned timestamp
-    cursor and re-read its entire last group: a node and venue row can
-    share a timestamp. Nothing is interpolated. For missing context
-    minutes, query trades over the same half-open interval and count
-    distinct `trade_id` values, not both fill legs.
+    Every page is checked for window bounds, row count, cursor progress
+    and row shape before the CSV and JSONL exports are written. API
+    pages are cached in `data/cache`. Book pages
+    resume one millisecond before the returned cursor, because a `node`
+    row and a `venue` row can share a timestamp. Nothing is
+    interpolated. For each market and missing context interval, the
+    notebook counts distinct `trade_id` values from the trade API.
     '''),
     code('''
     client = Client(cache_dir="data/cache")
@@ -89,13 +99,13 @@ cells = [
     md('''
     ## See which minutes have data
 
-    A green cell means at least one observation in each of the 1,440 UTC
-    minutes, not uninterrupted 500 ms coverage or every venue event.
-    Amber labels count missing minutes. The JSON summary also reports
-    the largest inter-row gap, book source counts, merged gaps above
-    1,500 ms, and the largest gap between venue-sourced rows. No trade
-    rows are shown or committed. A zero count for a context gap reports
-    what the API returned; it does not identify the cause of a pause.
+    Green: at least one row in every one of the day's 1,440 UTC minutes.
+    That is not every book message or every 500 ms snapshot. Amber cells
+    show how many minutes have no rows. `summary.json` also lists the
+    longest gap between rows, book rows by source, book gaps over 1.5
+    seconds and the longest gap between `venue` rows. A zero trade count
+    means the trade API returned no trades for that market and interval;
+    it does not say why context rows are missing.
     '''),
     code('''
     plot(summary, Path("coverage.png"))
