@@ -141,21 +141,21 @@ Outputs:
 
 ## Hyperliquid Archive Gap Export
 
-Exports Hyperliquid core perp days missing from the public archive bucket, from the 0xArchive API: CSVs with the 12 `asset_ctxs` columns and L2 book snapshots with up to 20 levels per side. For December 3 to December 12, 2026, the BTC book has a snapshot in every minute, with 34 gaps longer than 1.5 seconds.
+Exports Hyperliquid core perp data from the 0xArchive API for the days after the public archive's last reported data day: CSVs with the 12 `asset_ctxs` columns and L2 book snapshots with up to 20 levels per side. For December 3 to December 12, 2026, the BTC book, combining Hyperliquid book messages and snapshots from 0xArchive's node, has a snapshot in every minute, with 34 gaps longer than 1.5 seconds.
 
 <img alt="Minutes with data per UTC day, December 3 to December 12, 2026. Contexts for six perps have rows in every minute except 2 minutes on each of December 5 and December 12; the BTC book has rows in every minute" src="hyperliquid-archive-recovery/coverage.png" width="400">
 
 ```bash
 cd hyperliquid-archive-recovery
 pip install -r requirements.txt
-cp .env.example .env
+cp .env.example .env   # add OXARCHIVE_API_KEY
 jupyter notebook recover_hyperliquid_archive_days.ipynb
 ```
 
 Outputs:
 
 - One `asset_ctxs`-style CSV per day and one JSONL of BTC book snapshots per day
-- Coverage chart with every missing minute listed in `summary.json`
+- Coverage chart in `data/coverage.png`; daily coverage, missing context intervals and book gap statistics in `data/summary.json`
 
 ## Choose Your Next Path
 

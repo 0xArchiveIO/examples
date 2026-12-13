@@ -17,7 +17,7 @@
   "book_days_parameter": null,
   "book_start": "2026-12-03",
   "book_days_queried": 10,
-  "run_started_at": "2026-12-13T20:37:55.396Z",
+  "run_started_at": "2026-12-13T21:35:36.568Z",
   "usage": {
     "credits_if_cache_empty": 2049,
     "pages_if_cache_empty": 2049,

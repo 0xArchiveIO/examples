@@ -29,7 +29,8 @@ cells = [
     Install with `pip install -r requirements.txt` and put
     `OXARCHIVE_API_KEY` in this folder's `.env` or your environment.
 
-    The rows come from 0xArchive's API, not from the archive files:
+    The rows come from 0xArchive's API in the archive's layout; they are
+    not the original files:
 
     - the context CSV has the archive's 12 columns in the archive's
       order, with `time` to the second;
