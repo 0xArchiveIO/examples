@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Seventeen projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Eighteen projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
 <img alt="python: 3.10+" src="https://img.shields.io/badge/python-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
@@ -11,7 +11,7 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The seventeen projects include five notebooks and twelve command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The eighteen projects include six notebooks and twelve command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -46,6 +46,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [L4 Wallet Concentration](hyperliquid-l4-order-book/) | L4 orders with wallets | Hyperliquid | Any tier; Free covers the most recent 30 days | Share of near-mid size from the ten largest wallets, snapshot by snapshot |
 | [Liquidation Data and Cascades](hyperliquid-liquidation-data/) | Liquidation fills and candles | Hyperliquid | Any tier; Free covers the most recent 30 days | Daily long and short liquidation notional, cascades and the price move around them |
 | [HIP-3 Trading Hours](hip3-market-data/) | HIP-3 candles | Hyperliquid HIP-3 | Any tier; Free covers the most recent 30 days | Volume by hour of week and weekend moves for stock and index perps |
+| [Hyperliquid Archive Gap Export](hyperliquid-archive-recovery/) | Asset contexts and L2 books | Hyperliquid | Any tier; Free covers the most recent 30 days | `asset_ctxs` CSVs and `l2Book` snapshots for the days missing from Hyperliquid's public archive, with a coverage chart |
 | [HIP-4 Outcome Prices](hip4-outcome-prices/) | Outcome candles and settlements | Hyperliquid HIP-4 | Any tier; Free covers the most recent 30 days | How well outcome prices predicted settlement, as Brier scores and a calibration chart |
 
 To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
@@ -137,6 +138,24 @@ Outputs:
 
 - Live event tape with per-type counts and deliveries per minute
 - Block-to-server latency split at `observed_at`, and the `late` flag on catch-up deliveries
+
+## Hyperliquid Archive Gap Export
+
+Exports Hyperliquid core perp data from the 0xArchive API for the days after the public archive's last reported data day: CSVs with the 12 `asset_ctxs` columns and L2 book snapshots with up to 20 levels per side. For December 3 to December 12, 2026, the BTC book, combining Hyperliquid book messages and snapshots from 0xArchive's node, has a snapshot in every minute, with 34 gaps longer than 1.5 seconds.
+
+<img alt="Minutes with data per UTC day, December 3 to December 12, 2026. Contexts for six perps have rows in every minute except 2 minutes on each of December 5 and December 12; the BTC book has rows in every minute" src="hyperliquid-archive-recovery/coverage.png" width="400">
+
+```bash
+cd hyperliquid-archive-recovery
+pip install -r requirements.txt
+cp .env.example .env   # add OXARCHIVE_API_KEY
+jupyter notebook recover_hyperliquid_archive_days.ipynb
+```
+
+Outputs:
+
+- One `asset_ctxs`-style CSV per day and one JSONL of BTC book snapshots per day
+- Coverage chart in `data/coverage.png`; daily coverage, missing context intervals and book gap statistics in `data/summary.json`
 
 ## Choose Your Next Path
 
