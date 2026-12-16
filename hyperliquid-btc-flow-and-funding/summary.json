@@ -1,0 +1,245 @@
+{
+  "venue": "hyperliquid",
+  "coin": "BTC",
+  "bar_minutes": 5,
+  "max_days": 30,
+  "default_days": 29,
+  "window": {
+    "flow_start": "2026-11-17T00:00:00Z",
+    "funding_start": "2026-11-17T00:00:00Z",
+    "end_exclusive": "2026-12-16T00:00:00Z",
+    "last_day": "2026-12-15",
+    "flow_months_approx": 1,
+    "funding_months_approx": 1
+  },
+  "coverage_probes": {},
+  "flow": {
+    "expected": 8352,
+    "present": 8352,
+    "empty": 0,
+    "first_bar": "2026-11-17T00:00:00Z",
+    "blank_slots": {
+      "leading": 0,
+      "trailing": 0,
+      "internal": 0
+    },
+    "first_close": 64704.0,
+    "last_close": 44279.0,
+    "net_delta_usd_billions": -2.4,
+    "present_rule": "Positive candle trade count or positive CVD notional",
+    "monthly": {
+      "2026-11": {
+        "expected": 4032,
+        "present": 4032,
+        "empty": 0
+      },
+      "2026-12": {
+        "expected": 4320,
+        "present": 4320,
+        "empty": 0
+      }
+    },
+    "monthly_pct": {
+      "2026-11": 100.0,
+      "2026-12": 100.0
+    }
+  },
+  "funding": {
+    "expected": 696,
+    "present": 696,
+    "missing_hours": [],
+    "first_hour": "2026-11-17T00:00:00Z",
+    "rate_column": "funding_rate_hourly_mean",
+    "blank_slots": {
+      "leading": 0,
+      "trailing": 0,
+      "internal": 0
+    },
+    "funding_rate_8h": "Native eight-hour fraction or 8 times hourly fraction; blank for unknown periods",
+    "missing_count": 0,
+    "units_example": {
+      "hourly_fraction": 1.25e-05,
+      "hourly_bp": 0.125,
+      "eight_hour_fraction": 0.0001,
+      "eight_hour_bp": 1.0
+    },
+    "venue": {
+      "expected": 696,
+      "present": 696,
+      "missing_count": 0,
+      "spacing_hours": {
+        "1": 695
+      },
+      "first_one_hour_step_end": "2026-11-17T01:00:00Z",
+      "missing_hours": [],
+      "blank_slots": {
+        "leading": 0,
+        "trailing": 0,
+        "internal": 0
+      },
+      "between_eight_hour_events": 0,
+      "hourly_internal_gaps": [],
+      "first_hour": "2026-11-17T00:00:00Z",
+      "last_eight_hour_label": null,
+      "hourly_rows": 696,
+      "eight_hour_rows": 0,
+      "unknown_period_rows": 0,
+      "min_offset_ms": 0,
+      "max_offset_ms": 133,
+      "offset_flag_above_ms": 1000,
+      "flagged_offsets": 0,
+      "rate_column": "funding_rate_settled_venue",
+      "comparison_period_hours": 1,
+      "archive_vs_settled": {
+        "compared": 696,
+        "matches": 204,
+        "max_abs_difference": 2.6655581666666667e-05,
+        "max_abs_bp_rounded": 0.27
+      },
+      "monthly": {
+        "2026-11": {
+          "expected": 336,
+          "present": 336,
+          "empty": 0
+        },
+        "2026-12": {
+          "expected": 360,
+          "present": 360,
+          "empty": 0
+        }
+      }
+    },
+    "venue_check": {
+      "start": "2026-11-17T00:00:00Z",
+      "end_exclusive": "2026-12-16T00:00:00Z",
+      "expected_hours": 696,
+      "tolerance": 1e-12,
+      "hourly_venue_rows": 696,
+      "raw_rows": 41753,
+      "coverage": "partial",
+      "raw_rows_per_hour": {
+        "58": 3,
+        "59": 1,
+        "60": 692
+      },
+      "archive_only_hours": [],
+      "raw_only_hours": [],
+      "last_before_max_age_seconds": 180,
+      "preceding_hour_available_at_start": false,
+      "boundary": "UTC hour, not event time; first-after excludes the boundary and stops at hour end",
+      "interval_1h_vs_raw_mean": {
+        "compared": 696,
+        "matches": 696,
+        "max_abs_difference": 1.333333333333e-20
+      },
+      "premium_vs_raw_mean": {
+        "compared": 696,
+        "matches": 696,
+        "max_abs_difference": 3e-19
+      },
+      "vs_settlements": {
+        "interval_1h": {
+          "compared": 696,
+          "matches": 204,
+          "max_abs_difference": 2.6655581666666667e-05
+        },
+        "last_within_180s_before_utc_hour": {
+          "compared": 695,
+          "matches": 345,
+          "max_abs_difference": 6.225e-07
+        },
+        "first_strictly_after_utc_hour_in_hour": {
+          "compared": 696,
+          "matches": 255,
+          "max_abs_difference": 0.0001094315
+        },
+        "mean": {
+          "compared": 696,
+          "matches": 204,
+          "max_abs_difference": 2.6655581666666667e-05
+        },
+        "previous_mean": {
+          "compared": 695,
+          "matches": 217,
+          "max_abs_difference": 2.740296666666667e-05
+        }
+      }
+    },
+    "monthly": {
+      "2026-11": {
+        "expected": 336,
+        "present": 336,
+        "empty": 0
+      },
+      "2026-12": {
+        "expected": 360,
+        "present": 360,
+        "empty": 0
+      }
+    },
+    "monthly_pct": {
+      "2026-11": 100.0,
+      "2026-12": 100.0
+    }
+  },
+  "checks": {
+    "flow_vs_candles": {
+      "relative_tolerance": 1e-09,
+      "bars_compared": 8352,
+      "both_absent": 0,
+      "candle_only": 0,
+      "cvd_only": 0,
+      "max_abs_usd": 2.384185791015625e-06,
+      "max_relative_positive_quote": 1.1414580964985655e-14,
+      "zero_quote_mismatches": 0,
+      "numeric_mismatches": 0,
+      "candle_rows": 8352,
+      "cvd_rows": 8352,
+      "max_abs_usd_rounded": 2.4e-06,
+      "max_abs_usd_cents": 0.0,
+      "max_relative_positive_quote_pct": 0.0,
+      "disagreements": {
+        "count": 0,
+        "bars": []
+      }
+    },
+    "sample": {
+      "rule": "UTC hours with positive candle totals sorted by (reported trade count, time), index floor((n-1)/4)",
+      "hour": "2026-11-24T06:00:00Z",
+      "distinct_trades": 12196,
+      "single_leg": 0,
+      "paired": 12196,
+      "bars_compared": 12,
+      "counts_compared": 12,
+      "buys_compared": 12,
+      "sells_compared": 12,
+      "max_trade_count_diff": 0,
+      "relative_tolerance": 1e-09,
+      "max_buy_abs_usd": 5.587935447692871e-09,
+      "max_sell_abs_usd": 2.60770320892334e-08
+    },
+    "alignment": {
+      "overlap_hours": 696,
+      "slots_per_hour": 12,
+      "scope": "CSV rows, including placeholders"
+    }
+  },
+  "usage": {
+    "venue_requests": 0,
+    "venue_cache_hits": 2,
+    "venue_pages_from_empty_cache": 2,
+    "api_pages_from_empty_cache": 64,
+    "estimated_credits_from_empty_cache": 86,
+    "api_pages_fetched": 0,
+    "estimated_credits_this_run": 0,
+    "api_cache_hits": 64,
+    "credit_schedule": {
+      "cvd_per_request": 1,
+      "candles_rows_per_credit": 10000,
+      "trades_and_funding_rows_per_credit": 1000,
+      "free_monthly_credits": 50000,
+      "source": "https://docs.0xarchive.io/credits",
+      "free_plan": "https://docs.0xarchive.io/free-tier"
+    }
+  }
+}

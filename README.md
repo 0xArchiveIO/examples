@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Eighteen projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Twenty projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
 <img alt="python: 3.10+" src="https://img.shields.io/badge/python-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
@@ -11,7 +11,7 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The eighteen projects include six notebooks and twelve command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty projects include seven notebooks and thirteen command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -48,6 +48,8 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [HIP-3 Trading Hours](hip3-market-data/) | HIP-3 candles | Hyperliquid HIP-3 | Any tier; Free covers the most recent 30 days | Volume by hour of week and weekend moves for stock and index perps |
 | [Hyperliquid Archive Gap Export](hyperliquid-archive-recovery/) | Asset contexts and L2 books | Hyperliquid | Any tier; Free covers the most recent 30 days | `asset_ctxs` CSVs and `l2Book` snapshots for the days missing from Hyperliquid's public archive, with a coverage chart |
 | [HIP-4 Outcome Prices](hip4-outcome-prices/) | Outcome candles and settlements | Hyperliquid HIP-4 | Any tier; Free covers the most recent 30 days | How well outcome prices predicted settlement, as Brier scores and a calibration chart |
+| [Snapshot Fills](order-book-snapshot-fills/) | Full-depth L2 checkpoints and diffs, L4, trades | Hyperliquid | Any tier; Free covers the most recent 30 days | How often an order sent on a snapshot fills less than the snapshot showed, by poll interval |
+| [BTC Flow and Funding](hyperliquid-btc-flow-and-funding/) | 5-minute taker flow, candles, funding | Hyperliquid | Any tier; Free covers the most recent 30 days; full history from March 2025 needs Build or higher | 5-minute taker buy and sell volume and hourly funding as two aligned CSVs |
 
 To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
 
@@ -156,6 +158,24 @@ Outputs:
 
 - One `asset_ctxs`-style CSV per day and one JSONL of BTC book snapshots per day
 - Coverage chart in `data/coverage.png`; daily coverage, missing context intervals and book gap statistics in `data/summary.json`
+
+## Snapshot Fills
+
+Replays one hour of the full Hyperliquid BTC book block by block and sends what-if orders at the depth each snapshot showed. On December 15, 2026, 14:00 to 15:00 UTC, 26.6% of $500,000 orders would have filled less than a fresh snapshot showed after 250 ms of latency, and 49.3% on a 30-second poll.
+
+<img alt="Share of what-if orders that filled less than the snapshot showed, by poll interval, Hyperliquid BTC, December 15, 2026: 26.6% of $500k orders with a fresh snapshot, 49.3% on a 30-second poll" src="order-book-snapshot-fills/overstatement_by_interval.png" width="400">
+
+```bash
+cd order-book-snapshot-fills
+pip install -r requirements.txt
+cp .env.example .env   # add OXARCHIVE_API_KEY
+jupyter notebook snapshot_fills.ipynb
+```
+
+Outputs:
+
+- Share of orders filled short by poll interval and order size, with ranges for moments the replay could not verify
+- The worst case in the hour, and how much of the missing size other traders' orders could account for
 
 ## Choose Your Next Path
 
