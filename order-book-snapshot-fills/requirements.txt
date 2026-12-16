@@ -1,0 +1,8 @@
+requests
+python-dotenv
+matplotlib
+notebook
+nbformat
+nbconvert
+ipykernel
+pytest
