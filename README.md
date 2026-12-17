@@ -190,7 +190,7 @@ Outputs:
 cd bse-real-btc-day
 python3 -m pip install -r requirements.txt
 python3 make_offset_csv.py
-python3 -I BSE.py offset_BTC_HL_20261112.csv
+python3 BSE.py offset_BTC_HL_20261112.csv
 python3 plot_run.py
 ```
 

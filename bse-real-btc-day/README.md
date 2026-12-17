@@ -13,11 +13,11 @@ Save [BSE.py](https://raw.githubusercontent.com/davecliff/BristolStockExchange/6
 ```bash
 python3 -m pip install -r requirements.txt
 python3 make_offset_csv.py
-python3 -I BSE.py offset_BTC_HL_20261112.csv
+python3 BSE.py offset_BTC_HL_20261112.csv
 python3 plot_run.py
 ```
 
-By default, the converter downloads 1,438 one-minute candles from [0xArchive's free sample on Hugging Face](https://huggingface.co/datasets/0xArchive/hyperliquid-lighter-market-data-sample). No account or API key is required. It writes 287 five-minute closes, each labeled by the start of its interval in UTC. The sample lacks the 10:44 candle, so the script skips the close for the interval starting at 10:40.
+By default, the converter downloads 1,438 one-minute candles from [0xArchive's free sample on Hugging Face](https://huggingface.co/datasets/0xArchive/hyperliquid-lighter-market-data-sample). No account or API key is required. It writes 287 five-minute closes, each labeled by the start of its interval in UTC.
 
 `plot_run.py` reads the CSV and BSE's trade tape (`bse_d001_i10_0001_tape.csv`) and writes `btc_vs_bse.png`. Each dot is one simulated trade. Trade prices vary from run to run.
 
