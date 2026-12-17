@@ -1,0 +1,481 @@
+{
+  "observed_at": "2026-12-17T16:05:00.476Z",
+  "ranked": [
+    {
+      "symbol": "BTC",
+      "dayNtlVlm": "4123167761.4671683311",
+      "rank": 1
+    },
+    {
+      "symbol": "ETH",
+      "dayNtlVlm": "1257531323.2111098766",
+      "rank": 2
+    },
+    {
+      "symbol": "HYPE",
+      "dayNtlVlm": "393847296.2827198505",
+      "rank": 3
+    },
+    {
+      "symbol": "SOL",
+      "dayNtlVlm": "189456625.8247100115",
+      "rank": 4
+    },
+    {
+      "symbol": "ZEC",
+      "dayNtlVlm": "184933655.7748999298",
+      "rank": 5
+    },
+    {
+      "symbol": "XRP",
+      "dayNtlVlm": "44588115.4381499812",
+      "rank": 6
+    },
+    {
+      "symbol": "NEAR",
+      "dayNtlVlm": "27655588.2966200039",
+      "rank": 7
+    },
+    {
+      "symbol": "LIT",
+      "dayNtlVlm": "23498905.4160999991",
+      "rank": 8
+    },
+    {
+      "symbol": "ENA",
+      "dayNtlVlm": "22860592.8672900088",
+      "rank": 9
+    },
+    {
+      "symbol": "FARTCOIN",
+      "dayNtlVlm": "20662222.0628869981",
+      "rank": 10
+    },
+    {
+      "symbol": "XMR",
+      "dayNtlVlm": "20036260.4762699977",
+      "rank": 11
+    },
+    {
+      "symbol": "WLD",
+      "dayNtlVlm": "15550329.477912996",
+      "rank": 12
+    },
+    {
+      "symbol": "VVV",
+      "dayNtlVlm": "14052329.7993899975",
+      "rank": 13
+    },
+    {
+      "symbol": "PUMP",
+      "dayNtlVlm": "13894327.565971002",
+      "rank": 14
+    },
+    {
+      "symbol": "AAVE",
+      "dayNtlVlm": "13692488.9129700009",
+      "rank": 15
+    },
+    {
+      "symbol": "DOGE",
+      "dayNtlVlm": "10781404.259603003",
+      "rank": 16
+    },
+    {
+      "symbol": "TRUMP",
+      "dayNtlVlm": "10533031.5079150032",
+      "rank": 17
+    },
+    {
+      "symbol": "STRK",
+      "dayNtlVlm": "10391153.2297329996",
+      "rank": 18
+    },
+    {
+      "symbol": "LTC",
+      "dayNtlVlm": "9990956.7147700023",
+      "rank": 19
+    },
+    {
+      "symbol": "TAO",
+      "dayNtlVlm": "9849199.8661099989",
+      "rank": 20
+    },
+    {
+      "symbol": "LINK",
+      "dayNtlVlm": "9462441.2478300016",
+      "rank": 21
+    },
+    {
+      "symbol": "BNB",
+      "dayNtlVlm": "7340090.7594299996",
+      "rank": 22
+    },
+    {
+      "symbol": "ALGO",
+      "dayNtlVlm": "4632192.7673130007",
+      "rank": 23
+    },
+    {
+      "symbol": "ADA",
+      "dayNtlVlm": "4406683.3298099991",
+      "rank": 24
+    },
+    {
+      "symbol": "AVAX",
+      "dayNtlVlm": "4157979.8033039989",
+      "rank": 25
+    },
+    {
+      "symbol": "SUI",
+      "dayNtlVlm": "4134867.9240199998",
+      "rank": 26
+    },
+    {
+      "symbol": "UNI",
+      "dayNtlVlm": "2846343.8772299988",
+      "rank": 27
+    },
+    {
+      "symbol": "PONS",
+      "dayNtlVlm": "2831354.7696800008",
+      "rank": 28
+    },
+    {
+      "symbol": "CRV",
+      "dayNtlVlm": "2743606.9253730006",
+      "rank": 29
+    },
+    {
+      "symbol": "ZRO",
+      "dayNtlVlm": "2700007.3695909991",
+      "rank": 30
+    },
+    {
+      "symbol": "XPL",
+      "dayNtlVlm": "2485244.663199001",
+      "rank": 31
+    },
+    {
+      "symbol": "ARB",
+      "dayNtlVlm": "2458892.5682539996",
+      "rank": 32
+    },
+    {
+      "symbol": "WLFI",
+      "dayNtlVlm": "2195090.2387250001",
+      "rank": 33
+    },
+    {
+      "symbol": "ICP",
+      "dayNtlVlm": "2157188.9358300008",
+      "rank": 34
+    },
+    {
+      "symbol": "MON",
+      "dayNtlVlm": "2085604.528475001",
+      "rank": 35
+    },
+    {
+      "symbol": "TRX",
+      "dayNtlVlm": "2003727.8460600004",
+      "rank": 36
+    },
+    {
+      "symbol": "JUP",
+      "dayNtlVlm": "1841222.4154800002",
+      "rank": 37
+    },
+    {
+      "symbol": "INJ",
+      "dayNtlVlm": "1827457.1106199999",
+      "rank": 38
+    },
+    {
+      "symbol": "WIF",
+      "dayNtlVlm": "1679575.5112500004",
+      "rank": 39
+    },
+    {
+      "symbol": "CASHCAT",
+      "dayNtlVlm": "1524097.0984950003",
+      "rank": 40
+    },
+    {
+      "symbol": "ETHFI",
+      "dayNtlVlm": "1489164.5529650003",
+      "rank": 41
+    },
+    {
+      "symbol": "ONDO",
+      "dayNtlVlm": "1419042.03119",
+      "rank": 42
+    },
+    {
+      "symbol": "DOT",
+      "dayNtlVlm": "1402951.7368749997",
+      "rank": 43
+    },
+    {
+      "symbol": "GRAM",
+      "dayNtlVlm": "1350465.4787300001",
+      "rank": 44
+    },
+    {
+      "symbol": "ASTER",
+      "dayNtlVlm": "1185880.6142499994",
+      "rank": 45
+    },
+    {
+      "symbol": "BCH",
+      "dayNtlVlm": "1175828.4973299999",
+      "rank": 46
+    },
+    {
+      "symbol": "PAXG",
+      "dayNtlVlm": "1153882.1803000001",
+      "rank": 47
+    },
+    {
+      "symbol": "AERO",
+      "dayNtlVlm": "953310.65163",
+      "rank": 48
+    },
+    {
+      "symbol": "XLM",
+      "dayNtlVlm": "948147.44193",
+      "rank": 49
+    },
+    {
+      "symbol": "EIGEN",
+      "dayNtlVlm": "932561.418248",
+      "rank": 50
+    },
+    {
+      "symbol": "MNT",
+      "dayNtlVlm": "897511.3972809998",
+      "rank": 51
+    },
+    {
+      "symbol": "XTEN",
+      "dayNtlVlm": "859907.72514",
+      "rank": 52
+    },
+    {
+      "symbol": "USELESS",
+      "dayNtlVlm": "855007.4287030003",
+      "rank": 53
+    },
+    {
+      "symbol": "KAITO",
+      "dayNtlVlm": "842925.2832780001",
+      "rank": 54
+    },
+    {
+      "symbol": "GRASS",
+      "dayNtlVlm": "842088.6015339997",
+      "rank": 55
+    },
+    {
+      "symbol": "TIA",
+      "dayNtlVlm": "833883.6168529998",
+      "rank": 56
+    },
+    {
+      "symbol": "SKR",
+      "dayNtlVlm": "831043.6510440001",
+      "rank": 57
+    },
+    {
+      "symbol": "MORPHO",
+      "dayNtlVlm": "817029.7774399999",
+      "rank": 58
+    },
+    {
+      "symbol": "CHIP",
+      "dayNtlVlm": "806351.4907860003",
+      "rank": 59
+    },
+    {
+      "symbol": "LDO",
+      "dayNtlVlm": "747482.096866",
+      "rank": 60
+    },
+    {
+      "symbol": "OP",
+      "dayNtlVlm": "738733.4870329998",
+      "rank": 61
+    },
+    {
+      "symbol": "APT",
+      "dayNtlVlm": "705831.3569950004",
+      "rank": 62
+    },
+    {
+      "symbol": "HBAR",
+      "dayNtlVlm": "549134.8507899998",
+      "rank": 63
+    },
+    {
+      "symbol": "MET",
+      "dayNtlVlm": "524360.21714",
+      "rank": 64
+    },
+    {
+      "symbol": "PENDLE",
+      "dayNtlVlm": "516870.9934399999",
+      "rank": 65
+    },
+    {
+      "symbol": "FIL",
+      "dayNtlVlm": "498989.0228709999",
+      "rank": 66
+    },
+    {
+      "symbol": "CC",
+      "dayNtlVlm": "444476.1556170001",
+      "rank": 67
+    },
+    {
+      "symbol": "SKY",
+      "dayNtlVlm": "418031.0295179999",
+      "rank": 68
+    },
+    {
+      "symbol": "PENGU",
+      "dayNtlVlm": "408199.7398089999",
+      "rank": 69
+    },
+    {
+      "symbol": "SPX",
+      "dayNtlVlm": "385459.0719889998",
+      "rank": 70
+    },
+    {
+      "symbol": "PYTH",
+      "dayNtlVlm": "374707.54747",
+      "rank": 71
+    },
+    {
+      "symbol": "2Z",
+      "dayNtlVlm": "360907.702503",
+      "rank": 72
+    },
+    {
+      "symbol": "ZK",
+      "dayNtlVlm": "349614.006632",
+      "rank": 73
+    },
+    {
+      "symbol": "SEI",
+      "dayNtlVlm": "318312.8176710001",
+      "rank": 74
+    },
+    {
+      "symbol": "DASH",
+      "dayNtlVlm": "316409.90601",
+      "rank": 75
+    },
+    {
+      "symbol": "LINEA",
+      "dayNtlVlm": "248801.670393",
+      "rank": 76
+    },
+    {
+      "symbol": "VIRTUAL",
+      "dayNtlVlm": "237972.2025879999",
+      "rank": 77
+    },
+    {
+      "symbol": "POL",
+      "dayNtlVlm": "222084.18376",
+      "rank": 78
+    },
+    {
+      "symbol": "S",
+      "dayNtlVlm": "214172.365304",
+      "rank": 79
+    },
+    {
+      "symbol": "0G",
+      "dayNtlVlm": "205460.074809",
+      "rank": 80
+    },
+    {
+      "symbol": "BERA",
+      "dayNtlVlm": "183891.021141",
+      "rank": 81
+    },
+    {
+      "symbol": "BIO",
+      "dayNtlVlm": "177890.223663",
+      "rank": 82
+    },
+    {
+      "symbol": "JTO",
+      "dayNtlVlm": "166574.61778",
+      "rank": 83
+    },
+    {
+      "symbol": "POPCAT",
+      "dayNtlVlm": "135829.940062",
+      "rank": 84
+    },
+    {
+      "symbol": "AVNT",
+      "dayNtlVlm": "135790.170182",
+      "rank": 85
+    },
+    {
+      "symbol": "SYRUP",
+      "dayNtlVlm": "133825.3371069999",
+      "rank": 86
+    },
+    {
+      "symbol": "MEGA",
+      "dayNtlVlm": "133723.0327980001",
+      "rank": 87
+    },
+    {
+      "symbol": "STABLE",
+      "dayNtlVlm": "112926.785088",
+      "rank": 88
+    },
+    {
+      "symbol": "GMX",
+      "dayNtlVlm": "88979.599437",
+      "rank": 89
+    },
+    {
+      "symbol": "AZTEC",
+      "dayNtlVlm": "74969.982517",
+      "rank": 90
+    },
+    {
+      "symbol": "STBL",
+      "dayNtlVlm": "60602.201094",
+      "rank": 91
+    },
+    {
+      "symbol": "ZORA",
+      "dayNtlVlm": "54105.08902",
+      "rank": 92
+    },
+    {
+      "symbol": "DYDX",
+      "dayNtlVlm": "44620.255939",
+      "rank": 93
+    },
+    {
+      "symbol": "AXS",
+      "dayNtlVlm": "35056.216841",
+      "rank": 94
+    },
+    {
+      "symbol": "APEX",
+      "dayNtlVlm": "16405.14426",
+      "rank": 95
+    }
+  ],
+  "rule": "BTC and ETH plus ranks 20 and 40 among exact symbol matches between active Hyperliquid core and Lighter perpetuals. Rank by descending Hyperliquid 24-hour notional, then symbol. The ranking was observed after the study window."
+}
