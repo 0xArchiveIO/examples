@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Twenty projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Twenty-one projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
 <img alt="python: 3.10+" src="https://img.shields.io/badge/python-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
@@ -11,7 +11,7 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The collection includes twenty API projects and a BSE simulation that uses a free data sample. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty-one API projects include seven Jupyter notebooks, thirteen command-line scripts and a webhook dashboard. The BSE simulation uses a free data sample. Each project README explains how to run the example and what it outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -22,7 +22,7 @@ Run [BSE on a Real BTC Day](bse-real-btc-day/) without an account. For the API p
 3. Choose the project that matches the dataset you want to inspect.
 4. Run it once as it is before adapting it into a pipeline.
 
-Notebooks read the key from a `.env` file in their folder (`cp .env.example .env`, then add `OXARCHIVE_API_KEY=0xa_your_api_key`). The command-line scripts read it from the environment:
+Notebooks read the key from a `.env` file in their folder (`test -e .env || cp .env.example .env`, then add `OXARCHIVE_API_KEY=0xa_your_api_key`). The command-line scripts read it from the environment:
 
 ```bash
 export OXARCHIVE_API_KEY=0xa_your_api_key
@@ -52,6 +52,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [HIP-4 Outcome Prices](hip4-outcome-prices/) | Outcome candles and settlements | Hyperliquid HIP-4 | Any tier; Free covers the most recent 30 days | How well outcome prices predicted settlement, as Brier scores and a calibration chart |
 | [Snapshot Fills](order-book-snapshot-fills/) | Full-depth L2 checkpoints and diffs, L4, trades | Hyperliquid | Any tier; Free covers the most recent 30 days | How often an order sent on a snapshot fills less than the snapshot showed, by poll interval |
 | [BTC Flow and Funding](hyperliquid-btc-flow-and-funding/) | 5-minute taker flow, candles, funding | Hyperliquid | Any tier; Free covers the most recent 30 days; full history from March 2025 needs Build or higher | 5-minute taker buy and sell volume and hourly funding as two aligned CSVs |
+| [Order Book Depth Coverage](order-book-depth-coverage/) | L2 checkpoints on both venues; Hyperliquid BTC L4 sample | Hyperliquid and Lighter | Any tier for the default seven whole UTC days | Price levels needed to reach 100, 150 and 450 bps from mid on both sides, and how far up to 20, up to 50 and all returned levels reach |
 | [BSE on a Real BTC Day](bse-real-btc-day/) | BTC candles | Hyperliquid and Lighter | Free sample, no API key | Five-minute BTC closes and simulated BSE trade prices |
 
 To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
@@ -63,7 +64,7 @@ To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperl
 ```bash
 cd liquidation-heatmap
 pip install -r requirements.txt
-cp .env.example .env
+test -e .env || cp .env.example .env
 jupyter notebook liquidation_heatmap.ipynb
 ```
 
@@ -81,7 +82,7 @@ Outputs:
 ```bash
 cd funding-rate-scanner
 pip install -r requirements.txt
-cp .env.example .env
+test -e .env || cp .env.example .env
 jupyter notebook funding_rate_scanner.ipynb
 ```
 
@@ -99,7 +100,7 @@ Outputs:
 ```bash
 cd hip3-asset-dashboard
 pip install -r requirements.txt
-cp .env.example .env
+test -e .env || cp .env.example .env
 jupyter notebook hip3_asset_dashboard.ipynb
 ```
 
@@ -117,7 +118,7 @@ Outputs:
 ```bash
 cd lighter-live-stream
 pip install -r requirements.txt
-cp .env.example .env
+test -e .env || cp .env.example .env
 jupyter notebook lighter_live_stream.ipynb
 ```
 
@@ -153,7 +154,7 @@ Exports Hyperliquid core perp data from the 0xArchive API for the days after the
 ```bash
 cd hyperliquid-archive-recovery
 pip install -r requirements.txt
-cp .env.example .env   # add OXARCHIVE_API_KEY
+test -e .env || cp .env.example .env   # add OXARCHIVE_API_KEY
 jupyter notebook recover_hyperliquid_archive_days.ipynb
 ```
 
@@ -171,7 +172,7 @@ Replays one hour of the full Hyperliquid BTC book block by block and sends what-
 ```bash
 cd order-book-snapshot-fills
 pip install -r requirements.txt
-cp .env.example .env   # add OXARCHIVE_API_KEY
+test -e .env || cp .env.example .env   # add OXARCHIVE_API_KEY
 jupyter notebook snapshot_fills.ipynb
 ```
 
@@ -180,6 +181,24 @@ Outputs:
 - Share of orders filled short by poll interval and order size, with ranges for moments the replay could not verify
 - The worst case in the hour, and how much of the missing size other traders' orders could account for
 
+
+## Order Book Depth Coverage
+
+Counts how many distinct prices it takes to reach 100, 150 and 450 bps from mid on both sides of archived books for BTC, ETH, TAO and CASHCAT on Hyperliquid and Lighter. From December 10 to 16, 2026 (UTC), the first 50 levels missed 450 bps on at least one side in more than half the checkpoints in 7 of 8 markets. Hyperliquid BTC is unknown at 450 bps in its 1,000 returned L2 levels; a 28-book L4 sample needed a median of 1,893.5.
+
+<img alt="Price levels needed to reach 100, 150 and 450 bps from mid on both sides, median per checkpoint, December 10 to 16, 2026 UTC. At 450 bps: Hyperliquid BTC unknown past the 1,000 L2 levels returned, 1,893.5 in a 28-book L4 sample; Lighter BTC 968; ETH 600 on Hyperliquid and 421 on Lighter; TAO 190 and 53; CASHCAT 104 and 31" src="order-book-depth-coverage/levels_needed.png" width="400">
+
+```bash
+cd order-book-depth-coverage
+pip install -r requirements.txt
+test -e .env || cp .env.example .env   # add OXARCHIVE_API_KEY
+jupyter notebook order_book_depth_coverage.ipynb
+```
+
+Outputs:
+
+- Levels needed per market and band on both sides, with medians, 95th percentiles and maximums
+- Reach using up to 20, up to 50 and all returned levels per side, with counts of Reached, Short, Book ended and Unknown
 ## BSE on a Real BTC Day
 
 [Run Dave Cliff's Bristol Stock Exchange](bse-real-btc-day/) with five-minute BTC closes from Hyperliquid or Lighter. Save [BSE.py](https://raw.githubusercontent.com/davecliff/BristolStockExchange/6ebc4155440b07c6102c888040899e6a01383f43/BSE.py) in `bse-real-btc-day/` first.

@@ -1,0 +1,3968 @@
+{
+  "parameters": {
+    "start": "2026-12-10T00:00:00.000Z",
+    "end_exclusive": "2026-12-17T00:00:00.000Z",
+    "symbols": [
+      "BTC",
+      "ETH",
+      "TAO",
+      "CASHCAT"
+    ],
+    "bands_bps": [
+      100,
+      150,
+      450
+    ],
+    "views": [
+      20,
+      50,
+      "all"
+    ],
+    "ranking_observed_at": "2026-12-17T16:05:00.476Z",
+    "depth": "Depth statistics describe the levels returned by these requests.",
+    "paired": "Maximum of the two one-based level counts at each checkpoint. Median, nearest-rank p95 and maximum use observed pairs only. Unknown lower bounds assume a crossing exists.",
+    "l4_rule": "Hyperliquid BTC, first valid checkpoint per six-hour UTC interval; both sides must match."
+  },
+  "valid_checkpoints": 80374,
+  "headline": {
+    "markets": 8,
+    "majority_missed": 7,
+    "undecidable": 0
+  },
+  "coverage": {
+    "BTC": {
+      "Hyperliquid": {
+        "valid": 10070,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 9842,
+        "median_gap_ms": 59993,
+        "max_gap_ms": 152740,
+        "returned": 10070,
+        "flagged_gaps": 0,
+        "excluded_in_gaps": 0,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      },
+      "Lighter": {
+        "valid": 10062,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 10061,
+        "median_gap_ms": 60041,
+        "max_gap_ms": 818619,
+        "returned": 10063,
+        "flagged_gaps": 1,
+        "excluded_in_gaps": 1,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      }
+    },
+    "ETH": {
+      "Hyperliquid": {
+        "valid": 10070,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 9979,
+        "median_gap_ms": 59995,
+        "max_gap_ms": 153276,
+        "returned": 10070,
+        "flagged_gaps": 0,
+        "excluded_in_gaps": 0,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      },
+      "Lighter": {
+        "valid": 10062,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 10061,
+        "median_gap_ms": 60043,
+        "max_gap_ms": 792367,
+        "returned": 10063,
+        "flagged_gaps": 1,
+        "excluded_in_gaps": 1,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      }
+    },
+    "TAO": {
+      "Hyperliquid": {
+        "valid": 10070,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 9947,
+        "median_gap_ms": 59999,
+        "max_gap_ms": 156098,
+        "returned": 10070,
+        "flagged_gaps": 0,
+        "excluded_in_gaps": 0,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      },
+      "Lighter": {
+        "valid": 9985,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 9984,
+        "median_gap_ms": 60197.0,
+        "max_gap_ms": 808923,
+        "returned": 9986,
+        "flagged_gaps": 1,
+        "excluded_in_gaps": 1,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      }
+    },
+    "CASHCAT": {
+      "Hyperliquid": {
+        "valid": 10070,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 9872,
+        "median_gap_ms": 60005,
+        "max_gap_ms": 156304,
+        "returned": 10070,
+        "flagged_gaps": 0,
+        "excluded_in_gaps": 0,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      },
+      "Lighter": {
+        "valid": 9985,
+        "empty": 0,
+        "crossed_or_locked": 0,
+        "hours_present": 168,
+        "missing_hours": 0,
+        "minutes_present": 9984,
+        "median_gap_ms": 60212.0,
+        "max_gap_ms": 755579,
+        "returned": 9986,
+        "flagged_gaps": 1,
+        "excluded_in_gaps": 1,
+        "zero_size_levels": {
+          "bid": 0,
+          "ask": 0
+        }
+      }
+    }
+  },
+  "markets": {
+    "BTC": {
+      "Hyperliquid": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 1000,
+              "p5": 1000,
+              "median": 1000.0,
+              "p95": 1000,
+              "max": 1000
+            },
+            "total": {
+              "min": 8613,
+              "p5": 9315,
+              "median": 11458.5,
+              "p95": 12318,
+              "max": 13528
+            },
+            "served_lt_total": 10070,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 112802437.457205,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 133494428.62275499,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 10070,
+                "unknown_pct": 100.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 3.882103502851853,
+                "p5": 4.041492657955005,
+                "median": 4.250482333563658,
+                "p95": 5.045012724643206,
+                "max": 9.34186557055444
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 9.854570430316242,
+                "p5": 10.259811592550754,
+                "median": 10.623343455913124,
+                "p95": 11.736153048551213,
+                "max": 16.896863724068766
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 219.03861073618654,
+                "p5": 226.27075364524165,
+                "median": 237.6078402739347,
+                "p95": 260.82113795984037,
+                "max": 300.27582048218335
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 431.0,
+              "p95": 458,
+              "max": 477
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 641.0,
+              "p95": 676,
+              "max": 706
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 0,
+              "unknown": 10070,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": {
+                "min": 1001,
+                "p5": 1001,
+                "median": 1001.0,
+                "p95": 1001,
+                "max": 1001
+              },
+              "median": null,
+              "p95": null,
+              "max": null
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 1000,
+              "p5": 1000,
+              "median": 1000.0,
+              "p95": 1000,
+              "max": 1000
+            },
+            "total": {
+              "min": 12762,
+              "p5": 13300,
+              "median": 14239.0,
+              "p95": 15317,
+              "max": 16202
+            },
+            "served_lt_total": 10070,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 111831463.494665,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 131525539.72446,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 10070,
+                "unknown_pct": 100.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 3.870545151397862,
+                "p5": 4.035136729056088,
+                "median": 4.264525393680273,
+                "p95": 5.049691109320441,
+                "max": 9.470021107878374
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 9.825229999702266,
+                "p5": 10.255347801315585,
+                "median": 10.637040538943387,
+                "p95": 11.754636233951498,
+                "max": 16.31581949911575
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 219.01759423999334,
+                "p5": 227.02295349640468,
+                "median": 251.18761762625684,
+                "p95": 290.51445043184583,
+                "max": 328.50152764696423
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 417.0,
+              "p95": 457,
+              "max": 474
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 609.0,
+              "p95": 675,
+              "max": 703
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 0,
+              "unknown": 10070,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": {
+                "min": 1001,
+                "p5": 1001,
+                "median": 1001.0,
+                "p95": 1001,
+                "max": 1001
+              },
+              "median": null,
+              "p95": null,
+              "max": null
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 439.0,
+            "p95": 461,
+            "max": 477
+          },
+          "150": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 652.0,
+            "p95": 682,
+            "max": 706
+          },
+          "450": {
+            "valid": 10070,
+            "observed": 0,
+            "unknown": 10070,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": {
+              "min": 1001,
+              "p5": 1001,
+              "median": 1001.0,
+              "p95": 1001,
+              "max": 1001
+            },
+            "median": null,
+            "p95": null,
+            "max": null
+          }
+        },
+        "first50_missed_450": {
+          "valid": 10070,
+          "short": 10070,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 0,
+          "lower_pct": 100.0,
+          "upper_pct": 100.0,
+          "majority": "yes"
+        },
+        "lower_median_bps": {
+          "20": 4.250482333563658,
+          "50": 10.623343455913124,
+          "all": 237.6078402739347
+        }
+      },
+      "Lighter": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 1616,
+              "p5": 1799,
+              "median": 2088.0,
+              "p95": 2215,
+              "max": 2306
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 70644244.288386,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 89538711.3249145,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 154197431.8678465,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 0.45421141328463566,
+                "p5": 0.7648552170983908,
+                "median": 1.0722124719925112,
+                "p95": 1.5392196488585967,
+                "max": 10.520150850862358
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 1.1865024323299862,
+                "p5": 1.5002617589572447,
+                "median": 1.8214992200400733,
+                "p95": 2.382639070600574,
+                "max": 16.738096410997443
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 7413.149431774756,
+                "p5": 7488.865400902639,
+                "median": 7658.054694972536,
+                "p95": 7733.575634701841,
+                "max": 9900.25102391333
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 442.0,
+              "p95": 497,
+              "max": 557
+            },
+            "150": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 531.0,
+              "p95": 600,
+              "max": 678
+            },
+            "450": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 953.0,
+              "p95": 1039,
+              "max": 1126
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 1350,
+              "p5": 1658,
+              "median": 1817.0,
+              "p95": 2016,
+              "max": 2153
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 70903665.60170001,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 88965906.39711499,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 156296875.30385,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 0.4613950741461884,
+                "p5": 0.7739290495314591,
+                "median": 1.0797432587895885,
+                "p95": 1.54540365226985,
+                "max": 7.936072709739434
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 1.1791207450402592,
+                "p5": 1.5030813166992334,
+                "median": 1.8314442408968596,
+                "p95": 2.3973258824305326,
+                "max": 19.40043850164464
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 8334.867865980374,
+                "p5": 19637.671489108485,
+                "median": 22763.910679399964,
+                "p95": 92254.85588494396,
+                "max": 95835.59264036219
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 447.0,
+              "p95": 499,
+              "max": 582
+            },
+            "150": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 535.0,
+              "p95": 589,
+              "max": 669
+            },
+            "450": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 932.0,
+              "p95": 1040,
+              "max": 1111
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 10062,
+            "observed": 10062,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 462.0,
+            "p95": 507,
+            "max": 582
+          },
+          "150": {
+            "valid": 10062,
+            "observed": 10062,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 554.0,
+            "p95": 606,
+            "max": 678
+          },
+          "450": {
+            "valid": 10062,
+            "observed": 10062,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 968.0,
+            "p95": 1054,
+            "max": 1126
+          }
+        },
+        "first50_missed_450": {
+          "valid": 10062,
+          "short": 10062,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 0,
+          "lower_pct": 100.0,
+          "upper_pct": 100.0,
+          "majority": "yes"
+        },
+        "lower_median_bps": {
+          "20": 1.0722124719925112,
+          "50": 1.8214992200400733,
+          "all": 7658.054694972536
+        }
+      }
+    },
+    "ETH": {
+      "Hyperliquid": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 1000,
+              "p5": 1000,
+              "median": 1000.0,
+              "p95": 1000,
+              "max": 1000
+            },
+            "total": {
+              "min": 3383,
+              "p5": 3785,
+              "median": 4226.0,
+              "p95": 4463,
+              "max": 5094
+            },
+            "served_lt_total": 10070,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 56894280.180209994,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 72293241.87627,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 116413163.83693501,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 12.922037043172857,
+                "p5": 13.13883367584139,
+                "median": 13.421894896238427,
+                "p95": 14.496524551165297,
+                "max": 23.174544785727424
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 32.84344623959128,
+                "p5": 33.35691903366016,
+                "median": 34.08856143425962,
+                "p95": 36.61675669796614,
+                "max": 45.24553981975354
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 716.7025530605968,
+                "p5": 739.2782336984513,
+                "median": 762.0561641802574,
+                "p95": 844.8190758248851,
+                "max": 936.3438727640261
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 141.0,
+              "p95": 146,
+              "max": 150
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 208.0,
+              "p95": 217,
+              "max": 222
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 599.0,
+              "p95": 618,
+              "max": 639
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 1000,
+              "p5": 1000,
+              "median": 1000.0,
+              "p95": 1000,
+              "max": 1000
+            },
+            "total": {
+              "min": 5302,
+              "p5": 5415,
+              "median": 5615.0,
+              "p95": 6148,
+              "max": 6490
+            },
+            "served_lt_total": 10070,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 56919525.61671,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 72773984.92631,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 108371546.94650501,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 12.922037043172857,
+                "p5": 13.137948458817585,
+                "median": 13.419123972060696,
+                "p95": 14.510849390881788,
+                "max": 32.738642633805405
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 32.80209403266956,
+                "p5": 33.352423946366606,
+                "median": 34.081322760249705,
+                "p95": 36.62190655865054,
+                "max": 54.809637667831524
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 740.0644111690295,
+                "p5": 769.9222126188419,
+                "median": 805.7802508083178,
+                "p95": 889.074592159285,
+                "max": 945.3433088858585
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 140.0,
+              "p95": 147,
+              "max": 150
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 204.0,
+              "p95": 218,
+              "max": 222
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 571.0,
+              "p95": 604,
+              "max": 617
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 143.0,
+            "p95": 148,
+            "max": 150
+          },
+          "150": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 210.0,
+            "p95": 219,
+            "max": 222
+          },
+          "450": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 600.0,
+            "p95": 618,
+            "max": 639
+          }
+        },
+        "first50_missed_450": {
+          "valid": 10070,
+          "short": 10070,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 0,
+          "lower_pct": 100.0,
+          "upper_pct": 100.0,
+          "majority": "yes"
+        },
+        "lower_median_bps": {
+          "20": 13.419123972060696,
+          "50": 34.081322760249705,
+          "all": 762.0561641802574
+        }
+      },
+      "Lighter": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 581,
+              "p5": 688,
+              "median": 791.0,
+              "p95": 840,
+              "max": 894
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 35591981.7933925,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 45609688.8364475,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 69888482.866173,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 1.4114515771291074,
+                "p5": 1.7583720922214445,
+                "median": 2.1263165978268486,
+                "p95": 2.8897902012313907,
+                "max": 20.43500252908447
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 3.740711409169798,
+                "p5": 4.244611889667256,
+                "median": 4.9536652362325935,
+                "p95": 6.3677566767801626,
+                "max": 55.97706963412578
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 7642.081706321683,
+                "p5": 7728.121930867443,
+                "median": 7886.573151799085,
+                "p95": 8091.702598251574,
+                "max": 8133.5162050150575
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 209.0,
+              "p95": 233,
+              "max": 269
+            },
+            "150": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 244.0,
+              "p95": 276,
+              "max": 312
+            },
+            "450": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 409.0,
+              "p95": 457,
+              "max": 487
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 611,
+              "p5": 684,
+              "median": 757.0,
+              "p95": 819,
+              "max": 928
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 35983465.198479995,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 46054050.735262,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10062,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10062,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10062,
+                "median_usd": 70618311.586419,
+                "reached": 10062,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 1.3391523508991205,
+                "p5": 1.7624609377647928,
+                "median": 2.152278942308346,
+                "p95": 2.9591132183927593,
+                "max": 26.235036250210758
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 3.657056923629031,
+                "p5": 4.239722093055062,
+                "median": 5.008262684622403,
+                "p95": 6.530547447494038,
+                "max": 56.718934412409375
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 19816.035063657237,
+                "p5": 20312.624197557478,
+                "median": 20916.785755004472,
+                "p95": 23229.705880181064,
+                "max": 24488.176303557262
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 209.0,
+              "p95": 233,
+              "max": 279
+            },
+            "150": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 244.0,
+              "p95": 274,
+              "max": 322
+            },
+            "450": {
+              "valid": 10062,
+              "observed": 10062,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 407.0,
+              "p95": 459,
+              "max": 518
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 10062,
+            "observed": 10062,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 216.0,
+            "p95": 238,
+            "max": 279
+          },
+          "150": {
+            "valid": 10062,
+            "observed": 10062,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 252.0,
+            "p95": 281,
+            "max": 322
+          },
+          "450": {
+            "valid": 10062,
+            "observed": 10062,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 421.0,
+            "p95": 467,
+            "max": 518
+          }
+        },
+        "first50_missed_450": {
+          "valid": 10062,
+          "short": 10062,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 0,
+          "lower_pct": 100.0,
+          "upper_pct": 100.0,
+          "majority": "yes"
+        },
+        "lower_median_bps": {
+          "20": 2.1263165978268486,
+          "50": 4.9536652362325935,
+          "all": 7886.573151799085
+        }
+      }
+    },
+    "TAO": {
+      "Hyperliquid": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 342,
+              "p5": 386,
+              "median": 419.0,
+              "p95": 483,
+              "max": 557
+            },
+            "total": {
+              "min": 342,
+              "p5": 386,
+              "median": 419.0,
+              "p95": 483,
+              "max": 557
+            },
+            "served_lt_total": 0,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 827883.515915,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 1093117.73282,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 1681670.3440049998,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 12.337477460377716,
+                "p5": 13.169891601661433,
+                "median": 14.596557927967684,
+                "p95": 16.97087244138122,
+                "max": 36.3147276395427
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 32.743509178104844,
+                "p5": 36.6497427793282,
+                "median": 42.36494807531189,
+                "p95": 50.23119656698047,
+                "max": 89.38197753277919
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 9209.019327129563,
+                "p5": 9227.137611470536,
+                "median": 9252.96195493052,
+                "p95": 9273.384843005097,
+                "max": 9308.662057747051
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 88.0,
+              "p95": 103,
+              "max": 122
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 109.0,
+              "p95": 135,
+              "max": 163
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 189.0,
+              "p95": 271,
+              "max": 313
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 533,
+              "p5": 562,
+              "median": 585.0,
+              "p95": 609,
+              "max": 630
+            },
+            "total": {
+              "min": 533,
+              "p5": 562,
+              "median": 585.0,
+              "p95": 609,
+              "max": 630
+            },
+            "served_lt_total": 0,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 910952.11792,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 1268821.12053,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 2057710.68975,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 12.273800157356412,
+                "p5": 13.385961901493049,
+                "median": 14.885382554331647,
+                "p95": 17.35343155602436,
+                "max": 31.607262945527907
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 33.044846577498035,
+                "p5": 36.39520518214297,
+                "median": 41.93816978068797,
+                "p95": 50.04659510578815,
+                "max": 92.32813018930588
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 170185.81662339286,
+                "p5": 179380.2400131514,
+                "median": 184703.12848869705,
+                "p95": 191433.81710089176,
+                "max": 196156.0486757337
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 88.0,
+              "p95": 102,
+              "max": 116
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 109.0,
+              "p95": 124,
+              "max": 145
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 171.0,
+              "p95": 195,
+              "max": 225
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 91.0,
+            "p95": 105,
+            "max": 122
+          },
+          "150": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 113.0,
+            "p95": 136,
+            "max": 163
+          },
+          "450": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 190.0,
+            "p95": 271,
+            "max": 313
+          }
+        },
+        "first50_missed_450": {
+          "valid": 10070,
+          "short": 10070,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 0,
+          "lower_pct": 100.0,
+          "upper_pct": 100.0,
+          "majority": "yes"
+        },
+        "lower_median_bps": {
+          "20": 14.596557927967684,
+          "50": 41.93816978068797,
+          "all": 9252.96195493052
+        }
+      },
+      "Lighter": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 49,
+              "p5": 61,
+              "median": 73,
+              "p95": 92,
+              "max": 123
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 230522.961071,
+                "reached": 6,
+                "reached_pct": 0.06009013520280421,
+                "short": 9979,
+                "short_pct": 99.9399098647972,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 282379.913525,
+                "reached": 9975,
+                "reached_pct": 99.89984977466199,
+                "short": 10,
+                "short_pct": 0.100150225338007,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 282345.158119,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 9985,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 418129.54364050005,
+                "reached": 9574,
+                "reached_pct": 95.88382573860791,
+                "short": 411,
+                "short_pct": 4.116174261392088,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 418236.05319,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 9985,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 532116.8517499999,
+                "reached": 4226,
+                "reached_pct": 42.323485227841765,
+                "short": 5759,
+                "short_pct": 57.676514772158235,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 533010.667856,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 9.124420599291945,
+                "p5": 14.097456328532026,
+                "median": 19.263540045936136,
+                "p95": 28.86002886002886,
+                "max": 126.14355378229155
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 47.88181268310485,
+                "p5": 152.45669883953906,
+                "median": 400.80038396798466,
+                "p95": 977.258590401717,
+                "max": 5019.410563645156
+              },
+              "truncated_share": 0.9995993990986479,
+              "truncation_unknown_share": 0.00040060090135202804
+            },
+            "all": {
+              "reach_bps": {
+                "min": 4741.656532421901,
+                "p5": 4817.705967447744,
+                "median": 4992.132471619495,
+                "p95": 5137.966869592869,
+                "max": 5360.136151894457
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 38,
+              "p95": 44,
+              "max": 76
+            },
+            "150": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 44,
+              "p95": 50,
+              "max": 81
+            },
+            "450": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 51,
+              "p95": 59,
+              "max": 87
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 32,
+              "p5": 48,
+              "median": 56,
+              "p95": 63,
+              "max": 103
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 236620.837967,
+                "reached": 5,
+                "reached_pct": 0.0500751126690035,
+                "short": 9980,
+                "short_pct": 99.949924887331,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 271896.4874495,
+                "reached": 9900,
+                "reached_pct": 99.14872308462694,
+                "short": 85,
+                "short_pct": 0.8512769153730596,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 271697.342495,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 9985,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 414707.88588049996,
+                "reached": 9734,
+                "reached_pct": 97.48622934401602,
+                "short": 251,
+                "short_pct": 2.513770655983976,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 414222.612622,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 9985,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 530576.111277,
+                "reached": 6641,
+                "reached_pct": 66.50976464697045,
+                "short": 3344,
+                "short_pct": 33.49023535302955,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 531091.496878,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 8.253587327263025,
+                "p5": 15.136500006787669,
+                "median": 21.108559778411607,
+                "p95": 34.47024046190813,
+                "max": 121.89476932572134
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 21.17403855481333,
+                "p5": 195.32605226272915,
+                "median": 666.4559712400743,
+                "p95": 20021.65933443092,
+                "max": 21453.14189977308
+              },
+              "truncated_share": 0.8437656484727091,
+              "truncation_unknown_share": 0.15623435152729093
+            },
+            "all": {
+              "reach_bps": {
+                "min": 976.0048664696276,
+                "p5": 19144.305687925564,
+                "median": 20060.806291424287,
+                "p95": 21117.133435673997,
+                "max": 21826.28102188476
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 36,
+              "p95": 43,
+              "max": 85
+            },
+            "150": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 42,
+              "p95": 49,
+              "max": 92
+            },
+            "450": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 48,
+              "p95": 55,
+              "max": 95
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 9985,
+            "observed": 9985,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 40,
+            "p95": 45,
+            "max": 85
+          },
+          "150": {
+            "valid": 9985,
+            "observed": 9985,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 46,
+            "p95": 51,
+            "max": 92
+          },
+          "450": {
+            "valid": 9985,
+            "observed": 9985,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 53,
+            "p95": 60,
+            "max": 95
+          }
+        },
+        "first50_missed_450": {
+          "valid": 9985,
+          "short": 8129,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 1856,
+          "lower_pct": 81.4121181772659,
+          "upper_pct": 81.4121181772659,
+          "majority": "yes"
+        },
+        "lower_median_bps": {
+          "20": 19.263540045936136,
+          "50": 400.80038396798466,
+          "all": 4992.132471619495
+        }
+      }
+    },
+    "CASHCAT": {
+      "Hyperliquid": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 150,
+              "p5": 181,
+              "median": 285.0,
+              "p95": 309,
+              "max": 342
+            },
+            "total": {
+              "min": 150,
+              "p5": 181,
+              "median": 285.0,
+              "p95": 309,
+              "max": 342
+            },
+            "served_lt_total": 0,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": 3713.5683900000004,
+                "reached": 4,
+                "reached_pct": 0.039721946375372394,
+                "short": 10066,
+                "short_pct": 99.96027805362463,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": 39340.01123,
+                "reached": 8297,
+                "reached_pct": 82.39324726911619,
+                "short": 1773,
+                "short_pct": 17.606752730883812,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 40245.5915175,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": 48558.291101,
+                "reached": 2281,
+                "reached_pct": 22.651439920556108,
+                "short": 7789,
+                "short_pct": 77.3485600794439,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 53502.966820500005,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 153910.6518975,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 18.257722162312216,
+                "p5": 27.374941982173134,
+                "median": 35.78608963475894,
+                "p95": 46.80524868106597,
+                "max": 147.61562896452702
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 54.57560681441279,
+                "p5": 84.777351926367,
+                "median": 126.82030303047145,
+                "p95": 186.43370366853418,
+                "max": 330.40226081292616
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 9132.920884889389,
+                "p5": 9173.858193875387,
+                "median": 9265.09655537026,
+                "p95": 9335.19000988231,
+                "max": 9362.250394284385
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 45.0,
+              "p95": 54,
+              "max": 69
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 55.0,
+              "p95": 65,
+              "max": 80
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 100.0,
+              "p95": 118,
+              "max": 148
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 397,
+              "p5": 418,
+              "median": 449.0,
+              "p95": 466,
+              "max": 558
+            },
+            "total": {
+              "min": 397,
+              "p5": 418,
+              "median": 449.0,
+              "p95": 466,
+              "max": 558
+            },
+            "served_lt_total": 0,
+            "served_ne_min_1000_total": 0
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": 9891.712024,
+                "reached": 3,
+                "reached_pct": 0.029791459781529295,
+                "short": 10067,
+                "short_pct": 99.97020854021847,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": 34916.8376615,
+                "reached": 9306,
+                "reached_pct": 92.41310824230388,
+                "short": 764,
+                "short_pct": 7.586891757696127,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 35389.4983215,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": 40608.074289,
+                "reached": 4424,
+                "reached_pct": 43.93247269116187,
+                "short": 5646,
+                "short_pct": 56.06752730883813,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 45491.102377,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 10070,
+                "median_usd": null,
+                "reached": 0,
+                "reached_pct": 0.0,
+                "short": 10070,
+                "short_pct": 100.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 10070,
+                "median_usd": 148469.346021,
+                "reached": 10070,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 12.222393235131685,
+                "p5": 28.180102164052926,
+                "median": 37.02800388255976,
+                "p95": 49.74376054234666,
+                "max": 111.95539768895283
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 60.099748217748235,
+                "p5": 94.88778180862782,
+                "median": 145.1666990504125,
+                "p95": 206.94046482012098,
+                "max": 284.49685805285355
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 87885.94623943188,
+                "p5": 92149.47387354978,
+                "median": 102993.56341710623,
+                "p95": 117156.49944583142,
+                "max": 153689.9195810735
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 0.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 42.0,
+              "p95": 52,
+              "max": 65
+            },
+            "150": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 51.0,
+              "p95": 62,
+              "max": 76
+            },
+            "450": {
+              "valid": 10070,
+              "observed": 10070,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 98.0,
+              "p95": 112,
+              "max": 130
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 47.0,
+            "p95": 55,
+            "max": 69
+          },
+          "150": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 56.0,
+            "p95": 66,
+            "max": 80
+          },
+          "450": {
+            "valid": 10070,
+            "observed": 10070,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 104.0,
+            "p95": 119,
+            "max": 148
+          }
+        },
+        "first50_missed_450": {
+          "valid": 10070,
+          "short": 10070,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 0,
+          "lower_pct": 100.0,
+          "upper_pct": 100.0,
+          "majority": "yes"
+        },
+        "lower_median_bps": {
+          "20": 35.78608963475894,
+          "50": 126.82030303047145,
+          "all": 9265.09655537026
+        }
+      },
+      "Lighter": {
+        "bid": {
+          "levels": {
+            "served": {
+              "min": 38,
+              "p5": 45,
+              "median": 49,
+              "p95": 60,
+              "max": 66
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 30085.265346,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 30085.265346,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 30085.265346,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 46051.969142,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 46051.969142,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 46051.969142,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 180055.461418,
+                "reached": 8,
+                "reached_pct": 0.08012018027040561,
+                "short": 9977,
+                "short_pct": 99.9198798197296,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 224286.021317,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 224286.021317,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 155.92231239172062,
+                "p5": 239.39881910896403,
+                "median": 295.72592344604396,
+                "p95": 360.42402826855124,
+                "max": 480.2322984141166
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 560.7732287772408,
+                "p5": 685.131195335277,
+                "median": 6629.907366563741,
+                "p95": 7090.909090909091,
+                "max": 7267.76933392937
+              },
+              "truncated_share": 0.41762643965948926,
+              "truncation_unknown_share": 0.5823735603405108
+            },
+            "all": {
+              "reach_bps": {
+                "min": 6417.350527549824,
+                "p5": 6583.566238121855,
+                "median": 6967.351394264166,
+                "p95": 7260.912431657255,
+                "max": 7381.5439979436205
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 10,
+              "p95": 12,
+              "max": 17
+            },
+            "150": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 12,
+              "p95": 15,
+              "max": 19
+            },
+            "450": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 29,
+              "p95": 35,
+              "max": 42
+            }
+          }
+        },
+        "ask": {
+          "levels": {
+            "served": {
+              "min": 72,
+              "p5": 81,
+              "median": 90,
+              "p95": 102,
+              "max": 114
+            },
+            "total": null,
+            "served_lt_total": null,
+            "served_ne_min_1000_total": null
+          },
+          "bands": {
+            "100": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 37772.159475,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 37772.159475,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 37772.159475,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "150": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 52897.485524,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 52897.485524,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 52897.485524,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            },
+            "450": {
+              "20": {
+                "snapshots": 9985,
+                "median_usd": 178420.461005,
+                "reached": 3,
+                "reached_pct": 0.030045067601402103,
+                "short": 9982,
+                "short_pct": 99.9699549323986,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "50": {
+                "snapshots": 9985,
+                "median_usd": 236274.810653,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              },
+              "all": {
+                "snapshots": 9985,
+                "median_usd": 236274.810653,
+                "reached": 9985,
+                "reached_pct": 100.0,
+                "short": 0,
+                "short_pct": 0.0,
+                "book_ended": 0,
+                "book_ended_pct": 0.0,
+                "unknown": 0,
+                "unknown_pct": 0.0
+              }
+            }
+          },
+          "views": {
+            "20": {
+              "reach_bps": {
+                "min": 169.30737890448165,
+                "p5": 247.20817027775126,
+                "median": 299.504417151476,
+                "p95": 365.92563446783396,
+                "max": 492.7234927234927
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "50": {
+              "reach_bps": {
+                "min": 616.6920897799084,
+                "p5": 697.8931527464259,
+                "median": 1642.3501577287066,
+                "p95": 5498.633188215045,
+                "max": 10324.065549622537
+              },
+              "truncated_share": 1.0,
+              "truncation_unknown_share": 0.0
+            },
+            "all": {
+              "reach_bps": {
+                "min": 19988.861280095964,
+                "p5": 21370.44008245944,
+                "median": 24732.559293440507,
+                "p95": 29128.00447177194,
+                "max": 31031.652989449005
+              },
+              "truncated_share": 0.0,
+              "truncation_unknown_share": 1.0
+            }
+          },
+          "levels_needed": {
+            "100": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 9,
+              "p95": 12,
+              "max": 17
+            },
+            "150": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 12,
+              "p95": 15,
+              "max": 19
+            },
+            "450": {
+              "valid": 9985,
+              "observed": 9985,
+              "unknown": 0,
+              "book_ended": 0,
+              "unknown_lower_bound_levels": null,
+              "median": 30,
+              "p95": 35,
+              "max": 40
+            }
+          }
+        },
+        "paired": {
+          "100": {
+            "valid": 9985,
+            "observed": 9985,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 10,
+            "p95": 13,
+            "max": 17
+          },
+          "150": {
+            "valid": 9985,
+            "observed": 9985,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 12,
+            "p95": 15,
+            "max": 19
+          },
+          "450": {
+            "valid": 9985,
+            "observed": 9985,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 31,
+            "p95": 36,
+            "max": 42
+          }
+        },
+        "first50_missed_450": {
+          "valid": 9985,
+          "short": 0,
+          "book_ended": 0,
+          "unknown": 0,
+          "both_reached": 9985,
+          "lower_pct": 0.0,
+          "upper_pct": 0.0,
+          "majority": "no"
+        },
+        "lower_median_bps": {
+          "20": 295.72592344604396,
+          "50": 1642.3501577287066,
+          "all": 6967.351394264166
+        }
+      }
+    }
+  },
+  "l4_sample": {
+    "scheduled": 28,
+    "fetched": 28,
+    "jointly_verified": 28,
+    "rejected": 0,
+    "not_fetched": 0,
+    "stop_reason": null,
+    "prefix_lengths": {
+      "bid": {
+        "min": 1000,
+        "p5": 1000,
+        "median": 1000.0,
+        "p95": 1000,
+        "max": 1000
+      },
+      "ask": {
+        "min": 1000,
+        "p5": 1000,
+        "median": 1000.0,
+        "p95": 1000,
+        "max": 1000
+      }
+    },
+    "both_over_500": 28,
+    "reached_450": 28,
+    "ended_450": 0,
+    "unknown_450": 0,
+    "paired": {
+      "100": {
+        "valid": 28,
+        "observed": 28,
+        "unknown": 0,
+        "book_ended": 0,
+        "unknown_lower_bound_levels": null,
+        "median": 440.5,
+        "p95": 458,
+        "max": 460
+      },
+      "150": {
+        "valid": 28,
+        "observed": 28,
+        "unknown": 0,
+        "book_ended": 0,
+        "unknown_lower_bound_levels": null,
+        "median": 655.5,
+        "p95": 675,
+        "max": 675
+      },
+      "450": {
+        "valid": 28,
+        "observed": 28,
+        "unknown": 0,
+        "book_ended": 0,
+        "unknown_lower_bound_levels": null,
+        "median": 1893.5,
+        "p95": 1947,
+        "max": 1992
+      }
+    },
+    "sides": {
+      "bid": {
+        "reach_bps": {
+          "min": 9999.859348078344,
+          "p5": 9999.863296157482,
+          "median": 9999.872258853897,
+          "p95": 9999.876813156356,
+          "max": 9999.880906303033
+        },
+        "levels_needed": {
+          "100": {
+            "valid": 28,
+            "observed": 28,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 436.0,
+            "p95": 458,
+            "max": 460
+          },
+          "150": {
+            "valid": 28,
+            "observed": 28,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 643.0,
+            "p95": 675,
+            "max": 675
+          },
+          "450": {
+            "valid": 28,
+            "observed": 28,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 1860.0,
+            "p95": 1940,
+            "max": 1947
+          }
+        }
+      },
+      "ask": {
+        "reach_bps": {
+          "min": 210350.33395857524,
+          "p5": 217923.58309465882,
+          "median": 226350.0749503962,
+          "p95": 242933.09486107473,
+          "max": 250237.93616746957
+        },
+        "levels_needed": {
+          "100": {
+            "valid": 28,
+            "observed": 28,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 423.0,
+            "p95": 451,
+            "max": 452
+          },
+          "150": {
+            "valid": 28,
+            "observed": 28,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 623.5,
+            "p95": 660,
+            "max": 662
+          },
+          "450": {
+            "valid": 28,
+            "observed": 28,
+            "unknown": 0,
+            "book_ended": 0,
+            "unknown_lower_bound_levels": null,
+            "median": 1767.5,
+            "p95": 1902,
+            "max": 1992
+          }
+        }
+      }
+    }
+  },
+  "cost": {
+    "empty_cache": {
+      "l2_pages": 566,
+      "l4_books": 28,
+      "l2_credits": 566,
+      "l4_credits": 383,
+      "estimated_credits": 949,
+      "measured": {
+        "requests": 594,
+        "cache_hits": 0,
+        "fresh_credits": 949,
+        "payload_bytes": 748546619,
+        "decoded_bytes": 4417697559,
+        "seconds": 662.726
+      }
+    },
+    "this_run": {
+      "requests": 0,
+      "cache_hits": 594,
+      "fresh_credits": 0,
+      "payload_bytes": 0,
+      "decoded_bytes": 0,
+      "seconds": 15.602
+    },
+    "rule": "At least one credit per page. Round up every 1,000 L2 books or 5,000 L4 orders. Before each fresh L4 request, stop if fresh credits plus twice the largest L4 page so far (initial estimate 25) reach 2,500. Not a guaranteed cap."
+  }
+}
