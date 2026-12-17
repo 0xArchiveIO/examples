@@ -11,9 +11,11 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty projects include seven notebooks and thirteen command-line scripts. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The collection includes twenty API projects and a BSE simulation that uses a free data sample. Each script folder opens with the answer it produced on real data, the chart, and the exact command. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
+
+Run [BSE on a Real BTC Day](bse-real-btc-day/) without an account. For the API projects:
 
 1. Create an account at [0xArchive signup](https://www.0xarchive.io/signup).
 2. Copy an API key from the dashboard.
@@ -50,6 +52,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [HIP-4 Outcome Prices](hip4-outcome-prices/) | Outcome candles and settlements | Hyperliquid HIP-4 | Any tier; Free covers the most recent 30 days | How well outcome prices predicted settlement, as Brier scores and a calibration chart |
 | [Snapshot Fills](order-book-snapshot-fills/) | Full-depth L2 checkpoints and diffs, L4, trades | Hyperliquid | Any tier; Free covers the most recent 30 days | How often an order sent on a snapshot fills less than the snapshot showed, by poll interval |
 | [BTC Flow and Funding](hyperliquid-btc-flow-and-funding/) | 5-minute taker flow, candles, funding | Hyperliquid | Any tier; Free covers the most recent 30 days; full history from March 2025 needs Build or higher | 5-minute taker buy and sell volume and hourly funding as two aligned CSVs |
+| [BSE on a Real BTC Day](bse-real-btc-day/) | BTC candles | Hyperliquid and Lighter | Free sample, no API key | Five-minute BTC closes and simulated BSE trade prices |
 
 To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
 
@@ -177,6 +180,20 @@ Outputs:
 - Share of orders filled short by poll interval and order size, with ranges for moments the replay could not verify
 - The worst case in the hour, and how much of the missing size other traders' orders could account for
 
+## BSE on a Real BTC Day
+
+[Run Dave Cliff's Bristol Stock Exchange](bse-real-btc-day/) with five-minute BTC closes from Hyperliquid or Lighter. Save [BSE.py](https://raw.githubusercontent.com/davecliff/BristolStockExchange/6ebc4155440b07c6102c888040899e6a01383f43/BSE.py) in `bse-real-btc-day/` first.
+
+<img alt="Hyperliquid BTC closes and simulated BSE trade prices for November 12, 2026" src="bse-real-btc-day/btc_vs_bse.png" width="400">
+
+```bash
+cd bse-real-btc-day
+python3 -m pip install -r requirements.txt
+python3 make_offset_csv.py
+python3 -I BSE.py offset_BTC_HL_20261112.csv
+python3 plot_run.py
+```
+
 ## Choose Your Next Path
 
 | If you want... | Go here |
@@ -201,7 +218,7 @@ Outputs:
 ## Requirements
 
 - Python 3.10+
-- Jupyter Notebook
-- An 0xArchive API key
+- Jupyter Notebook for `.ipynb` files
+- An 0xArchive API key except for the BSE example
 
 No notebook should require secrets in source control. Keep API keys in local `.env` files only.
