@@ -1,0 +1,5 @@
+apilot==0.5.1
+polars==1.41.2
+matplotlib
+ipykernel
+notebook
