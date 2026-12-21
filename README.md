@@ -15,7 +15,7 @@ Export candles and trades as CSV, compare hourly funding across Hyperliquid and 
 
 ## Start Here
 
-Run [BSE on a Real BTC Day](bse-real-btc-day/), [AlphaPilot Turtle](alphapilot-turtle/) or [Order Book Features](orderbook-features/) without an account. For the API projects:
+Run [BSE on a Real BTC Day](bse-real-btc-day/), [AlphaPilot Turtle](alphapilot-turtle/), [Order Book Features](orderbook-features/) or [Order Book Replay Book](hyperliquid-order-book-replay-book/) without an account. For the API projects:
 
 1. Create an account at [0xArchive signup](https://www.0xarchive.io/signup).
 2. Copy an API key from the dashboard.
@@ -57,6 +57,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [Order Book Features](orderbook-features/) | Top 10 levels per side | Hyperliquid, including HIP-3, and Lighter | Free sample, no API key | One Parquet table of midprices, spreads, depth and imbalance |
 | [BSE on a Real BTC Day](bse-real-btc-day/) | BTC candles | Hyperliquid and Lighter | Free sample, no API key | Five-minute BTC closes and simulated BSE trade prices |
 | [AlphaPilot Turtle](alphapilot-turtle/) | BTC minute candles rolled into complete hours | Hyperliquid | Free sample, no API key | Daily equity and trading costs |
+| [Order Book Replay Book](hyperliquid-order-book-replay-book/) | One hour of L4 snapshots and order changes, top 10 levels | Hyperliquid | Free sample, no API key | A Jupyter Book that rebuilds BTC's book order by order and matches the next snapshot on all 60,922 orders |
 
 To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
 
@@ -241,6 +242,6 @@ python3 plot_run.py
 
 - Python 3.10+
 - Jupyter Notebook for `.ipynb` files
-- An 0xArchive API key except for BSE, AlphaPilot and Order Book Features
+- An 0xArchive API key except for BSE, AlphaPilot, Order Book Features and the Order Book Replay Book
 
 No notebook should require secrets in source control. Keep API keys in local `.env` files only.
