@@ -1,0 +1,6 @@
+oxarchive
+lumibot==4.6.135
+pandas==2.3.3
+matplotlib
+ipykernel
+notebook
