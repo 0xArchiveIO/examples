@@ -1,0 +1,3597 @@
+{
+  "window": {
+    "rule": "Most recent whole UTC day before today, 00:00 to next 00:00 exclusive. Supply a date to replay that day.",
+    "day": "2026-12-20",
+    "start": "2026-12-20 00:00 UTC",
+    "end_exclusive": "2026-12-21 00:00 UTC",
+    "start_ms": 1797724800000,
+    "end_ms": 1797811200000,
+    "wire_end_ms": 1797811199999,
+    "bucket_ms": 3600000
+  },
+  "selection": {
+    "markets": [
+      "BTC",
+      "ETH"
+    ]
+  },
+  "markets": {
+    "BTC": {
+      "rows": 711276,
+      "checks": {
+        "unique_tid": {
+          "PASS": 355638,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "trade IDs",
+          "reason": "One market, block and timestamp per trade ID."
+        },
+        "unique_block_tid": {
+          "PASS": 355638,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "block keys",
+          "reason": "One event per coin, block and trade ID."
+        },
+        "pair": {
+          "PASS": 355638,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "events",
+          "reason": "Singles lack the second leg. Other malformed pairs fail."
+        },
+        "direction": {
+          "PASS": 355616,
+          "FAIL": 0,
+          "UNVERIFIABLE": 22,
+          "unit": "events",
+          "reason": "Need a matched pair and a mapped taker direction."
+        },
+        "opposite": {
+          "PASS": 355638,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "events",
+          "reason": "Need one taker and one maker to compare sides."
+        },
+        "inverted": {
+          "PASS": 0,
+          "FAIL": 355616,
+          "UNVERIFIABLE": 22,
+          "unit": "events",
+          "reason": "Direction test after swapping both sides; failures expected."
+        },
+        "no_repeat": {
+          "PASS": 711276,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "rows",
+          "reason": "First projected copy passes. Extra copies fail."
+        },
+        "arrival": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 355638,
+          "unit": "events",
+          "reason": "No receipt timestamp is served."
+        },
+        "accounts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 355638,
+          "unit": "events",
+          "reason": "Counterparties are not compared."
+        },
+        "replay": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 355638,
+          "unit": "events",
+          "reason": "No block retransmission history is supplied."
+        },
+        "transaction": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 711276,
+          "unit": "rows",
+          "reason": "Zero hashes cannot link transactions. Only a zero flag is retained."
+        },
+        "complete": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 1,
+          "unit": "window",
+          "reason": "Missing whole trades leave no legs to inspect."
+        }
+      },
+      "keys": {
+        "bare": {
+          "trades": 355638,
+          "base": {
+            "BTC": "54431.15252"
+          }
+        },
+        "block": {
+          "trades": 355638,
+          "base": {
+            "BTC": "54431.15252"
+          }
+        },
+        "event": {
+          "trades": 355638,
+          "base": {
+            "BTC": "54431.15252"
+          }
+        },
+        "verified": {
+          "trades": 355638,
+          "base": {
+            "BTC": "54431.15252"
+          }
+        },
+        "strict": {
+          "trades": 355637,
+          "base": {
+            "BTC": "54078.69878"
+          }
+        }
+      },
+      "delta": {
+        "block_minus_bare": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000"
+          }
+        },
+        "event_minus_bare": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000"
+          }
+        },
+        "verified_minus_bare": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000"
+          }
+        },
+        "strict_minus_bare": {
+          "trades": -1,
+          "base": {
+            "BTC": "-352.45374"
+          }
+        }
+      },
+      "buckets": [
+        {
+          "start": "2026-12-20 00:00 UTC",
+          "bare": {
+            "trades": 11505,
+            "base": {
+              "BTC": "1252.72938"
+            }
+          },
+          "block": {
+            "trades": 11505,
+            "base": {
+              "BTC": "1252.72938"
+            }
+          },
+          "event": {
+            "trades": 11505,
+            "base": {
+              "BTC": "1252.72938"
+            }
+          },
+          "verified": {
+            "trades": 11505,
+            "base": {
+              "BTC": "1252.72938"
+            }
+          },
+          "strict": {
+            "trades": 11505,
+            "base": {
+              "BTC": "1252.72938"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 01:00 UTC",
+          "bare": {
+            "trades": 8156,
+            "base": {
+              "BTC": "717.64131"
+            }
+          },
+          "block": {
+            "trades": 8156,
+            "base": {
+              "BTC": "717.64131"
+            }
+          },
+          "event": {
+            "trades": 8156,
+            "base": {
+              "BTC": "717.64131"
+            }
+          },
+          "verified": {
+            "trades": 8156,
+            "base": {
+              "BTC": "717.64131"
+            }
+          },
+          "strict": {
+            "trades": 8156,
+            "base": {
+              "BTC": "717.64131"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 02:00 UTC",
+          "bare": {
+            "trades": 15291,
+            "base": {
+              "BTC": "2035.83709"
+            }
+          },
+          "block": {
+            "trades": 15291,
+            "base": {
+              "BTC": "2035.83709"
+            }
+          },
+          "event": {
+            "trades": 15291,
+            "base": {
+              "BTC": "2035.83709"
+            }
+          },
+          "verified": {
+            "trades": 15291,
+            "base": {
+              "BTC": "2035.83709"
+            }
+          },
+          "strict": {
+            "trades": 15291,
+            "base": {
+              "BTC": "2035.83709"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 03:00 UTC",
+          "bare": {
+            "trades": 19220,
+            "base": {
+              "BTC": "2734.60163"
+            }
+          },
+          "block": {
+            "trades": 19220,
+            "base": {
+              "BTC": "2734.60163"
+            }
+          },
+          "event": {
+            "trades": 19220,
+            "base": {
+              "BTC": "2734.60163"
+            }
+          },
+          "verified": {
+            "trades": 19220,
+            "base": {
+              "BTC": "2734.60163"
+            }
+          },
+          "strict": {
+            "trades": 19220,
+            "base": {
+              "BTC": "2734.60163"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 04:00 UTC",
+          "bare": {
+            "trades": 7646,
+            "base": {
+              "BTC": "622.36630"
+            }
+          },
+          "block": {
+            "trades": 7646,
+            "base": {
+              "BTC": "622.36630"
+            }
+          },
+          "event": {
+            "trades": 7646,
+            "base": {
+              "BTC": "622.36630"
+            }
+          },
+          "verified": {
+            "trades": 7646,
+            "base": {
+              "BTC": "622.36630"
+            }
+          },
+          "strict": {
+            "trades": 7646,
+            "base": {
+              "BTC": "622.36630"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 05:00 UTC",
+          "bare": {
+            "trades": 9048,
+            "base": {
+              "BTC": "782.66540"
+            }
+          },
+          "block": {
+            "trades": 9048,
+            "base": {
+              "BTC": "782.66540"
+            }
+          },
+          "event": {
+            "trades": 9048,
+            "base": {
+              "BTC": "782.66540"
+            }
+          },
+          "verified": {
+            "trades": 9048,
+            "base": {
+              "BTC": "782.66540"
+            }
+          },
+          "strict": {
+            "trades": 9048,
+            "base": {
+              "BTC": "782.66540"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 06:00 UTC",
+          "bare": {
+            "trades": 10886,
+            "base": {
+              "BTC": "1020.53978"
+            }
+          },
+          "block": {
+            "trades": 10886,
+            "base": {
+              "BTC": "1020.53978"
+            }
+          },
+          "event": {
+            "trades": 10886,
+            "base": {
+              "BTC": "1020.53978"
+            }
+          },
+          "verified": {
+            "trades": 10886,
+            "base": {
+              "BTC": "1020.53978"
+            }
+          },
+          "strict": {
+            "trades": 10886,
+            "base": {
+              "BTC": "1020.53978"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 07:00 UTC",
+          "bare": {
+            "trades": 7281,
+            "base": {
+              "BTC": "522.77595"
+            }
+          },
+          "block": {
+            "trades": 7281,
+            "base": {
+              "BTC": "522.77595"
+            }
+          },
+          "event": {
+            "trades": 7281,
+            "base": {
+              "BTC": "522.77595"
+            }
+          },
+          "verified": {
+            "trades": 7281,
+            "base": {
+              "BTC": "522.77595"
+            }
+          },
+          "strict": {
+            "trades": 7281,
+            "base": {
+              "BTC": "522.77595"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 08:00 UTC",
+          "bare": {
+            "trades": 7502,
+            "base": {
+              "BTC": "500.57574"
+            }
+          },
+          "block": {
+            "trades": 7502,
+            "base": {
+              "BTC": "500.57574"
+            }
+          },
+          "event": {
+            "trades": 7502,
+            "base": {
+              "BTC": "500.57574"
+            }
+          },
+          "verified": {
+            "trades": 7502,
+            "base": {
+              "BTC": "500.57574"
+            }
+          },
+          "strict": {
+            "trades": 7502,
+            "base": {
+              "BTC": "500.57574"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 09:00 UTC",
+          "bare": {
+            "trades": 9328,
+            "base": {
+              "BTC": "753.12520"
+            }
+          },
+          "block": {
+            "trades": 9328,
+            "base": {
+              "BTC": "753.12520"
+            }
+          },
+          "event": {
+            "trades": 9328,
+            "base": {
+              "BTC": "753.12520"
+            }
+          },
+          "verified": {
+            "trades": 9328,
+            "base": {
+              "BTC": "753.12520"
+            }
+          },
+          "strict": {
+            "trades": 9328,
+            "base": {
+              "BTC": "753.12520"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 10:00 UTC",
+          "bare": {
+            "trades": 11658,
+            "base": {
+              "BTC": "2190.60892"
+            }
+          },
+          "block": {
+            "trades": 11658,
+            "base": {
+              "BTC": "2190.60892"
+            }
+          },
+          "event": {
+            "trades": 11658,
+            "base": {
+              "BTC": "2190.60892"
+            }
+          },
+          "verified": {
+            "trades": 11658,
+            "base": {
+              "BTC": "2190.60892"
+            }
+          },
+          "strict": {
+            "trades": 11658,
+            "base": {
+              "BTC": "2190.60892"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 11:00 UTC",
+          "bare": {
+            "trades": 7474,
+            "base": {
+              "BTC": "371.44906"
+            }
+          },
+          "block": {
+            "trades": 7474,
+            "base": {
+              "BTC": "371.44906"
+            }
+          },
+          "event": {
+            "trades": 7474,
+            "base": {
+              "BTC": "371.44906"
+            }
+          },
+          "verified": {
+            "trades": 7474,
+            "base": {
+              "BTC": "371.44906"
+            }
+          },
+          "strict": {
+            "trades": 7474,
+            "base": {
+              "BTC": "371.44906"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 12:00 UTC",
+          "bare": {
+            "trades": 8515,
+            "base": {
+              "BTC": "701.92241"
+            }
+          },
+          "block": {
+            "trades": 8515,
+            "base": {
+              "BTC": "701.92241"
+            }
+          },
+          "event": {
+            "trades": 8515,
+            "base": {
+              "BTC": "701.92241"
+            }
+          },
+          "verified": {
+            "trades": 8515,
+            "base": {
+              "BTC": "701.92241"
+            }
+          },
+          "strict": {
+            "trades": 8515,
+            "base": {
+              "BTC": "701.92241"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 13:00 UTC",
+          "bare": {
+            "trades": 32577,
+            "base": {
+              "BTC": "6622.93369"
+            }
+          },
+          "block": {
+            "trades": 32577,
+            "base": {
+              "BTC": "6622.93369"
+            }
+          },
+          "event": {
+            "trades": 32577,
+            "base": {
+              "BTC": "6622.93369"
+            }
+          },
+          "verified": {
+            "trades": 32577,
+            "base": {
+              "BTC": "6622.93369"
+            }
+          },
+          "strict": {
+            "trades": 32577,
+            "base": {
+              "BTC": "6622.93369"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 14:00 UTC",
+          "bare": {
+            "trades": 43608,
+            "base": {
+              "BTC": "9222.79454"
+            }
+          },
+          "block": {
+            "trades": 43608,
+            "base": {
+              "BTC": "9222.79454"
+            }
+          },
+          "event": {
+            "trades": 43608,
+            "base": {
+              "BTC": "9222.79454"
+            }
+          },
+          "verified": {
+            "trades": 43608,
+            "base": {
+              "BTC": "9222.79454"
+            }
+          },
+          "strict": {
+            "trades": 43607,
+            "base": {
+              "BTC": "8870.34080"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 15:00 UTC",
+          "bare": {
+            "trades": 15472,
+            "base": {
+              "BTC": "1989.46474"
+            }
+          },
+          "block": {
+            "trades": 15472,
+            "base": {
+              "BTC": "1989.46474"
+            }
+          },
+          "event": {
+            "trades": 15472,
+            "base": {
+              "BTC": "1989.46474"
+            }
+          },
+          "verified": {
+            "trades": 15472,
+            "base": {
+              "BTC": "1989.46474"
+            }
+          },
+          "strict": {
+            "trades": 15472,
+            "base": {
+              "BTC": "1989.46474"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 16:00 UTC",
+          "bare": {
+            "trades": 16944,
+            "base": {
+              "BTC": "2879.83191"
+            }
+          },
+          "block": {
+            "trades": 16944,
+            "base": {
+              "BTC": "2879.83191"
+            }
+          },
+          "event": {
+            "trades": 16944,
+            "base": {
+              "BTC": "2879.83191"
+            }
+          },
+          "verified": {
+            "trades": 16944,
+            "base": {
+              "BTC": "2879.83191"
+            }
+          },
+          "strict": {
+            "trades": 16944,
+            "base": {
+              "BTC": "2879.83191"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 17:00 UTC",
+          "bare": {
+            "trades": 14120,
+            "base": {
+              "BTC": "3645.59050"
+            }
+          },
+          "block": {
+            "trades": 14120,
+            "base": {
+              "BTC": "3645.59050"
+            }
+          },
+          "event": {
+            "trades": 14120,
+            "base": {
+              "BTC": "3645.59050"
+            }
+          },
+          "verified": {
+            "trades": 14120,
+            "base": {
+              "BTC": "3645.59050"
+            }
+          },
+          "strict": {
+            "trades": 14120,
+            "base": {
+              "BTC": "3645.59050"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 18:00 UTC",
+          "bare": {
+            "trades": 8584,
+            "base": {
+              "BTC": "802.49698"
+            }
+          },
+          "block": {
+            "trades": 8584,
+            "base": {
+              "BTC": "802.49698"
+            }
+          },
+          "event": {
+            "trades": 8584,
+            "base": {
+              "BTC": "802.49698"
+            }
+          },
+          "verified": {
+            "trades": 8584,
+            "base": {
+              "BTC": "802.49698"
+            }
+          },
+          "strict": {
+            "trades": 8584,
+            "base": {
+              "BTC": "802.49698"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 19:00 UTC",
+          "bare": {
+            "trades": 7722,
+            "base": {
+              "BTC": "521.13251"
+            }
+          },
+          "block": {
+            "trades": 7722,
+            "base": {
+              "BTC": "521.13251"
+            }
+          },
+          "event": {
+            "trades": 7722,
+            "base": {
+              "BTC": "521.13251"
+            }
+          },
+          "verified": {
+            "trades": 7722,
+            "base": {
+              "BTC": "521.13251"
+            }
+          },
+          "strict": {
+            "trades": 7722,
+            "base": {
+              "BTC": "521.13251"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 20:00 UTC",
+          "bare": {
+            "trades": 14225,
+            "base": {
+              "BTC": "1493.44286"
+            }
+          },
+          "block": {
+            "trades": 14225,
+            "base": {
+              "BTC": "1493.44286"
+            }
+          },
+          "event": {
+            "trades": 14225,
+            "base": {
+              "BTC": "1493.44286"
+            }
+          },
+          "verified": {
+            "trades": 14225,
+            "base": {
+              "BTC": "1493.44286"
+            }
+          },
+          "strict": {
+            "trades": 14225,
+            "base": {
+              "BTC": "1493.44286"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 21:00 UTC",
+          "bare": {
+            "trades": 17833,
+            "base": {
+              "BTC": "3154.57119"
+            }
+          },
+          "block": {
+            "trades": 17833,
+            "base": {
+              "BTC": "3154.57119"
+            }
+          },
+          "event": {
+            "trades": 17833,
+            "base": {
+              "BTC": "3154.57119"
+            }
+          },
+          "verified": {
+            "trades": 17833,
+            "base": {
+              "BTC": "3154.57119"
+            }
+          },
+          "strict": {
+            "trades": 17833,
+            "base": {
+              "BTC": "3154.57119"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 22:00 UTC",
+          "bare": {
+            "trades": 30765,
+            "base": {
+              "BTC": "6662.77548"
+            }
+          },
+          "block": {
+            "trades": 30765,
+            "base": {
+              "BTC": "6662.77548"
+            }
+          },
+          "event": {
+            "trades": 30765,
+            "base": {
+              "BTC": "6662.77548"
+            }
+          },
+          "verified": {
+            "trades": 30765,
+            "base": {
+              "BTC": "6662.77548"
+            }
+          },
+          "strict": {
+            "trades": 30765,
+            "base": {
+              "BTC": "6662.77548"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 23:00 UTC",
+          "bare": {
+            "trades": 20278,
+            "base": {
+              "BTC": "3229.27995"
+            }
+          },
+          "block": {
+            "trades": 20278,
+            "base": {
+              "BTC": "3229.27995"
+            }
+          },
+          "event": {
+            "trades": 20278,
+            "base": {
+              "BTC": "3229.27995"
+            }
+          },
+          "verified": {
+            "trades": 20278,
+            "base": {
+              "BTC": "3229.27995"
+            }
+          },
+          "strict": {
+            "trades": 20278,
+            "base": {
+              "BTC": "3229.27995"
+            }
+          }
+        }
+      ],
+      "ambiguous": {
+        "bare": {
+          "groups": 0,
+          "base": {
+            "BTC": "0"
+          }
+        },
+        "block": {
+          "groups": 0,
+          "base": {
+            "BTC": "0"
+          }
+        },
+        "event": {
+          "groups": 0,
+          "base": {
+            "BTC": "0"
+          }
+        },
+        "verified": {
+          "groups": 0,
+          "base": {
+            "BTC": "0"
+          }
+        },
+        "strict": {
+          "groups": 0,
+          "base": {
+            "BTC": "0"
+          }
+        }
+      },
+      "id_spans": {
+        "markets": {
+          "max_distinct": 1,
+          "ids_over_one": 0
+        },
+        "blocks": {
+          "max_distinct": 1,
+          "ids_over_one": 0
+        },
+        "event_timestamps": {
+          "max_distinct": 1,
+          "ids_over_one": 0
+        }
+      },
+      "representation_only": {
+        "groups": 0,
+        "price": 0,
+        "size": 0,
+        "block_time": 0
+      },
+      "projected_duplicate_extra_copies": 0,
+      "unpaired_takers": {
+        "buy": 0,
+        "sell": 0
+      },
+      "inferred_from_makers": {
+        "buy": 0,
+        "sell": 0
+      },
+      "invalid_groups": 0,
+      "distinct_legs_sharing_tid": 711276,
+      "tids_with_distinct_legs": 355638,
+      "cross_market_tids": 0,
+      "tids_multiple_blocks_or_coins": 0,
+      "violations": {
+        "leg_count": 0,
+        "roles": 0,
+        "side": 0,
+        "price": 0,
+        "size": 0,
+        "bn": 0,
+        "block_time": 0,
+        "order_id": 0
+      },
+      "examples": {},
+      "single_legs": 0,
+      "failed_pair_taker_actions": {},
+      "position_flips": {
+        "Long > Short": 1467,
+        "Short > Long": 1237
+      },
+      "liquidation_same_order_id": {
+        "trades": 1,
+        "base": {
+          "BTC": "352.45374"
+        }
+      },
+      "strict_distinct_oid_rule": {
+        "dropped_trades": 1,
+        "dropped_base": {
+          "BTC": "352.45374"
+        },
+        "dropped_share_of_matched_volume": {
+          "BTC": "0.006475"
+        },
+        "examples": [
+          {
+            "bn": 1264732712,
+            "trade_id": 422159678424403,
+            "size": "352.45374",
+            "coin": "BTC"
+          }
+        ]
+      },
+      "other_directions": {
+        "Net Child Vaults": 21,
+        "Liquidated Cross Long": 1
+      },
+      "direction_unknown": {
+        "nonordinary": 22
+      },
+      "aggressors": {
+        "buy": 173128,
+        "sell": 182510
+      },
+      "distinct_zero_hash_legs": 125888,
+      "distinct_twap_legs": 38284,
+      "inversion": {
+        "delta": {
+          "bare": {
+            "trades": 0,
+            "base": {
+              "BTC": "0.00000"
+            }
+          },
+          "block": {
+            "trades": 0,
+            "base": {
+              "BTC": "0.00000"
+            }
+          },
+          "event": {
+            "trades": 0,
+            "base": {
+              "BTC": "0.00000"
+            }
+          },
+          "verified": {
+            "trades": 0,
+            "base": {
+              "BTC": "0.00000"
+            }
+          },
+          "strict": {
+            "trades": 0,
+            "base": {
+              "BTC": "0.00000"
+            }
+          }
+        },
+        "changed_hours": {
+          "bare": 0,
+          "block": 0,
+          "event": 0,
+          "verified": 0,
+          "strict": 0
+        },
+        "direction": {
+          "PASS": 0,
+          "FAIL": 355616,
+          "UNVERIFIABLE": 22
+        }
+      },
+      "inverted_bare_trades": 355638
+    },
+    "ETH": {
+      "rows": 248246,
+      "checks": {
+        "unique_tid": {
+          "PASS": 124123,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "trade IDs",
+          "reason": "One market, block and timestamp per trade ID."
+        },
+        "unique_block_tid": {
+          "PASS": 124123,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "block keys",
+          "reason": "One event per coin, block and trade ID."
+        },
+        "pair": {
+          "PASS": 124123,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "events",
+          "reason": "Singles lack the second leg. Other malformed pairs fail."
+        },
+        "direction": {
+          "PASS": 124112,
+          "FAIL": 0,
+          "UNVERIFIABLE": 11,
+          "unit": "events",
+          "reason": "Need a matched pair and a mapped taker direction."
+        },
+        "opposite": {
+          "PASS": 124123,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "events",
+          "reason": "Need one taker and one maker to compare sides."
+        },
+        "inverted": {
+          "PASS": 0,
+          "FAIL": 124112,
+          "UNVERIFIABLE": 11,
+          "unit": "events",
+          "reason": "Direction test after swapping both sides; failures expected."
+        },
+        "no_repeat": {
+          "PASS": 248246,
+          "FAIL": 0,
+          "UNVERIFIABLE": 0,
+          "unit": "rows",
+          "reason": "First projected copy passes. Extra copies fail."
+        },
+        "arrival": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 124123,
+          "unit": "events",
+          "reason": "No receipt timestamp is served."
+        },
+        "accounts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 124123,
+          "unit": "events",
+          "reason": "Counterparties are not compared."
+        },
+        "replay": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 124123,
+          "unit": "events",
+          "reason": "No block retransmission history is supplied."
+        },
+        "transaction": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 248246,
+          "unit": "rows",
+          "reason": "Zero hashes cannot link transactions. Only a zero flag is retained."
+        },
+        "complete": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNVERIFIABLE": 1,
+          "unit": "window",
+          "reason": "Missing whole trades leave no legs to inspect."
+        }
+      },
+      "keys": {
+        "bare": {
+          "trades": 124123,
+          "base": {
+            "ETH": "355326.0681"
+          }
+        },
+        "block": {
+          "trades": 124123,
+          "base": {
+            "ETH": "355326.0681"
+          }
+        },
+        "event": {
+          "trades": 124123,
+          "base": {
+            "ETH": "355326.0681"
+          }
+        },
+        "verified": {
+          "trades": 124123,
+          "base": {
+            "ETH": "355326.0681"
+          }
+        },
+        "strict": {
+          "trades": 124122,
+          "base": {
+            "ETH": "351016.1394"
+          }
+        }
+      },
+      "delta": {
+        "block_minus_bare": {
+          "trades": 0,
+          "base": {
+            "ETH": "0.0000"
+          }
+        },
+        "event_minus_bare": {
+          "trades": 0,
+          "base": {
+            "ETH": "0.0000"
+          }
+        },
+        "verified_minus_bare": {
+          "trades": 0,
+          "base": {
+            "ETH": "0.0000"
+          }
+        },
+        "strict_minus_bare": {
+          "trades": -1,
+          "base": {
+            "ETH": "-4309.9287"
+          }
+        }
+      },
+      "buckets": [
+        {
+          "start": "2026-12-20 00:00 UTC",
+          "bare": {
+            "trades": 4023,
+            "base": {
+              "ETH": "6478.4601"
+            }
+          },
+          "block": {
+            "trades": 4023,
+            "base": {
+              "ETH": "6478.4601"
+            }
+          },
+          "event": {
+            "trades": 4023,
+            "base": {
+              "ETH": "6478.4601"
+            }
+          },
+          "verified": {
+            "trades": 4023,
+            "base": {
+              "ETH": "6478.4601"
+            }
+          },
+          "strict": {
+            "trades": 4023,
+            "base": {
+              "ETH": "6478.4601"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 01:00 UTC",
+          "bare": {
+            "trades": 3574,
+            "base": {
+              "ETH": "7851.7425"
+            }
+          },
+          "block": {
+            "trades": 3574,
+            "base": {
+              "ETH": "7851.7425"
+            }
+          },
+          "event": {
+            "trades": 3574,
+            "base": {
+              "ETH": "7851.7425"
+            }
+          },
+          "verified": {
+            "trades": 3574,
+            "base": {
+              "ETH": "7851.7425"
+            }
+          },
+          "strict": {
+            "trades": 3574,
+            "base": {
+              "ETH": "7851.7425"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 02:00 UTC",
+          "bare": {
+            "trades": 6193,
+            "base": {
+              "ETH": "21158.1649"
+            }
+          },
+          "block": {
+            "trades": 6193,
+            "base": {
+              "ETH": "21158.1649"
+            }
+          },
+          "event": {
+            "trades": 6193,
+            "base": {
+              "ETH": "21158.1649"
+            }
+          },
+          "verified": {
+            "trades": 6193,
+            "base": {
+              "ETH": "21158.1649"
+            }
+          },
+          "strict": {
+            "trades": 6193,
+            "base": {
+              "ETH": "21158.1649"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 03:00 UTC",
+          "bare": {
+            "trades": 6146,
+            "base": {
+              "ETH": "17564.1401"
+            }
+          },
+          "block": {
+            "trades": 6146,
+            "base": {
+              "ETH": "17564.1401"
+            }
+          },
+          "event": {
+            "trades": 6146,
+            "base": {
+              "ETH": "17564.1401"
+            }
+          },
+          "verified": {
+            "trades": 6146,
+            "base": {
+              "ETH": "17564.1401"
+            }
+          },
+          "strict": {
+            "trades": 6146,
+            "base": {
+              "ETH": "17564.1401"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 04:00 UTC",
+          "bare": {
+            "trades": 3514,
+            "base": {
+              "ETH": "7377.8007"
+            }
+          },
+          "block": {
+            "trades": 3514,
+            "base": {
+              "ETH": "7377.8007"
+            }
+          },
+          "event": {
+            "trades": 3514,
+            "base": {
+              "ETH": "7377.8007"
+            }
+          },
+          "verified": {
+            "trades": 3514,
+            "base": {
+              "ETH": "7377.8007"
+            }
+          },
+          "strict": {
+            "trades": 3514,
+            "base": {
+              "ETH": "7377.8007"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 05:00 UTC",
+          "bare": {
+            "trades": 3498,
+            "base": {
+              "ETH": "7134.8045"
+            }
+          },
+          "block": {
+            "trades": 3498,
+            "base": {
+              "ETH": "7134.8045"
+            }
+          },
+          "event": {
+            "trades": 3498,
+            "base": {
+              "ETH": "7134.8045"
+            }
+          },
+          "verified": {
+            "trades": 3498,
+            "base": {
+              "ETH": "7134.8045"
+            }
+          },
+          "strict": {
+            "trades": 3498,
+            "base": {
+              "ETH": "7134.8045"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 06:00 UTC",
+          "bare": {
+            "trades": 4057,
+            "base": {
+              "ETH": "8022.9928"
+            }
+          },
+          "block": {
+            "trades": 4057,
+            "base": {
+              "ETH": "8022.9928"
+            }
+          },
+          "event": {
+            "trades": 4057,
+            "base": {
+              "ETH": "8022.9928"
+            }
+          },
+          "verified": {
+            "trades": 4057,
+            "base": {
+              "ETH": "8022.9928"
+            }
+          },
+          "strict": {
+            "trades": 4057,
+            "base": {
+              "ETH": "8022.9928"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 07:00 UTC",
+          "bare": {
+            "trades": 2999,
+            "base": {
+              "ETH": "5904.0604"
+            }
+          },
+          "block": {
+            "trades": 2999,
+            "base": {
+              "ETH": "5904.0604"
+            }
+          },
+          "event": {
+            "trades": 2999,
+            "base": {
+              "ETH": "5904.0604"
+            }
+          },
+          "verified": {
+            "trades": 2999,
+            "base": {
+              "ETH": "5904.0604"
+            }
+          },
+          "strict": {
+            "trades": 2999,
+            "base": {
+              "ETH": "5904.0604"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 08:00 UTC",
+          "bare": {
+            "trades": 2441,
+            "base": {
+              "ETH": "5427.5337"
+            }
+          },
+          "block": {
+            "trades": 2441,
+            "base": {
+              "ETH": "5427.5337"
+            }
+          },
+          "event": {
+            "trades": 2441,
+            "base": {
+              "ETH": "5427.5337"
+            }
+          },
+          "verified": {
+            "trades": 2441,
+            "base": {
+              "ETH": "5427.5337"
+            }
+          },
+          "strict": {
+            "trades": 2441,
+            "base": {
+              "ETH": "5427.5337"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 09:00 UTC",
+          "bare": {
+            "trades": 3798,
+            "base": {
+              "ETH": "7177.2246"
+            }
+          },
+          "block": {
+            "trades": 3798,
+            "base": {
+              "ETH": "7177.2246"
+            }
+          },
+          "event": {
+            "trades": 3798,
+            "base": {
+              "ETH": "7177.2246"
+            }
+          },
+          "verified": {
+            "trades": 3798,
+            "base": {
+              "ETH": "7177.2246"
+            }
+          },
+          "strict": {
+            "trades": 3798,
+            "base": {
+              "ETH": "7177.2246"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 10:00 UTC",
+          "bare": {
+            "trades": 2869,
+            "base": {
+              "ETH": "6588.7402"
+            }
+          },
+          "block": {
+            "trades": 2869,
+            "base": {
+              "ETH": "6588.7402"
+            }
+          },
+          "event": {
+            "trades": 2869,
+            "base": {
+              "ETH": "6588.7402"
+            }
+          },
+          "verified": {
+            "trades": 2869,
+            "base": {
+              "ETH": "6588.7402"
+            }
+          },
+          "strict": {
+            "trades": 2869,
+            "base": {
+              "ETH": "6588.7402"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 11:00 UTC",
+          "bare": {
+            "trades": 2468,
+            "base": {
+              "ETH": "2713.2314"
+            }
+          },
+          "block": {
+            "trades": 2468,
+            "base": {
+              "ETH": "2713.2314"
+            }
+          },
+          "event": {
+            "trades": 2468,
+            "base": {
+              "ETH": "2713.2314"
+            }
+          },
+          "verified": {
+            "trades": 2468,
+            "base": {
+              "ETH": "2713.2314"
+            }
+          },
+          "strict": {
+            "trades": 2468,
+            "base": {
+              "ETH": "2713.2314"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 12:00 UTC",
+          "bare": {
+            "trades": 3250,
+            "base": {
+              "ETH": "9800.9257"
+            }
+          },
+          "block": {
+            "trades": 3250,
+            "base": {
+              "ETH": "9800.9257"
+            }
+          },
+          "event": {
+            "trades": 3250,
+            "base": {
+              "ETH": "9800.9257"
+            }
+          },
+          "verified": {
+            "trades": 3250,
+            "base": {
+              "ETH": "9800.9257"
+            }
+          },
+          "strict": {
+            "trades": 3250,
+            "base": {
+              "ETH": "9800.9257"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 13:00 UTC",
+          "bare": {
+            "trades": 10404,
+            "base": {
+              "ETH": "35338.9655"
+            }
+          },
+          "block": {
+            "trades": 10404,
+            "base": {
+              "ETH": "35338.9655"
+            }
+          },
+          "event": {
+            "trades": 10404,
+            "base": {
+              "ETH": "35338.9655"
+            }
+          },
+          "verified": {
+            "trades": 10404,
+            "base": {
+              "ETH": "35338.9655"
+            }
+          },
+          "strict": {
+            "trades": 10404,
+            "base": {
+              "ETH": "35338.9655"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 14:00 UTC",
+          "bare": {
+            "trades": 18859,
+            "base": {
+              "ETH": "84873.0565"
+            }
+          },
+          "block": {
+            "trades": 18859,
+            "base": {
+              "ETH": "84873.0565"
+            }
+          },
+          "event": {
+            "trades": 18859,
+            "base": {
+              "ETH": "84873.0565"
+            }
+          },
+          "verified": {
+            "trades": 18859,
+            "base": {
+              "ETH": "84873.0565"
+            }
+          },
+          "strict": {
+            "trades": 18858,
+            "base": {
+              "ETH": "80563.1278"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 15:00 UTC",
+          "bare": {
+            "trades": 5817,
+            "base": {
+              "ETH": "22974.7394"
+            }
+          },
+          "block": {
+            "trades": 5817,
+            "base": {
+              "ETH": "22974.7394"
+            }
+          },
+          "event": {
+            "trades": 5817,
+            "base": {
+              "ETH": "22974.7394"
+            }
+          },
+          "verified": {
+            "trades": 5817,
+            "base": {
+              "ETH": "22974.7394"
+            }
+          },
+          "strict": {
+            "trades": 5817,
+            "base": {
+              "ETH": "22974.7394"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 16:00 UTC",
+          "bare": {
+            "trades": 4484,
+            "base": {
+              "ETH": "10216.4513"
+            }
+          },
+          "block": {
+            "trades": 4484,
+            "base": {
+              "ETH": "10216.4513"
+            }
+          },
+          "event": {
+            "trades": 4484,
+            "base": {
+              "ETH": "10216.4513"
+            }
+          },
+          "verified": {
+            "trades": 4484,
+            "base": {
+              "ETH": "10216.4513"
+            }
+          },
+          "strict": {
+            "trades": 4484,
+            "base": {
+              "ETH": "10216.4513"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 17:00 UTC",
+          "bare": {
+            "trades": 3735,
+            "base": {
+              "ETH": "7956.3088"
+            }
+          },
+          "block": {
+            "trades": 3735,
+            "base": {
+              "ETH": "7956.3088"
+            }
+          },
+          "event": {
+            "trades": 3735,
+            "base": {
+              "ETH": "7956.3088"
+            }
+          },
+          "verified": {
+            "trades": 3735,
+            "base": {
+              "ETH": "7956.3088"
+            }
+          },
+          "strict": {
+            "trades": 3735,
+            "base": {
+              "ETH": "7956.3088"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 18:00 UTC",
+          "bare": {
+            "trades": 3878,
+            "base": {
+              "ETH": "8428.2156"
+            }
+          },
+          "block": {
+            "trades": 3878,
+            "base": {
+              "ETH": "8428.2156"
+            }
+          },
+          "event": {
+            "trades": 3878,
+            "base": {
+              "ETH": "8428.2156"
+            }
+          },
+          "verified": {
+            "trades": 3878,
+            "base": {
+              "ETH": "8428.2156"
+            }
+          },
+          "strict": {
+            "trades": 3878,
+            "base": {
+              "ETH": "8428.2156"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 19:00 UTC",
+          "bare": {
+            "trades": 3229,
+            "base": {
+              "ETH": "5643.3678"
+            }
+          },
+          "block": {
+            "trades": 3229,
+            "base": {
+              "ETH": "5643.3678"
+            }
+          },
+          "event": {
+            "trades": 3229,
+            "base": {
+              "ETH": "5643.3678"
+            }
+          },
+          "verified": {
+            "trades": 3229,
+            "base": {
+              "ETH": "5643.3678"
+            }
+          },
+          "strict": {
+            "trades": 3229,
+            "base": {
+              "ETH": "5643.3678"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 20:00 UTC",
+          "bare": {
+            "trades": 4352,
+            "base": {
+              "ETH": "9609.1710"
+            }
+          },
+          "block": {
+            "trades": 4352,
+            "base": {
+              "ETH": "9609.1710"
+            }
+          },
+          "event": {
+            "trades": 4352,
+            "base": {
+              "ETH": "9609.1710"
+            }
+          },
+          "verified": {
+            "trades": 4352,
+            "base": {
+              "ETH": "9609.1710"
+            }
+          },
+          "strict": {
+            "trades": 4352,
+            "base": {
+              "ETH": "9609.1710"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 21:00 UTC",
+          "bare": {
+            "trades": 6262,
+            "base": {
+              "ETH": "18951.9853"
+            }
+          },
+          "block": {
+            "trades": 6262,
+            "base": {
+              "ETH": "18951.9853"
+            }
+          },
+          "event": {
+            "trades": 6262,
+            "base": {
+              "ETH": "18951.9853"
+            }
+          },
+          "verified": {
+            "trades": 6262,
+            "base": {
+              "ETH": "18951.9853"
+            }
+          },
+          "strict": {
+            "trades": 6262,
+            "base": {
+              "ETH": "18951.9853"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 22:00 UTC",
+          "bare": {
+            "trades": 8903,
+            "base": {
+              "ETH": "26878.2103"
+            }
+          },
+          "block": {
+            "trades": 8903,
+            "base": {
+              "ETH": "26878.2103"
+            }
+          },
+          "event": {
+            "trades": 8903,
+            "base": {
+              "ETH": "26878.2103"
+            }
+          },
+          "verified": {
+            "trades": 8903,
+            "base": {
+              "ETH": "26878.2103"
+            }
+          },
+          "strict": {
+            "trades": 8903,
+            "base": {
+              "ETH": "26878.2103"
+            }
+          }
+        },
+        {
+          "start": "2026-12-20 23:00 UTC",
+          "bare": {
+            "trades": 5370,
+            "base": {
+              "ETH": "11255.7750"
+            }
+          },
+          "block": {
+            "trades": 5370,
+            "base": {
+              "ETH": "11255.7750"
+            }
+          },
+          "event": {
+            "trades": 5370,
+            "base": {
+              "ETH": "11255.7750"
+            }
+          },
+          "verified": {
+            "trades": 5370,
+            "base": {
+              "ETH": "11255.7750"
+            }
+          },
+          "strict": {
+            "trades": 5370,
+            "base": {
+              "ETH": "11255.7750"
+            }
+          }
+        }
+      ],
+      "ambiguous": {
+        "bare": {
+          "groups": 0,
+          "base": {
+            "ETH": "0"
+          }
+        },
+        "block": {
+          "groups": 0,
+          "base": {
+            "ETH": "0"
+          }
+        },
+        "event": {
+          "groups": 0,
+          "base": {
+            "ETH": "0"
+          }
+        },
+        "verified": {
+          "groups": 0,
+          "base": {
+            "ETH": "0"
+          }
+        },
+        "strict": {
+          "groups": 0,
+          "base": {
+            "ETH": "0"
+          }
+        }
+      },
+      "id_spans": {
+        "markets": {
+          "max_distinct": 1,
+          "ids_over_one": 0
+        },
+        "blocks": {
+          "max_distinct": 1,
+          "ids_over_one": 0
+        },
+        "event_timestamps": {
+          "max_distinct": 1,
+          "ids_over_one": 0
+        }
+      },
+      "representation_only": {
+        "groups": 0,
+        "price": 0,
+        "size": 0,
+        "block_time": 0
+      },
+      "projected_duplicate_extra_copies": 0,
+      "unpaired_takers": {
+        "buy": 0,
+        "sell": 0
+      },
+      "inferred_from_makers": {
+        "buy": 0,
+        "sell": 0
+      },
+      "invalid_groups": 0,
+      "distinct_legs_sharing_tid": 248246,
+      "tids_with_distinct_legs": 124123,
+      "cross_market_tids": 0,
+      "tids_multiple_blocks_or_coins": 0,
+      "violations": {
+        "leg_count": 0,
+        "roles": 0,
+        "side": 0,
+        "price": 0,
+        "size": 0,
+        "bn": 0,
+        "block_time": 0,
+        "order_id": 0
+      },
+      "examples": {},
+      "single_legs": 0,
+      "failed_pair_taker_actions": {},
+      "position_flips": {
+        "Long > Short": 587,
+        "Short > Long": 579
+      },
+      "liquidation_same_order_id": {
+        "trades": 1,
+        "base": {
+          "ETH": "4309.9287"
+        }
+      },
+      "strict_distinct_oid_rule": {
+        "dropped_trades": 1,
+        "dropped_base": {
+          "ETH": "4309.9287"
+        },
+        "dropped_share_of_matched_volume": {
+          "ETH": "0.01213"
+        },
+        "examples": [
+          {
+            "bn": 1264732712,
+            "trade_id": 33210713103739,
+            "size": "4309.9287",
+            "coin": "ETH"
+          }
+        ]
+      },
+      "other_directions": {
+        "Liquidated Cross Long": 1,
+        "Net Child Vaults": 10
+      },
+      "direction_unknown": {
+        "nonordinary": 11
+      },
+      "aggressors": {
+        "buy": 64397,
+        "sell": 59726
+      },
+      "distinct_zero_hash_legs": 52028,
+      "distinct_twap_legs": 19344,
+      "inversion": {
+        "delta": {
+          "bare": {
+            "trades": 0,
+            "base": {
+              "ETH": "0.0000"
+            }
+          },
+          "block": {
+            "trades": 0,
+            "base": {
+              "ETH": "0.0000"
+            }
+          },
+          "event": {
+            "trades": 0,
+            "base": {
+              "ETH": "0.0000"
+            }
+          },
+          "verified": {
+            "trades": 0,
+            "base": {
+              "ETH": "0.0000"
+            }
+          },
+          "strict": {
+            "trades": 0,
+            "base": {
+              "ETH": "0.0000"
+            }
+          }
+        },
+        "changed_hours": {
+          "bare": 0,
+          "block": 0,
+          "event": 0,
+          "verified": 0,
+          "strict": 0
+        },
+        "direction": {
+          "PASS": 0,
+          "FAIL": 124112,
+          "UNVERIFIABLE": 11
+        }
+      },
+      "inverted_bare_trades": 124123
+    }
+  },
+  "combined": {
+    "rows": 959522,
+    "checks": {
+      "unique_tid": {
+        "PASS": 479761,
+        "FAIL": 0,
+        "UNVERIFIABLE": 0,
+        "unit": "trade IDs",
+        "reason": "One market, block and timestamp per trade ID."
+      },
+      "unique_block_tid": {
+        "PASS": 479761,
+        "FAIL": 0,
+        "UNVERIFIABLE": 0,
+        "unit": "block keys",
+        "reason": "One event per coin, block and trade ID."
+      },
+      "pair": {
+        "PASS": 479761,
+        "FAIL": 0,
+        "UNVERIFIABLE": 0,
+        "unit": "events",
+        "reason": "Singles lack the second leg. Other malformed pairs fail."
+      },
+      "direction": {
+        "PASS": 479728,
+        "FAIL": 0,
+        "UNVERIFIABLE": 33,
+        "unit": "events",
+        "reason": "Need a matched pair and a mapped taker direction."
+      },
+      "opposite": {
+        "PASS": 479761,
+        "FAIL": 0,
+        "UNVERIFIABLE": 0,
+        "unit": "events",
+        "reason": "Need one taker and one maker to compare sides."
+      },
+      "inverted": {
+        "PASS": 0,
+        "FAIL": 479728,
+        "UNVERIFIABLE": 33,
+        "unit": "events",
+        "reason": "Direction test after swapping both sides; failures expected."
+      },
+      "no_repeat": {
+        "PASS": 959522,
+        "FAIL": 0,
+        "UNVERIFIABLE": 0,
+        "unit": "rows",
+        "reason": "First projected copy passes. Extra copies fail."
+      },
+      "arrival": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNVERIFIABLE": 479761,
+        "unit": "events",
+        "reason": "No receipt timestamp is served."
+      },
+      "accounts": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNVERIFIABLE": 479761,
+        "unit": "events",
+        "reason": "Counterparties are not compared."
+      },
+      "replay": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNVERIFIABLE": 479761,
+        "unit": "events",
+        "reason": "No block retransmission history is supplied."
+      },
+      "transaction": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNVERIFIABLE": 959522,
+        "unit": "rows",
+        "reason": "Zero hashes cannot link transactions. Only a zero flag is retained."
+      },
+      "complete": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNVERIFIABLE": 1,
+        "unit": "window",
+        "reason": "Missing whole trades leave no legs to inspect."
+      }
+    },
+    "keys": {
+      "bare": {
+        "trades": 479761,
+        "base": {
+          "BTC": "54431.15252",
+          "ETH": "355326.0681"
+        }
+      },
+      "block": {
+        "trades": 479761,
+        "base": {
+          "BTC": "54431.15252",
+          "ETH": "355326.0681"
+        }
+      },
+      "event": {
+        "trades": 479761,
+        "base": {
+          "BTC": "54431.15252",
+          "ETH": "355326.0681"
+        }
+      },
+      "verified": {
+        "trades": 479761,
+        "base": {
+          "BTC": "54431.15252",
+          "ETH": "355326.0681"
+        }
+      },
+      "strict": {
+        "trades": 479759,
+        "base": {
+          "BTC": "54078.69878",
+          "ETH": "351016.1394"
+        }
+      }
+    },
+    "delta": {
+      "block_minus_bare": {
+        "trades": 0,
+        "base": {
+          "BTC": "0.00000",
+          "ETH": "0.0000"
+        }
+      },
+      "event_minus_bare": {
+        "trades": 0,
+        "base": {
+          "BTC": "0.00000",
+          "ETH": "0.0000"
+        }
+      },
+      "verified_minus_bare": {
+        "trades": 0,
+        "base": {
+          "BTC": "0.00000",
+          "ETH": "0.0000"
+        }
+      },
+      "strict_minus_bare": {
+        "trades": -2,
+        "base": {
+          "BTC": "-352.45374",
+          "ETH": "-4309.9287"
+        }
+      }
+    },
+    "buckets": [
+      {
+        "start": "2026-12-20 00:00 UTC",
+        "bare": {
+          "trades": 15528,
+          "base": {
+            "BTC": "1252.72938",
+            "ETH": "6478.4601"
+          }
+        },
+        "block": {
+          "trades": 15528,
+          "base": {
+            "BTC": "1252.72938",
+            "ETH": "6478.4601"
+          }
+        },
+        "event": {
+          "trades": 15528,
+          "base": {
+            "BTC": "1252.72938",
+            "ETH": "6478.4601"
+          }
+        },
+        "verified": {
+          "trades": 15528,
+          "base": {
+            "BTC": "1252.72938",
+            "ETH": "6478.4601"
+          }
+        },
+        "strict": {
+          "trades": 15528,
+          "base": {
+            "BTC": "1252.72938",
+            "ETH": "6478.4601"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 01:00 UTC",
+        "bare": {
+          "trades": 11730,
+          "base": {
+            "ETH": "7851.7425",
+            "BTC": "717.64131"
+          }
+        },
+        "block": {
+          "trades": 11730,
+          "base": {
+            "ETH": "7851.7425",
+            "BTC": "717.64131"
+          }
+        },
+        "event": {
+          "trades": 11730,
+          "base": {
+            "ETH": "7851.7425",
+            "BTC": "717.64131"
+          }
+        },
+        "verified": {
+          "trades": 11730,
+          "base": {
+            "ETH": "7851.7425",
+            "BTC": "717.64131"
+          }
+        },
+        "strict": {
+          "trades": 11730,
+          "base": {
+            "ETH": "7851.7425",
+            "BTC": "717.64131"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 02:00 UTC",
+        "bare": {
+          "trades": 21484,
+          "base": {
+            "ETH": "21158.1649",
+            "BTC": "2035.83709"
+          }
+        },
+        "block": {
+          "trades": 21484,
+          "base": {
+            "ETH": "21158.1649",
+            "BTC": "2035.83709"
+          }
+        },
+        "event": {
+          "trades": 21484,
+          "base": {
+            "ETH": "21158.1649",
+            "BTC": "2035.83709"
+          }
+        },
+        "verified": {
+          "trades": 21484,
+          "base": {
+            "ETH": "21158.1649",
+            "BTC": "2035.83709"
+          }
+        },
+        "strict": {
+          "trades": 21484,
+          "base": {
+            "ETH": "21158.1649",
+            "BTC": "2035.83709"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 03:00 UTC",
+        "bare": {
+          "trades": 25366,
+          "base": {
+            "BTC": "2734.60163",
+            "ETH": "17564.1401"
+          }
+        },
+        "block": {
+          "trades": 25366,
+          "base": {
+            "BTC": "2734.60163",
+            "ETH": "17564.1401"
+          }
+        },
+        "event": {
+          "trades": 25366,
+          "base": {
+            "BTC": "2734.60163",
+            "ETH": "17564.1401"
+          }
+        },
+        "verified": {
+          "trades": 25366,
+          "base": {
+            "BTC": "2734.60163",
+            "ETH": "17564.1401"
+          }
+        },
+        "strict": {
+          "trades": 25366,
+          "base": {
+            "BTC": "2734.60163",
+            "ETH": "17564.1401"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 04:00 UTC",
+        "bare": {
+          "trades": 11160,
+          "base": {
+            "BTC": "622.36630",
+            "ETH": "7377.8007"
+          }
+        },
+        "block": {
+          "trades": 11160,
+          "base": {
+            "BTC": "622.36630",
+            "ETH": "7377.8007"
+          }
+        },
+        "event": {
+          "trades": 11160,
+          "base": {
+            "BTC": "622.36630",
+            "ETH": "7377.8007"
+          }
+        },
+        "verified": {
+          "trades": 11160,
+          "base": {
+            "BTC": "622.36630",
+            "ETH": "7377.8007"
+          }
+        },
+        "strict": {
+          "trades": 11160,
+          "base": {
+            "BTC": "622.36630",
+            "ETH": "7377.8007"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 05:00 UTC",
+        "bare": {
+          "trades": 12546,
+          "base": {
+            "BTC": "782.66540",
+            "ETH": "7134.8045"
+          }
+        },
+        "block": {
+          "trades": 12546,
+          "base": {
+            "BTC": "782.66540",
+            "ETH": "7134.8045"
+          }
+        },
+        "event": {
+          "trades": 12546,
+          "base": {
+            "BTC": "782.66540",
+            "ETH": "7134.8045"
+          }
+        },
+        "verified": {
+          "trades": 12546,
+          "base": {
+            "BTC": "782.66540",
+            "ETH": "7134.8045"
+          }
+        },
+        "strict": {
+          "trades": 12546,
+          "base": {
+            "BTC": "782.66540",
+            "ETH": "7134.8045"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 06:00 UTC",
+        "bare": {
+          "trades": 14943,
+          "base": {
+            "BTC": "1020.53978",
+            "ETH": "8022.9928"
+          }
+        },
+        "block": {
+          "trades": 14943,
+          "base": {
+            "BTC": "1020.53978",
+            "ETH": "8022.9928"
+          }
+        },
+        "event": {
+          "trades": 14943,
+          "base": {
+            "BTC": "1020.53978",
+            "ETH": "8022.9928"
+          }
+        },
+        "verified": {
+          "trades": 14943,
+          "base": {
+            "BTC": "1020.53978",
+            "ETH": "8022.9928"
+          }
+        },
+        "strict": {
+          "trades": 14943,
+          "base": {
+            "BTC": "1020.53978",
+            "ETH": "8022.9928"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 07:00 UTC",
+        "bare": {
+          "trades": 10280,
+          "base": {
+            "ETH": "5904.0604",
+            "BTC": "522.77595"
+          }
+        },
+        "block": {
+          "trades": 10280,
+          "base": {
+            "ETH": "5904.0604",
+            "BTC": "522.77595"
+          }
+        },
+        "event": {
+          "trades": 10280,
+          "base": {
+            "ETH": "5904.0604",
+            "BTC": "522.77595"
+          }
+        },
+        "verified": {
+          "trades": 10280,
+          "base": {
+            "ETH": "5904.0604",
+            "BTC": "522.77595"
+          }
+        },
+        "strict": {
+          "trades": 10280,
+          "base": {
+            "ETH": "5904.0604",
+            "BTC": "522.77595"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 08:00 UTC",
+        "bare": {
+          "trades": 9943,
+          "base": {
+            "BTC": "500.57574",
+            "ETH": "5427.5337"
+          }
+        },
+        "block": {
+          "trades": 9943,
+          "base": {
+            "BTC": "500.57574",
+            "ETH": "5427.5337"
+          }
+        },
+        "event": {
+          "trades": 9943,
+          "base": {
+            "BTC": "500.57574",
+            "ETH": "5427.5337"
+          }
+        },
+        "verified": {
+          "trades": 9943,
+          "base": {
+            "BTC": "500.57574",
+            "ETH": "5427.5337"
+          }
+        },
+        "strict": {
+          "trades": 9943,
+          "base": {
+            "BTC": "500.57574",
+            "ETH": "5427.5337"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 09:00 UTC",
+        "bare": {
+          "trades": 13126,
+          "base": {
+            "BTC": "753.12520",
+            "ETH": "7177.2246"
+          }
+        },
+        "block": {
+          "trades": 13126,
+          "base": {
+            "BTC": "753.12520",
+            "ETH": "7177.2246"
+          }
+        },
+        "event": {
+          "trades": 13126,
+          "base": {
+            "BTC": "753.12520",
+            "ETH": "7177.2246"
+          }
+        },
+        "verified": {
+          "trades": 13126,
+          "base": {
+            "BTC": "753.12520",
+            "ETH": "7177.2246"
+          }
+        },
+        "strict": {
+          "trades": 13126,
+          "base": {
+            "BTC": "753.12520",
+            "ETH": "7177.2246"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 10:00 UTC",
+        "bare": {
+          "trades": 14527,
+          "base": {
+            "BTC": "2190.60892",
+            "ETH": "6588.7402"
+          }
+        },
+        "block": {
+          "trades": 14527,
+          "base": {
+            "BTC": "2190.60892",
+            "ETH": "6588.7402"
+          }
+        },
+        "event": {
+          "trades": 14527,
+          "base": {
+            "BTC": "2190.60892",
+            "ETH": "6588.7402"
+          }
+        },
+        "verified": {
+          "trades": 14527,
+          "base": {
+            "BTC": "2190.60892",
+            "ETH": "6588.7402"
+          }
+        },
+        "strict": {
+          "trades": 14527,
+          "base": {
+            "BTC": "2190.60892",
+            "ETH": "6588.7402"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 11:00 UTC",
+        "bare": {
+          "trades": 9942,
+          "base": {
+            "BTC": "371.44906",
+            "ETH": "2713.2314"
+          }
+        },
+        "block": {
+          "trades": 9942,
+          "base": {
+            "BTC": "371.44906",
+            "ETH": "2713.2314"
+          }
+        },
+        "event": {
+          "trades": 9942,
+          "base": {
+            "BTC": "371.44906",
+            "ETH": "2713.2314"
+          }
+        },
+        "verified": {
+          "trades": 9942,
+          "base": {
+            "BTC": "371.44906",
+            "ETH": "2713.2314"
+          }
+        },
+        "strict": {
+          "trades": 9942,
+          "base": {
+            "BTC": "371.44906",
+            "ETH": "2713.2314"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 12:00 UTC",
+        "bare": {
+          "trades": 11765,
+          "base": {
+            "BTC": "701.92241",
+            "ETH": "9800.9257"
+          }
+        },
+        "block": {
+          "trades": 11765,
+          "base": {
+            "BTC": "701.92241",
+            "ETH": "9800.9257"
+          }
+        },
+        "event": {
+          "trades": 11765,
+          "base": {
+            "BTC": "701.92241",
+            "ETH": "9800.9257"
+          }
+        },
+        "verified": {
+          "trades": 11765,
+          "base": {
+            "BTC": "701.92241",
+            "ETH": "9800.9257"
+          }
+        },
+        "strict": {
+          "trades": 11765,
+          "base": {
+            "BTC": "701.92241",
+            "ETH": "9800.9257"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 13:00 UTC",
+        "bare": {
+          "trades": 42981,
+          "base": {
+            "ETH": "35338.9655",
+            "BTC": "6622.93369"
+          }
+        },
+        "block": {
+          "trades": 42981,
+          "base": {
+            "ETH": "35338.9655",
+            "BTC": "6622.93369"
+          }
+        },
+        "event": {
+          "trades": 42981,
+          "base": {
+            "ETH": "35338.9655",
+            "BTC": "6622.93369"
+          }
+        },
+        "verified": {
+          "trades": 42981,
+          "base": {
+            "ETH": "35338.9655",
+            "BTC": "6622.93369"
+          }
+        },
+        "strict": {
+          "trades": 42981,
+          "base": {
+            "ETH": "35338.9655",
+            "BTC": "6622.93369"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 14:00 UTC",
+        "bare": {
+          "trades": 62467,
+          "base": {
+            "BTC": "9222.79454",
+            "ETH": "84873.0565"
+          }
+        },
+        "block": {
+          "trades": 62467,
+          "base": {
+            "BTC": "9222.79454",
+            "ETH": "84873.0565"
+          }
+        },
+        "event": {
+          "trades": 62467,
+          "base": {
+            "BTC": "9222.79454",
+            "ETH": "84873.0565"
+          }
+        },
+        "verified": {
+          "trades": 62467,
+          "base": {
+            "BTC": "9222.79454",
+            "ETH": "84873.0565"
+          }
+        },
+        "strict": {
+          "trades": 62465,
+          "base": {
+            "BTC": "8870.34080",
+            "ETH": "80563.1278"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 15:00 UTC",
+        "bare": {
+          "trades": 21289,
+          "base": {
+            "BTC": "1989.46474",
+            "ETH": "22974.7394"
+          }
+        },
+        "block": {
+          "trades": 21289,
+          "base": {
+            "BTC": "1989.46474",
+            "ETH": "22974.7394"
+          }
+        },
+        "event": {
+          "trades": 21289,
+          "base": {
+            "BTC": "1989.46474",
+            "ETH": "22974.7394"
+          }
+        },
+        "verified": {
+          "trades": 21289,
+          "base": {
+            "BTC": "1989.46474",
+            "ETH": "22974.7394"
+          }
+        },
+        "strict": {
+          "trades": 21289,
+          "base": {
+            "BTC": "1989.46474",
+            "ETH": "22974.7394"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 16:00 UTC",
+        "bare": {
+          "trades": 21428,
+          "base": {
+            "BTC": "2879.83191",
+            "ETH": "10216.4513"
+          }
+        },
+        "block": {
+          "trades": 21428,
+          "base": {
+            "BTC": "2879.83191",
+            "ETH": "10216.4513"
+          }
+        },
+        "event": {
+          "trades": 21428,
+          "base": {
+            "BTC": "2879.83191",
+            "ETH": "10216.4513"
+          }
+        },
+        "verified": {
+          "trades": 21428,
+          "base": {
+            "BTC": "2879.83191",
+            "ETH": "10216.4513"
+          }
+        },
+        "strict": {
+          "trades": 21428,
+          "base": {
+            "BTC": "2879.83191",
+            "ETH": "10216.4513"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 17:00 UTC",
+        "bare": {
+          "trades": 17855,
+          "base": {
+            "BTC": "3645.59050",
+            "ETH": "7956.3088"
+          }
+        },
+        "block": {
+          "trades": 17855,
+          "base": {
+            "BTC": "3645.59050",
+            "ETH": "7956.3088"
+          }
+        },
+        "event": {
+          "trades": 17855,
+          "base": {
+            "BTC": "3645.59050",
+            "ETH": "7956.3088"
+          }
+        },
+        "verified": {
+          "trades": 17855,
+          "base": {
+            "BTC": "3645.59050",
+            "ETH": "7956.3088"
+          }
+        },
+        "strict": {
+          "trades": 17855,
+          "base": {
+            "BTC": "3645.59050",
+            "ETH": "7956.3088"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 18:00 UTC",
+        "bare": {
+          "trades": 12462,
+          "base": {
+            "BTC": "802.49698",
+            "ETH": "8428.2156"
+          }
+        },
+        "block": {
+          "trades": 12462,
+          "base": {
+            "BTC": "802.49698",
+            "ETH": "8428.2156"
+          }
+        },
+        "event": {
+          "trades": 12462,
+          "base": {
+            "BTC": "802.49698",
+            "ETH": "8428.2156"
+          }
+        },
+        "verified": {
+          "trades": 12462,
+          "base": {
+            "BTC": "802.49698",
+            "ETH": "8428.2156"
+          }
+        },
+        "strict": {
+          "trades": 12462,
+          "base": {
+            "BTC": "802.49698",
+            "ETH": "8428.2156"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 19:00 UTC",
+        "bare": {
+          "trades": 10951,
+          "base": {
+            "BTC": "521.13251",
+            "ETH": "5643.3678"
+          }
+        },
+        "block": {
+          "trades": 10951,
+          "base": {
+            "BTC": "521.13251",
+            "ETH": "5643.3678"
+          }
+        },
+        "event": {
+          "trades": 10951,
+          "base": {
+            "BTC": "521.13251",
+            "ETH": "5643.3678"
+          }
+        },
+        "verified": {
+          "trades": 10951,
+          "base": {
+            "BTC": "521.13251",
+            "ETH": "5643.3678"
+          }
+        },
+        "strict": {
+          "trades": 10951,
+          "base": {
+            "BTC": "521.13251",
+            "ETH": "5643.3678"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 20:00 UTC",
+        "bare": {
+          "trades": 18577,
+          "base": {
+            "BTC": "1493.44286",
+            "ETH": "9609.1710"
+          }
+        },
+        "block": {
+          "trades": 18577,
+          "base": {
+            "BTC": "1493.44286",
+            "ETH": "9609.1710"
+          }
+        },
+        "event": {
+          "trades": 18577,
+          "base": {
+            "BTC": "1493.44286",
+            "ETH": "9609.1710"
+          }
+        },
+        "verified": {
+          "trades": 18577,
+          "base": {
+            "BTC": "1493.44286",
+            "ETH": "9609.1710"
+          }
+        },
+        "strict": {
+          "trades": 18577,
+          "base": {
+            "BTC": "1493.44286",
+            "ETH": "9609.1710"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 21:00 UTC",
+        "bare": {
+          "trades": 24095,
+          "base": {
+            "BTC": "3154.57119",
+            "ETH": "18951.9853"
+          }
+        },
+        "block": {
+          "trades": 24095,
+          "base": {
+            "BTC": "3154.57119",
+            "ETH": "18951.9853"
+          }
+        },
+        "event": {
+          "trades": 24095,
+          "base": {
+            "BTC": "3154.57119",
+            "ETH": "18951.9853"
+          }
+        },
+        "verified": {
+          "trades": 24095,
+          "base": {
+            "BTC": "3154.57119",
+            "ETH": "18951.9853"
+          }
+        },
+        "strict": {
+          "trades": 24095,
+          "base": {
+            "BTC": "3154.57119",
+            "ETH": "18951.9853"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 22:00 UTC",
+        "bare": {
+          "trades": 39668,
+          "base": {
+            "BTC": "6662.77548",
+            "ETH": "26878.2103"
+          }
+        },
+        "block": {
+          "trades": 39668,
+          "base": {
+            "BTC": "6662.77548",
+            "ETH": "26878.2103"
+          }
+        },
+        "event": {
+          "trades": 39668,
+          "base": {
+            "BTC": "6662.77548",
+            "ETH": "26878.2103"
+          }
+        },
+        "verified": {
+          "trades": 39668,
+          "base": {
+            "BTC": "6662.77548",
+            "ETH": "26878.2103"
+          }
+        },
+        "strict": {
+          "trades": 39668,
+          "base": {
+            "BTC": "6662.77548",
+            "ETH": "26878.2103"
+          }
+        }
+      },
+      {
+        "start": "2026-12-20 23:00 UTC",
+        "bare": {
+          "trades": 25648,
+          "base": {
+            "BTC": "3229.27995",
+            "ETH": "11255.7750"
+          }
+        },
+        "block": {
+          "trades": 25648,
+          "base": {
+            "BTC": "3229.27995",
+            "ETH": "11255.7750"
+          }
+        },
+        "event": {
+          "trades": 25648,
+          "base": {
+            "BTC": "3229.27995",
+            "ETH": "11255.7750"
+          }
+        },
+        "verified": {
+          "trades": 25648,
+          "base": {
+            "BTC": "3229.27995",
+            "ETH": "11255.7750"
+          }
+        },
+        "strict": {
+          "trades": 25648,
+          "base": {
+            "BTC": "3229.27995",
+            "ETH": "11255.7750"
+          }
+        }
+      }
+    ],
+    "ambiguous": {
+      "bare": {
+        "groups": 0,
+        "base": {
+          "BTC": "0",
+          "ETH": "0"
+        }
+      },
+      "block": {
+        "groups": 0,
+        "base": {
+          "BTC": "0",
+          "ETH": "0"
+        }
+      },
+      "event": {
+        "groups": 0,
+        "base": {
+          "BTC": "0",
+          "ETH": "0"
+        }
+      },
+      "verified": {
+        "groups": 0,
+        "base": {
+          "BTC": "0",
+          "ETH": "0"
+        }
+      },
+      "strict": {
+        "groups": 0,
+        "base": {
+          "BTC": "0",
+          "ETH": "0"
+        }
+      }
+    },
+    "id_spans": {
+      "markets": {
+        "max_distinct": 1,
+        "ids_over_one": 0
+      },
+      "blocks": {
+        "max_distinct": 1,
+        "ids_over_one": 0
+      },
+      "event_timestamps": {
+        "max_distinct": 1,
+        "ids_over_one": 0
+      }
+    },
+    "representation_only": {
+      "groups": 0,
+      "price": 0,
+      "size": 0,
+      "block_time": 0
+    },
+    "projected_duplicate_extra_copies": 0,
+    "unpaired_takers": {
+      "buy": 0,
+      "sell": 0
+    },
+    "inferred_from_makers": {
+      "buy": 0,
+      "sell": 0
+    },
+    "invalid_groups": 0,
+    "distinct_legs_sharing_tid": 959522,
+    "tids_with_distinct_legs": 479761,
+    "cross_market_tids": 0,
+    "tids_multiple_blocks_or_coins": 0,
+    "violations": {
+      "leg_count": 0,
+      "roles": 0,
+      "side": 0,
+      "price": 0,
+      "size": 0,
+      "bn": 0,
+      "block_time": 0,
+      "order_id": 0
+    },
+    "examples": {},
+    "single_legs": 0,
+    "failed_pair_taker_actions": {},
+    "position_flips": {
+      "Long > Short": 2054,
+      "Short > Long": 1816
+    },
+    "liquidation_same_order_id": {
+      "trades": 2,
+      "base": {
+        "ETH": "4309.9287",
+        "BTC": "352.45374"
+      }
+    },
+    "strict_distinct_oid_rule": {
+      "dropped_trades": 2,
+      "dropped_base": {
+        "BTC": "352.45374",
+        "ETH": "4309.9287"
+      },
+      "dropped_share_of_matched_volume": {
+        "BTC": "0.006475",
+        "ETH": "0.01213"
+      },
+      "examples": [
+        {
+          "bn": 1264732712,
+          "trade_id": 33210713103739,
+          "size": "4309.9287",
+          "coin": "ETH"
+        },
+        {
+          "bn": 1264732712,
+          "trade_id": 422159678424403,
+          "size": "352.45374",
+          "coin": "BTC"
+        }
+      ]
+    },
+    "other_directions": {
+      "Net Child Vaults": 31,
+      "Liquidated Cross Long": 2
+    },
+    "direction_unknown": {
+      "nonordinary": 33
+    },
+    "aggressors": {
+      "buy": 237525,
+      "sell": 242236
+    },
+    "distinct_zero_hash_legs": 177916,
+    "distinct_twap_legs": 57628,
+    "inversion": {
+      "delta": {
+        "bare": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000",
+            "ETH": "0.0000"
+          }
+        },
+        "block": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000",
+            "ETH": "0.0000"
+          }
+        },
+        "event": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000",
+            "ETH": "0.0000"
+          }
+        },
+        "verified": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000",
+            "ETH": "0.0000"
+          }
+        },
+        "strict": {
+          "trades": 0,
+          "base": {
+            "BTC": "0.00000",
+            "ETH": "0.0000"
+          }
+        }
+      },
+      "changed_hours": {
+        "bare": 0,
+        "block": 0,
+        "event": 0,
+        "verified": 0,
+        "strict": 0
+      },
+      "direction": {
+        "PASS": 0,
+        "FAIL": 479728,
+        "UNVERIFIABLE": 33
+      }
+    },
+    "inverted_bare_trades": 479761
+  },
+  "liquidation_same_order_id": {
+    "trades": 2,
+    "base": {
+      "ETH": "4309.9287",
+      "BTC": "352.45374"
+    }
+  },
+  "strict_distinct_oid_rule": {
+    "dropped_trades": 2,
+    "dropped_base": {
+      "BTC": "352.45374",
+      "ETH": "4309.9287"
+    },
+    "dropped_share_of_matched_volume": {
+      "BTC": "0.006475",
+      "ETH": "0.01213"
+    },
+    "examples": [
+      {
+        "bn": 1264732712,
+        "trade_id": 33210713103739,
+        "size": "4309.9287",
+        "coin": "ETH"
+      },
+      {
+        "bn": 1264732712,
+        "trade_id": 422159678424403,
+        "size": "352.45374",
+        "coin": "BTC"
+      }
+    ]
+  },
+  "credits": {
+    "warm": {
+      "pages": 99,
+      "fetched": 2,
+      "hits": 97,
+      "requests": 2,
+      "history_requests": 0,
+      "history_pages": 97,
+      "history_credits": 961,
+      "native_reads": 2,
+      "unknown_charges": 0,
+      "known_fresh_credits": 2,
+      "estimated_credits": 963,
+      "fresh_credits": 2
+    },
+    "last_run": "warm",
+    "page_limit": 10000,
+    "budget": 2500
+  },
+  "native_crosscheck": {
+    "eligible": 2,
+    "cap": 10,
+    "attempted": 2,
+    "not_attempted": 0,
+    "order": "Ascending block number, then trade ID.",
+    "outcomes": {
+      "confirmed": 2,
+      "mismatch": 0,
+      "not_found": 0,
+      "incomplete_response": 0,
+      "request_failed": 0
+    },
+    "confirmed": 2,
+    "disagreements": 0,
+    "unverifiable": 0,
+    "fields": {
+      "found": 2,
+      "same_tid": 2,
+      "same_oid": 2,
+      "same_px": 2,
+      "same_sz": 2,
+      "liquidation_present": 2
+    },
+    "methods": {
+      "backstop": 2
+    },
+    "mismatch_methods": {},
+    "pairs": [
+      {
+        "found": true,
+        "same_tid": true,
+        "same_oid": true,
+        "same_px": true,
+        "same_sz": true,
+        "liquidation_present": true,
+        "liquidation_method": "backstop",
+        "outcome": "confirmed"
+      },
+      {
+        "found": true,
+        "same_tid": true,
+        "same_oid": true,
+        "same_px": true,
+        "same_sz": true,
+        "liquidation_present": true,
+        "liquidation_method": "backstop",
+        "outcome": "confirmed"
+      }
+    ],
+    "reads": 2,
+    "archive_reads": 2,
+    "archive_fetched": 2,
+    "archive_credits": 2,
+    "archive_known_credits": 2,
+    "archive_unknown_charges": 0
+  }
+}
