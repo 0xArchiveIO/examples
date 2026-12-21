@@ -11,7 +11,7 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty-one API projects include seven Jupyter notebooks, thirteen command-line scripts and a webhook dashboard. The BSE simulation uses a free data sample. Each project README explains how to run the example and what it outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The core collection includes Jupyter notebooks, command-line scripts and a webhook dashboard. Some examples run on a free data sample. Each project README explains how to run the example and what it outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -22,7 +22,7 @@ Run [BSE on a Real BTC Day](bse-real-btc-day/) without an account. For the API p
 3. Choose the project that matches the dataset you want to inspect.
 4. Run it once as it is before adapting it into a pipeline.
 
-Notebooks read the key from a `.env` file in their folder (`test -e .env || cp .env.example .env`, then add `OXARCHIVE_API_KEY=0xa_your_api_key`). The command-line scripts read it from the environment:
+For LumiBot, set `OXARCHIVE_API_KEY` before starting Jupyter. Other API notebooks read the key from a `.env` file in their folder (`test -e .env || cp .env.example .env`, then add `OXARCHIVE_API_KEY=0xa_your_api_key`). The command-line scripts read it from the environment:
 
 ```bash
 export OXARCHIVE_API_KEY=0xa_your_api_key
@@ -38,6 +38,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [Lighter Live Stream](lighter-live-stream/) | Live order books and trades over WebSocket | Lighter | Live: Free for an account's first 30 days, then Build; each live message is metered | Top-of-book, spread, depth, and taker-flow views from a short live capture |
 | [Webhook Dashboard](webhook-dashboard/) | Webhook deliveries: liquidations, venue health, watched wallets | Hyperliquid and Lighter | Build or higher (webhook delivery starts on Build) | Live dashboard fed by signed webhook deliveries |
 | [Candles to CSV](hyperliquid-candles-to-csv/) | OHLCV candles, 1m to 1w | Hyperliquid, HIP-3 and Lighter | Any tier; Free covers the most recent 30 days | Candle CSV and chart for the selected window; for 1m candles, a list of minutes with no candle |
+| [LumiBot BTC Backtest](lumibot-btc-perpetuals/) | Hourly BTC perpetual candles | Hyperliquid and Lighter | Free key for the last seven complete UTC days | One strategy, two equity curves |
 | [Lighter Trades History](lighter-trades-history/) | Trades | Lighter and Lighter on Robinhood Chain | Any tier; Free covers the most recent 30 days | Every trade as CSV, taker buy and sell volume, VWAP |
 | [Second Bars from Trades](trades-to-second-bars/) | Trades | Hyperliquid and Lighter | Any tier; Free covers the most recent 30 days | 1s, 5s and 15s OHLCV bars, with seconds that had no trade marked empty |
 | [L4 Book at a Chosen Time](l4-book-at-a-chosen-time/) | L4 orders with wallets | Hyperliquid and HIP-3 | Any tier; Free covers the most recent 30 days | The order book at a moment, by price level and by wallet |
