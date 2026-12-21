@@ -15,7 +15,7 @@ Export candles and trades as CSV, compare hourly funding across Hyperliquid and 
 
 ## Start Here
 
-Run [BSE on a Real BTC Day](bse-real-btc-day/) or [AlphaPilot Turtle](alphapilot-turtle/) without an account. For the API projects:
+Run [BSE on a Real BTC Day](bse-real-btc-day/), [AlphaPilot Turtle](alphapilot-turtle/) or [Order Book Features](orderbook-features/) without an account. For the API projects:
 
 1. Create an account at [0xArchive signup](https://www.0xarchive.io/signup).
 2. Copy an API key from the dashboard.
@@ -54,6 +54,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [Snapshot Fills](order-book-snapshot-fills/) | Full-depth L2 checkpoints and diffs, L4, trades | Hyperliquid | Any tier; Free covers the most recent 30 days | How often an order sent on a snapshot fills less than the snapshot showed, by poll interval |
 | [BTC Flow and Funding](hyperliquid-btc-flow-and-funding/) | 5-minute taker flow, candles, funding | Hyperliquid | Any tier; Free covers the most recent 30 days; full history from March 2025 needs Build or higher | 5-minute taker buy and sell volume and hourly funding as two aligned CSVs |
 | [Order Book Depth Coverage](order-book-depth-coverage/) | L2 checkpoints on both venues; Hyperliquid BTC L4 sample | Hyperliquid and Lighter | Any tier for the default seven whole UTC days | Price levels needed to reach 100, 150 and 450 bps from mid on both sides, and how far up to 20, up to 50 and all returned levels reach |
+| [Order Book Features](orderbook-features/) | Top 10 levels per side | Hyperliquid, including HIP-3, and Lighter | Free sample, no API key | One Parquet table of midprices, spreads, depth and imbalance |
 | [BSE on a Real BTC Day](bse-real-btc-day/) | BTC candles | Hyperliquid and Lighter | Free sample, no API key | Five-minute BTC closes and simulated BSE trade prices |
 | [AlphaPilot Turtle](alphapilot-turtle/) | BTC minute candles rolled into complete hours | Hyperliquid | Free sample, no API key | Daily equity and trading costs |
 
@@ -240,6 +241,6 @@ python3 plot_run.py
 
 - Python 3.10+
 - Jupyter Notebook for `.ipynb` files
-- An 0xArchive API key except for the BSE and AlphaPilot examples
+- An 0xArchive API key except for BSE, AlphaPilot and Order Book Features
 
 No notebook should require secrets in source control. Keep API keys in local `.env` files only.
