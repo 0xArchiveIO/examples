@@ -1,0 +1,20 @@
+[
+  {
+    "end_exclusive": "2026-12-20T00:00:00Z",
+    "inserted": 1584,
+    "requests": 6,
+    "estimated_credits": 6
+  },
+  {
+    "end_exclusive": "2026-12-21T00:00:00Z",
+    "inserted": 144,
+    "requests": 6,
+    "estimated_credits": 6
+  },
+  {
+    "end_exclusive": "2026-12-21T00:00:00Z",
+    "inserted": 0,
+    "requests": 0,
+    "estimated_credits": 0
+  }
+]

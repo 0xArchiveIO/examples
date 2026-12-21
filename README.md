@@ -2,16 +2,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Twenty-one projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Twenty-three API projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
-<img alt="python: 3.10+" src="https://img.shields.io/badge/python-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
+<img alt="Repository baseline: Python 3.10+" src="https://img.shields.io/badge/python_baseline-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
 
 [Start here](#start-here) · [Projects](#projects) · [Next paths](#choose-your-next-path) · [Docs](https://docs.0xarchive.io)
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The core collection includes Jupyter notebooks, command-line scripts and a webhook dashboard. Some examples run on a free data sample. Each project README explains how to run the example and what it outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty-three API projects include eight Jupyter notebooks, fourteen command-line scripts and a webhook dashboard. Some examples run on a free data sample. Python 3.10 is the repository baseline. Check each project’s README for its minimum version, run instructions and outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -43,6 +43,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [Second Bars from Trades](trades-to-second-bars/) | Trades | Hyperliquid and Lighter | Any tier; Free covers the most recent 30 days | 1s, 5s and 15s OHLCV bars, with seconds that had no trade marked empty |
 | [L4 Book at a Chosen Time](l4-book-at-a-chosen-time/) | L4 orders with wallets | Hyperliquid and HIP-3 | Any tier; Free covers the most recent 30 days | The order book at a moment, by price level and by wallet |
 | [WebSocket Live and Replay](websocket-live-and-replay/) | Live trades and replay | Hyperliquid and Lighter | Live: Free for an account's first 30 days, then Build. Replay: Free for the most recent 30 days | A live stream or a replayed window on one socket |
+| [Perps Dashboard Cold Start](perps-dashboard-cold-start/) | Hourly means of funding observations and open interest | Hyperliquid | Any tier for the default window; Python 3.11+ | SQLite history for BTC, ETH and SOL, missing hours and a day-one comparison chart |
 | [Funding Rate History](hyperliquid-funding-rate-history/) | Funding rates and open interest | Hyperliquid | Any tier; Free covers the most recent 30 days | Average funding ranked across 25 perps, a daily heatmap, BTC funding against open interest |
 | [Funding Spreads, Hyperliquid vs Lighter](hyperliquid-lighter-funding-arbitrage/) | Hourly funding on both venues | Hyperliquid and Lighter | Any tier; Free covers the most recent 30 days | Hourly funding-rate spread for each matched market and modeled carry after fees |
 | [Lighter Order Book History](lighter-order-book-history/) | Historical L2 books | Lighter | Any tier; Free covers the most recent 30 days | Depth within 10, 25 and 50 bps of mid and quoted spread, by UTC hour |

@@ -1,0 +1,70 @@
+{
+  "venue": "hyperliquid",
+  "interval": "1h",
+  "end_exclusive": "2026-12-21T00:00:00Z",
+  "markets": {
+    "BTC": {
+      "funding_rate": {
+        "start": "2026-12-07T00:00:00Z",
+        "days": 14,
+        "expected_hours": 336,
+        "hours": 336,
+        "last_day_hours": 24,
+        "missing_utc": []
+      },
+      "open_interest": {
+        "start": "2026-12-13T00:00:00Z",
+        "days": 8,
+        "expected_hours": 192,
+        "hours": 192,
+        "last_day_hours": 24,
+        "missing_utc": [],
+        "change_24h_pct": -5.29,
+        "last_day_only_change_24h_pct": null
+      }
+    },
+    "ETH": {
+      "funding_rate": {
+        "start": "2026-12-07T00:00:00Z",
+        "days": 14,
+        "expected_hours": 336,
+        "hours": 336,
+        "last_day_hours": 24,
+        "missing_utc": []
+      },
+      "open_interest": {
+        "start": "2026-12-13T00:00:00Z",
+        "days": 8,
+        "expected_hours": 192,
+        "hours": 192,
+        "last_day_hours": 24,
+        "missing_utc": [],
+        "change_24h_pct": -4.62,
+        "last_day_only_change_24h_pct": null
+      }
+    },
+    "SOL": {
+      "funding_rate": {
+        "start": "2026-12-07T00:00:00Z",
+        "days": 14,
+        "expected_hours": 336,
+        "hours": 336,
+        "last_day_hours": 24,
+        "missing_utc": []
+      },
+      "open_interest": {
+        "start": "2026-12-13T00:00:00Z",
+        "days": 8,
+        "expected_hours": 192,
+        "hours": 192,
+        "last_day_hours": 24,
+        "missing_utc": [],
+        "change_24h_pct": -1.93,
+        "last_day_only_change_24h_pct": null
+      }
+    }
+  },
+  "inserted": 1584,
+  "requests": 6,
+  "estimated_credits": 6
+}
