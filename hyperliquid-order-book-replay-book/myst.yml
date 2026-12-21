@@ -1,0 +1,18 @@
+version: 1
+project:
+  title: Rebuilding a Hyperliquid order book
+  description: Rebuild one hour of the Hyperliquid BTC order book, order by order, from a free public sample.
+  authors:
+    - name:
+        literal: 0xArchive
+      url: https://0xarchive.io
+  github: https://github.com/0xArchiveIO/examples
+  license:
+    code: MIT
+  toc:
+    - file: index.md
+    - file: replay.md
+site:
+  template: book-theme
+  options:
+    logo_text: Rebuilding a Hyperliquid order book

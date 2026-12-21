@@ -1,0 +1,5 @@
+jupyter-book>=2,<3
+ipykernel
+pandas>=2.0
+pyarrow
+matplotlib
