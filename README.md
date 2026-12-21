@@ -55,6 +55,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [Snapshot Fills](order-book-snapshot-fills/) | Full-depth L2 checkpoints and diffs, L4, trades | Hyperliquid | Any tier; Free covers the most recent 30 days | How often an order sent on a snapshot fills less than the snapshot showed, by poll interval |
 | [BTC Flow and Funding](hyperliquid-btc-flow-and-funding/) | 5-minute taker flow, candles, funding | Hyperliquid | Any tier; Free covers the most recent 30 days; full history from March 2025 needs Build or higher | 5-minute taker buy and sell volume and hourly funding as two aligned CSVs |
 | [Order Book Depth Coverage](order-book-depth-coverage/) | L2 checkpoints on both venues; Hyperliquid BTC L4 sample | Hyperliquid and Lighter | Any tier for the default seven whole UTC days | Price levels needed to reach 100, 150 and 450 bps from mid on both sides, and how far up to 20, up to 50 and all returned levels reach |
+| [Trade Identity](hyperliquid-trade-identity/) | Hyperliquid fill rows | Hyperliquid | Free: most recent 30 days. Build and above: full retained archive | Trade counts and base-asset volume by trade ID, by matched pairs and by matched pairs with different order IDs |
 | [Order Book Features](orderbook-features/) | Top 10 levels per side | Hyperliquid, including HIP-3, and Lighter | Free sample, no API key | One Parquet table of midprices, spreads, depth and imbalance |
 | [BSE on a Real BTC Day](bse-real-btc-day/) | BTC candles | Hyperliquid and Lighter | Free sample, no API key | Five-minute BTC closes and simulated BSE trade prices |
 | [AlphaPilot Turtle](alphapilot-turtle/) | BTC minute candles rolled into complete hours | Hyperliquid | Free sample, no API key | Daily equity and trading costs |
@@ -204,6 +205,25 @@ Outputs:
 
 - Levels needed per market and band on both sides, with medians, 95th percentiles and maximums
 - Reach using up to 20, up to 50 and all returned levels per side, with counts of Reached, Short, Book ended and Unknown
+
+## Trade Identity
+
+Compares trade counts and base-asset volume from Hyperliquid BTC and ETH fills, counted by trade ID, by matched pairs, and by matched pairs with different order IDs. On December 20, 2026 (UTC), counting by trade ID and by matched pairs both gave 479,761 trades. Requiring different order IDs excluded 352.45374 BTC and 4,309.9287 ETH: two liquidation trades whose two rows share an order ID. Hyperliquid reports both maker fills as backstop liquidations.
+
+<img alt="Hourly Hyperliquid BTC and ETH volume on December 20, 2026 UTC. Trade-ID and matched-pair volumes agree in every hour. Requiring different order IDs excludes 352.45 BTC and 4,309.93 ETH during the hour starting at 14:00 UTC" src="hyperliquid-trade-identity/volume.png" width="400">
+
+```bash
+cd hyperliquid-trade-identity
+python -m pip install -r requirements.txt
+test -e .env || cp .env.example .env   # add OXARCHIVE_API_KEY
+python -m notebook hyperliquid_trade_identity.ipynb
+```
+
+Outputs:
+
+- Hourly and daily trade counts and base-asset volume by market and counting rule
+- Pass, fail and unverifiable counts for each check, with its unit and limits
+
 ## BSE on a Real BTC Day
 
 [Run Dave Cliff's Bristol Stock Exchange](bse-real-btc-day/) with five-minute BTC closes from Hyperliquid or Lighter. Save [BSE.py](https://raw.githubusercontent.com/davecliff/BristolStockExchange/6ebc4155440b07c6102c888040899e6a01383f43/BSE.py) in `bse-real-btc-day/` first.
