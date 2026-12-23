@@ -1,0 +1,71 @@
+{
+  "window": {
+    "start": "2026-11-24 00:00 UTC",
+    "end_exclusive": "2026-12-23 00:00 UTC",
+    "days": 29
+  },
+  "venues": {
+    "hyperliquid": {
+      "listed": 235,
+      "traded": 179,
+      "traded_every_day": 178,
+      "volume_usd": 194958928111,
+      "top10_share": 0.9579,
+      "bands": {
+        "under $1M": 0,
+        "$1M to $5M": 44,
+        "$5M to $25M": 69,
+        "$25M to $50M": 19,
+        "$50M to $250M": 28,
+        "$250M to $1B": 11,
+        "$1B and up": 8
+      }
+    },
+    "hip3": {
+      "listed": 302,
+      "traded": 203,
+      "traded_every_day": 173,
+      "volume_usd": 88636821952,
+      "top10_share": 0.6894,
+      "bands": {
+        "under $1M": 23,
+        "$1M to $5M": 48,
+        "$5M to $25M": 37,
+        "$25M to $50M": 18,
+        "$50M to $250M": 38,
+        "$250M to $1B": 21,
+        "$1B and up": 18
+      }
+    },
+    "lighter": {
+      "listed": 266,
+      "traded": 229,
+      "traded_every_day": 194,
+      "volume_usd": 58929104198,
+      "top10_share": 0.8748,
+      "bands": {
+        "under $1M": 56,
+        "$1M to $5M": 68,
+        "$5M to $25M": 46,
+        "$25M to $50M": 15,
+        "$50M to $250M": 26,
+        "$250M to $1B": 12,
+        "$1B and up": 6
+      }
+    }
+  },
+  "filter": {
+    "min_usd": 25000000.0,
+    "max_usd": 50000000.0,
+    "markets": 52,
+    "by_venue": {
+      "hyperliquid": 19,
+      "hip3": 18,
+      "lighter": 15
+    }
+  },
+  "cost_from_empty_cache": {
+    "requests": 806,
+    "credits": 806
+  }
+}
