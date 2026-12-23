@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Twenty-three API projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Twenty-four API projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
 <img alt="Repository baseline: Python 3.10+" src="https://img.shields.io/badge/python_baseline-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
@@ -11,7 +11,7 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty-three API projects include eight Jupyter notebooks, fourteen command-line scripts and a webhook dashboard. Some examples run on a free data sample. Python 3.10 is the repository baseline. Check each project’s README for its minimum version, run instructions and outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty-four API projects include eight Jupyter notebooks, fifteen command-line scripts and a webhook dashboard. Some examples run on a free data sample. Python 3.10 is the repository baseline. Check each project’s README for its minimum version, run instructions and outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -37,6 +37,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [HIP-3 Asset Dashboard](hip3-asset-dashboard/) | Funding, open interest, trades | Hyperliquid HIP-3 | Any tier; Free covers the most recent 30 days | Dashboard for builder-perp price, flow, and derivatives context |
 | [Lighter Live Stream](lighter-live-stream/) | Live order books and trades over WebSocket | Lighter | Live: Free for an account's first 30 days, then Build; each live message is metered | Top-of-book, spread, depth, and taker-flow views from a short live capture |
 | [Webhook Dashboard](webhook-dashboard/) | Webhook deliveries: liquidations, venue health, watched wallets | Hyperliquid and Lighter | Build or higher (webhook delivery starts on Build) | Live dashboard fed by signed webhook deliveries |
+| [Daily Volume by Market](daily-volume-by-market/) | Daily candles, one series per market | Hyperliquid perps, HIP-3 and Lighter | Any tier; Free covers the most recent 30 days | USD volume per market and day as CSV, ranked, with the markets inside a volume range |
 | [Candles to CSV](hyperliquid-candles-to-csv/) | OHLCV candles, 1m to 1w | Hyperliquid, HIP-3 and Lighter | Any tier; Free covers the most recent 30 days | Candle CSV and chart for the selected window; for 1m candles, a list of minutes with no candle |
 | [LumiBot BTC Backtest](lumibot-btc-perpetuals/) | Hourly BTC perpetual candles | Hyperliquid and Lighter | Free key for the last seven complete UTC days | One strategy, two equity curves |
 | [Lighter Trades History](lighter-trades-history/) | Trades | Lighter and Lighter on Robinhood Chain | Any tier; Free covers the most recent 30 days | Every trade as CSV, taker buy and sell volume, VWAP |
