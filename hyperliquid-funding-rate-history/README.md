@@ -1,6 +1,32 @@
-# Hyperliquid funding rate history and open interest via API
+# Hyperliquid historical funding rate and open interest API
 
-From November 7 through December 5, 2026 (UTC), XMR had the highest average annualized hourly funding of 25 Hyperliquid core perps, at +29.06%, and TRUMP the lowest, at -31.23%. The 25 are the active perps in the current core instruments list, as cached by the script, with the most quote volume on the window's last UTC day, December 5. BTC one-sided open interest fell 31.65%, from $1.603B to $1.096B. ALGO was the only selected market whose open interest rose, by 116.44%. `funding_history.py` reads this hourly history from the [0xArchive funding rate API](https://0xarchive.io/data-types/funding) and charts it.
+The 0xArchive API returns past funding rates and past open interest for Hyperliquid perps. BTC history starts May 20, 2023 for both. Hyperliquid's own info API gives open interest only as a current value.
+
+Both requests use the same `start`, `end` and `interval`:
+
+```bash
+API=https://api.0xarchive.io/v1
+for series in funding openinterest; do
+  curl -sG $API/hyperliquid/$series/BTC \
+    -H "X-API-Key: $OXARCHIVE_API_KEY" \
+    -d start=2026-12-22T00:00:00Z \
+    -d end=2026-12-22T23:59:59Z \
+    -d interval=1h
+done
+```
+
+For December 22, 2026, each request returned 24 hourly rows with the same timestamps. Hourly values are averages of that hour's observations. In the hour from 00:00 UTC:
+
+- BTC funding averaged 0.0000125 (`funding_rate`), or 0.00125% an hour.
+- BTC open interest averaged $1.061B on one side (`open_interest_one_side_usd`). `open_interest` counts both sides, in BTC: 47,152.
+
+Leave out `interval` to get observations about one minute apart.
+
+A [free key](https://0xarchive.io/signup) reads the most recent 30 days. After an account's first 30 days, it can't read the current UTC day, so on Free set both dates to yesterday. [Build and above](https://0xarchive.io/pricing) read the full history.
+
+## 25 perps, 29 days
+
+From November 7 through December 5, 2026 (UTC), XMR had the highest average annualized hourly funding of 25 Hyperliquid core perps, at +29.06%, and TRUMP the lowest, at -31.23%. The 25 are the active perps in the current core instruments list, as cached by the script, with the most quote volume on the window's last UTC day, December 5. BTC one-sided open interest fell 31.65%, from $1.603B to $1.096B. ALGO was the only selected market whose open interest rose, by 116.44%. `funding_history.py` reads the hourly [funding](https://0xarchive.io/data-types/funding) and [open interest](https://0xarchive.io/data-types/open-interest) history and charts it.
 
 ![Bar chart of average annualized hourly funding, November 7 through December 5, 2026 UTC, for the 25 active perps in the cached Hyperliquid core instruments list with the most December 5 quote volume: XMR highest at +29.06%, TRUMP lowest at -31.23%, BTC at +6.32%, 6 of 25 negative](output/ranked_funding.png)
 
