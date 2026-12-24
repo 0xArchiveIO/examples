@@ -1,18 +1,18 @@
 {
   "window": [
-    "2026-11-07 00:00 UTC",
-    "2026-12-06 00:00 UTC"
+    "2026-11-25 00:00 UTC",
+    "2026-12-24 00:00 UTC"
   ],
   "expected_hours": 696,
   "focus_market": "BTC",
   "ranking_window": [
-    "2026-12-05 00:00 UTC",
-    "2026-12-06 00:00 UTC"
+    "2026-12-23 00:00 UTC",
+    "2026-12-24 00:00 UTC"
   ],
   "universe": {
     "active_perps": {
-      "hyperliquid": 179,
-      "lighter": 216
+      "hyperliquid": 177,
+      "lighter": 215
     },
     "exact_matches": 94,
     "exact_matched_symbols": [
@@ -21,7 +21,7 @@
       "AAVE",
       "ADA",
       "AERO",
-      "APEX",
+      "ALGO",
       "APT",
       "ARB",
       "ASTER",
@@ -114,7 +114,6 @@
     "unmatched_hyperliquid": [
       "ACE",
       "AIXBT",
-      "ALGO",
       "ALT",
       "ANIME",
       "APE",
@@ -164,7 +163,6 @@
       "NXPC",
       "ORDI",
       "PEOPLE",
-      "PNUT",
       "POLYX",
       "PROVE",
       "PURR",
@@ -209,11 +207,10 @@
       "AI",
       "AMD",
       "AMZN",
-      "ANSEM",
       "ANT",
+      "APEX",
       "ARC",
       "ARM",
-      "ASELS",
       "ASML",
       "AUDUSD",
       "AVGO",
@@ -272,6 +269,7 @@
       "NZDUSD",
       "OPENAI",
       "ORCL",
+      "PFG",
       "PLTR",
       "PRL",
       "PURRDAT",
@@ -301,7 +299,6 @@
       "TSLA",
       "TSM",
       "TTWO",
-      "TUR30",
       "UNITREE",
       "US100",
       "US10Y",
@@ -329,12 +326,12 @@
     "close_screen": "larger daily close / smaller daily close must be at most 1.10",
     "passed_screens": 94
   },
-  "routes": [
-    "/v1/hyperliquid/funding/{symbol}",
-    "/v1/lighter/funding/{symbol}"
+  "rate_sources": [
+    "Hyperliquid info fundingHistory",
+    "Lighter /api/v1/fundings"
   ],
   "spread": "Signed hourly spread: Hyperliquid rate minus Lighter rate.",
-  "rate_basis": "archived 1h funding_rate values as signed hourly fractions; not settled payments",
+  "rate_basis": "rates each venue settled, as signed hourly fractions; not account payments",
   "sign_rule": "spread rounded to 12 decimals for its sign; zero is a tie; models keep their last direction through ties",
   "quote_volume_note": "each venue's reported daily quote_volume, summed as reported",
   "fee_bps_per_fill": {
@@ -345,582 +342,578 @@
   "markets_modeled": 15,
   "markets_not_modeled": {},
   "model_counts": {
-    "hold_net_positive": 4,
+    "hold_net_positive": 3,
     "hold_net_positive_markets": [
-      "ZEC",
-      "XRP",
+      "ENA",
       "XMR",
       "STRK"
     ],
     "lagged_switch_gross_positive": 15,
     "lagged_switch_net_negative": 15
   },
-  "nonzero_sign_runs": 2056,
-  "median_run_hours": 2.0,
-  "pages_by_stage": {
-    "instruments_and_ranking_candles": 190,
-    "hourly_funding": 30
-  },
+  "nonzero_sign_runs": 1695,
+  "median_run_hours": 3.0,
+  "venue_requests_this_run": 1,
   "markets": {
     "BTC": {
       "ranking_day_quote_volume": {
-        "hyperliquid": 8857834051.612364,
-        "lighter": 2243570457.4688168,
-        "combined": 11101404509.08118
+        "hyperliquid": 2371081289.6837106,
+        "lighter": 1350698817.5633862,
+        "combined": 3721780107.247097
       },
       "elapsed_hours": 696,
       "paired_hours": 696,
       "unpaired_hours": 0,
       "eligible_hours": 695,
       "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 372,
-      "lighter_rate_higher_hours": 324,
+      "hyperliquid_rate_higher_hours": 477,
+      "lighter_rate_higher_hours": 219,
       "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 3.0,
-      "max_nonzero_sign_run_hours": 46,
+      "median_nonzero_sign_run_hours": 2.5,
+      "max_nonzero_sign_run_hours": 65,
       "hold": {
         "direction_changes": 0,
-        "gross_carry_bps": -21.133710675905323,
+        "gross_carry_bps": 3.987039999999993,
         "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -30.133710675905323,
-        "gross_annualized_pct": -2.659932550588084,
-        "net_annualized_pct": -3.7926911712777387
+        "net_carry_bps": -5.012960000000007,
+        "gross_annualized_pct": 0.5018171034482749,
+        "net_annualized_pct": -0.6309415172413801
       },
       "lagged_switch": {
-        "direction_changes": 128,
-        "gross_carry_bps": 29.63602773443919,
-        "fee_hurdle_bps": 1161.0,
-        "net_carry_bps": -1131.3639722655607,
-        "gross_annualized_pct": 3.730051766575967,
-        "net_annualized_pct": -142.39581030238952
+        "direction_changes": 141,
+        "gross_carry_bps": 23.20411,
+        "fee_hurdle_bps": 1278.0,
+        "net_carry_bps": -1254.79589,
+        "gross_annualized_pct": 2.9205172931034484,
+        "net_annualized_pct": -157.9312068448276
       },
       "same_hour_upper_bound": {
-        "gross_carry_bps": 38.45106078087793,
-        "gross_annualized_pct": 4.8395300638001535
+        "gross_carry_bps": 35.068964,
+        "gross_annualized_pct": 4.413852365517242
       }
     },
     "ETH": {
       "ranking_day_quote_volume": {
-        "hyperliquid": 2398204671.9982204,
-        "lighter": 745922486.8120779,
-        "combined": 3144127158.8102984
+        "hyperliquid": 734515739.4360908,
+        "lighter": 236773931.50812677,
+        "combined": 971289670.9442176
       },
       "elapsed_hours": 696,
       "paired_hours": 696,
       "unpaired_hours": 0,
       "eligible_hours": 695,
       "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 325,
-      "lighter_rate_higher_hours": 371,
+      "hyperliquid_rate_higher_hours": 442,
+      "lighter_rate_higher_hours": 254,
       "tied_hours": 0,
       "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 55,
+      "max_nonzero_sign_run_hours": 72,
       "hold": {
         "direction_changes": 0,
-        "gross_carry_bps": -21.62832287550919,
+        "gross_carry_bps": 1.5572259999999927,
         "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -30.62832287550919,
-        "gross_annualized_pct": -2.7221854653658117,
-        "net_annualized_pct": -3.854944086055467
+        "net_carry_bps": -7.442774000000007,
+        "gross_annualized_pct": 0.19599568620689564,
+        "net_annualized_pct": -0.9367629344827595
       },
       "lagged_switch": {
-        "direction_changes": 154,
-        "gross_carry_bps": 28.840471639351225,
-        "fee_hurdle_bps": 1395.0,
-        "net_carry_bps": -1366.1595283606487,
-        "gross_annualized_pct": 3.629921430470068,
-        "net_annualized_pct": -171.94766477642648
+        "direction_changes": 169,
+        "gross_carry_bps": 19.520492,
+        "fee_hurdle_bps": 1530.0,
+        "net_carry_bps": -1510.479508,
+        "gross_annualized_pct": 2.4568895103448276,
+        "net_annualized_pct": -190.11207600689653
       },
       "same_hour_upper_bound": {
-        "gross_carry_bps": 44.43150397268451,
-        "gross_annualized_pct": 5.592241017251672
-      }
-    },
-    "HYPE": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 829520573.1737206,
-        "lighter": 75799708.955153,
-        "combined": 905320282.1288736
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 489,
-      "lighter_rate_higher_hours": 207,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 43,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": 4.939875057890158,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -4.060124942109842,
-        "gross_annualized_pct": 0.6217428952172096,
-        "net_annualized_pct": -0.5110157254724456
-      },
-      "lagged_switch": {
-        "direction_changes": 134,
-        "gross_carry_bps": 37.35361121954094,
-        "fee_hurdle_bps": 1215.0,
-        "net_carry_bps": -1177.6463887804591,
-        "gross_annualized_pct": 4.7014027914249805,
-        "net_annualized_pct": -148.22101100167845
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 50.131521242529445,
-        "gross_annualized_pct": 6.309656983973534
+        "gross_carry_bps": 32.733794,
+        "gross_annualized_pct": 4.119943037931035
       }
     },
     "ZEC": {
       "ranking_day_quote_volume": {
-        "hyperliquid": 794389788.6315998,
-        "lighter": 102502040.69160885,
-        "combined": 896891829.3232086
+        "hyperliquid": 734792243.5129005,
+        "lighter": 87265080.32648885,
+        "combined": 822057323.8393893
       },
       "elapsed_hours": 696,
       "paired_hours": 696,
       "unpaired_hours": 0,
       "eligible_hours": 695,
       "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 565,
-      "lighter_rate_higher_hours": 131,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 83,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": 27.567943305912852,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": 18.567943305912852,
-        "gross_annualized_pct": 3.4697583816062725,
-        "net_annualized_pct": 2.3369997609166173
-      },
-      "lagged_switch": {
-        "direction_changes": 97,
-        "gross_carry_bps": 42.62569252036031,
-        "fee_hurdle_bps": 882.0,
-        "net_carry_bps": -839.3743074796397,
-        "gross_annualized_pct": 5.364957851700522,
-        "net_annualized_pct": -105.64538697588569
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 50.74891212265917,
-        "gross_annualized_pct": 6.387363077507103
-      }
-    },
-    "SOL": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 375819643.3017999,
-        "lighter": 68926781.495876,
-        "combined": 444746424.7976759
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 372,
-      "lighter_rate_higher_hours": 324,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 54,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": -14.321462148662789,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -23.32146214866279,
-        "gross_annualized_pct": -1.8025288566420405,
-        "net_annualized_pct": -2.9352874773316957
-      },
-      "lagged_switch": {
-        "direction_changes": 187,
-        "gross_carry_bps": 50.11707261058758,
-        "fee_hurdle_bps": 1692.0,
-        "net_carry_bps": -1641.8829273894123,
-        "gross_annualized_pct": 6.30783844926361,
-        "net_annualized_pct": -206.65078224039152
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 73.06272457933916,
-        "gross_annualized_pct": 9.195825679813376
-      }
-    },
-    "NEAR": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 116587312.13501,
-        "lighter": 11333283.01124399,
-        "combined": 127920595.14625399
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 485,
-      "lighter_rate_higher_hours": 211,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 99,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": -5.297220520862835,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -14.297220520862835,
-        "gross_annualized_pct": -0.6667191345223913,
-        "net_annualized_pct": -1.7994777552120467
-      },
-      "lagged_switch": {
-        "direction_changes": 142,
-        "gross_carry_bps": 25.74998252080191,
-        "fee_hurdle_bps": 1287.0,
-        "net_carry_bps": -1261.250017479198,
-        "gross_annualized_pct": 3.2409460758940334,
-        "net_annualized_pct": -158.74353668272667
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 44.809412754135224,
-        "gross_annualized_pct": 5.639805398365296
-      }
-    },
-    "XRP": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 101791334.50440013,
-        "lighter": 7551107.336458,
-        "combined": 109342441.84085813
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 308,
-      "lighter_rate_higher_hours": 388,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 34,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": 13.752026905028185,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": 4.752026905028185,
-        "gross_annualized_pct": 1.730858558736306,
-        "net_annualized_pct": 0.5980999380466508
-      },
-      "lagged_switch": {
-        "direction_changes": 174,
-        "gross_carry_bps": 37.36276703286668,
-        "fee_hurdle_bps": 1575.0,
-        "net_carry_bps": -1537.6372329671333,
-        "gross_annualized_pct": 4.70255516103322,
-        "net_annualized_pct": -193.53020345965643
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 56.079176820450236,
-        "gross_annualized_pct": 7.058241220504944
-      }
-    },
-    "XMR": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 61263279.64196002,
-        "lighter": 4127049.295444,
-        "combined": 65390328.937404014
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 431,
-      "lighter_rate_higher_hours": 265,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 50,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": 98.59728644431397,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": 89.59728644431397,
-        "gross_annualized_pct": 12.409658466267103,
-        "net_annualized_pct": 11.276899845577447
-      },
-      "lagged_switch": {
-        "direction_changes": 191,
-        "gross_carry_bps": 332.8177770661843,
-        "fee_hurdle_bps": 1728.0,
-        "net_carry_bps": -1395.1822229338156,
-        "gross_annualized_pct": 41.88913401005423,
-        "net_annualized_pct": -175.60052116235954
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 507.70800514139665,
-        "gross_annualized_pct": 63.90117995745165
-      }
-    },
-    "STRK": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 55846864.683729,
-        "lighter": 3027471.815253,
-        "combined": 58874336.498982
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 605,
-      "lighter_rate_higher_hours": 91,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 185,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": 28.384710389411676,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": 19.384710389411676,
-        "gross_annualized_pct": 3.5725583765983666,
-        "net_annualized_pct": 2.4397997559087115
-      },
-      "lagged_switch": {
-        "direction_changes": 48,
-        "gross_carry_bps": 53.45286348941166,
-        "fee_hurdle_bps": 441.0,
-        "net_carry_bps": -387.54713651058836,
-        "gross_annualized_pct": 6.727687990908709,
-        "net_annualized_pct": -48.77748442288439
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 64.01906708941165,
-        "gross_annualized_pct": 8.057572237115604
-      }
-    },
-    "LIT": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 31158280.62419997,
-        "lighter": 22040678.71872998,
-        "combined": 53198959.34292995
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 429,
-      "lighter_rate_higher_hours": 267,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 50,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": -14.99657422854655,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -23.99657422854655,
-        "gross_annualized_pct": -1.8874998597998243,
-        "net_annualized_pct": -3.0202584804894794
-      },
-      "lagged_switch": {
-        "direction_changes": 140,
-        "gross_carry_bps": 56.11342406146234,
-        "fee_hurdle_bps": 1269.0,
-        "net_carry_bps": -1212.8865759385376,
-        "gross_annualized_pct": 7.062551649115086,
-        "net_annualized_pct": -152.65641386812626
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 90.09280236146239,
-        "gross_annualized_pct": 11.339266504115093
-      }
-    },
-    "DOGE": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 36982478.49567801,
-        "lighter": 2399001.398225,
-        "combined": 39381479.89390301
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 149,
-      "lighter_rate_higher_hours": 547,
+      "hyperliquid_rate_higher_hours": 520,
+      "lighter_rate_higher_hours": 176,
       "tied_hours": 0,
       "median_nonzero_sign_run_hours": 3.0,
       "max_nonzero_sign_run_hours": 100,
       "hold": {
         "direction_changes": 0,
-        "gross_carry_bps": -66.08726009400439,
+        "gross_carry_bps": -8.862415999999989,
         "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -75.08726009400439,
-        "gross_annualized_pct": -8.317879287693657,
-        "net_annualized_pct": -9.45063790838331
+        "net_carry_bps": -17.86241599999999,
+        "gross_annualized_pct": -1.115442013793102,
+        "net_annualized_pct": -2.248200634482757
       },
       "lagged_switch": {
-        "direction_changes": 79,
-        "gross_carry_bps": 74.03574645711511,
-        "fee_hurdle_bps": 720.0,
-        "net_carry_bps": -645.9642535428849,
-        "gross_annualized_pct": 9.318292226498972,
-        "net_annualized_pct": -81.30239742867344
+        "direction_changes": 102,
+        "gross_carry_bps": 28.494630000000004,
+        "fee_hurdle_bps": 927.0,
+        "net_carry_bps": -898.50537,
+        "gross_annualized_pct": 3.586393086206897,
+        "net_annualized_pct": -113.08774484482758
       },
       "same_hour_upper_bound": {
-        "gross_carry_bps": 80.91132360135823,
-        "gross_annualized_pct": 10.183666591205434
+        "gross_carry_bps": 38.002132,
+        "gross_annualized_pct": 4.78302695862069
+      }
+    },
+    "HYPE": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 336095030.8277,
+        "lighter": 72168145.94949697,
+        "combined": 408263176.777197
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 587,
+      "lighter_rate_higher_hours": 109,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 2.0,
+      "max_nonzero_sign_run_hours": 54,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": 5.570378000000009,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": -3.4296219999999913,
+        "gross_annualized_pct": 0.7010993000000011,
+        "net_annualized_pct": -0.4316593206896541
+      },
+      "lagged_switch": {
+        "direction_changes": 96,
+        "gross_carry_bps": 22.963192000000003,
+        "fee_hurdle_bps": 873.0,
+        "net_carry_bps": -850.036808,
+        "gross_annualized_pct": 2.890194855172414,
+        "net_annualized_pct": -106.98739135172413
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 38.88760800000001,
+        "gross_annualized_pct": 4.8944748
+      }
+    },
+    "SOL": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 150230625.8319502,
+        "lighter": 28044080.38180698,
+        "combined": 178274706.21375716
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 386,
+      "lighter_rate_higher_hours": 310,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 45,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": -0.7355319999999905,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": -9.73553199999999,
+        "gross_annualized_pct": -0.09257557931034363,
+        "net_annualized_pct": -1.2253341999999987
+      },
+      "lagged_switch": {
+        "direction_changes": 132,
+        "gross_carry_bps": 45.51198,
+        "fee_hurdle_bps": 1197.0,
+        "net_carry_bps": -1151.48802,
+        "gross_annualized_pct": 5.728231965517241,
+        "net_annualized_pct": -144.9286645862069
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 60.137310000000014,
+        "gross_annualized_pct": 7.569006258620691
+      }
+    },
+    "XRP": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 47766233.65159994,
+        "lighter": 4398367.31208301,
+        "combined": 52164600.96368295
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 341,
+      "lighter_rate_higher_hours": 355,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 60,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": -21.006458999999992,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": -30.006458999999992,
+        "gross_annualized_pct": -2.6439163913793093,
+        "net_annualized_pct": -3.7766750120689645
+      },
+      "lagged_switch": {
+        "direction_changes": 135,
+        "gross_carry_bps": 41.616093,
+        "fee_hurdle_bps": 1224.0,
+        "net_carry_bps": -1182.383907,
+        "gross_annualized_pct": 5.237887567241379,
+        "net_annualized_pct": -148.8172848465517
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 55.735877,
+        "gross_annualized_pct": 7.015032794827587
+      }
+    },
+    "NEAR": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 32649767.21303,
+        "lighter": 4270066.69337,
+        "combined": 36919833.9064
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 508,
+      "lighter_rate_higher_hours": 188,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 53,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": -21.782344999999992,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": -30.782344999999992,
+        "gross_annualized_pct": -2.7415710086206886,
+        "net_annualized_pct": -3.874329629310344
+      },
+      "lagged_switch": {
+        "direction_changes": 116,
+        "gross_carry_bps": 20.413967000000007,
+        "fee_hurdle_bps": 1053.0,
+        "net_carry_bps": -1032.586033,
+        "gross_annualized_pct": 2.5693441224137943,
+        "net_annualized_pct": -129.96341449827588
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 32.39471900000001,
+        "gross_annualized_pct": 4.077266356896553
       }
     },
     "PUMP": {
       "ranking_day_quote_volume": {
-        "hyperliquid": 34760665.57418006,
-        "lighter": 3900711.677353,
-        "combined": 38661377.25153306
+        "hyperliquid": 34234916.60838399,
+        "lighter": 2515794.395991,
+        "combined": 36750711.00437499
       },
       "elapsed_hours": 696,
       "paired_hours": 696,
       "unpaired_hours": 0,
       "eligible_hours": 695,
       "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 357,
-      "lighter_rate_higher_hours": 339,
+      "hyperliquid_rate_higher_hours": 619,
+      "lighter_rate_higher_hours": 77,
       "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 22,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 268,
       "hold": {
         "direction_changes": 0,
-        "gross_carry_bps": -41.295737167250905,
+        "gross_carry_bps": 4.416770999999988,
         "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -50.295737167250905,
-        "gross_annualized_pct": -5.197566919326407,
-        "net_annualized_pct": -6.330325540016063
+        "net_carry_bps": -4.583229000000012,
+        "gross_annualized_pct": 0.555903936206895,
+        "net_annualized_pct": -0.57685468448276
       },
       "lagged_switch": {
-        "direction_changes": 208,
-        "gross_carry_bps": 33.47205158679136,
-        "fee_hurdle_bps": 1881.0,
-        "net_carry_bps": -1847.5279484132086,
-        "gross_annualized_pct": 4.212861665234085,
-        "net_annualized_pct": -232.53369005890386
+        "direction_changes": 63,
+        "gross_carry_bps": 12.71792500000001,
+        "fee_hurdle_bps": 576.0,
+        "net_carry_bps": -563.282075,
+        "gross_annualized_pct": 1.6007043534482772,
+        "net_annualized_pct": -70.89584737068965
       },
       "same_hour_upper_bound": {
-        "gross_carry_bps": 52.00885790058445,
-        "gross_annualized_pct": 6.545942459901146
+        "gross_carry_bps": 18.697489000000008,
+        "gross_annualized_pct": 2.353304650000001
       }
     },
-    "BNB": {
+    "ENA": {
       "ranking_day_quote_volume": {
-        "hyperliquid": 28077530.16593998,
-        "lighter": 3812014.819115,
-        "combined": 31889544.985054977
+        "hyperliquid": 23635175.46561004,
+        "lighter": 2628812.545072,
+        "combined": 26263988.01068204
       },
       "elapsed_hours": 696,
       "paired_hours": 696,
       "unpaired_hours": 0,
       "eligible_hours": 695,
       "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 345,
-      "lighter_rate_higher_hours": 351,
+      "hyperliquid_rate_higher_hours": 558,
+      "lighter_rate_higher_hours": 138,
       "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 56,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 111,
       "hold": {
         "direction_changes": 0,
-        "gross_carry_bps": -16.630568912227268,
+        "gross_carry_bps": 23.179346999999993,
         "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -25.630568912227268,
-        "gross_annualized_pct": -2.0931578113665354,
-        "net_annualized_pct": -3.2259164320561906
+        "net_carry_bps": 14.179346999999993,
+        "gross_annualized_pct": 2.9174005706896544,
+        "net_annualized_pct": 1.784641949999999
       },
       "lagged_switch": {
-        "direction_changes": 136,
-        "gross_carry_bps": 39.70081550875899,
-        "fee_hurdle_bps": 1233.0,
-        "net_carry_bps": -1193.299184491241,
-        "gross_annualized_pct": 4.996826779550701,
-        "net_annualized_pct": -150.19110425493204
+        "direction_changes": 69,
+        "gross_carry_bps": 23.533641000000006,
+        "fee_hurdle_bps": 630.0,
+        "net_carry_bps": -606.466359,
+        "gross_annualized_pct": 2.9619927465517244,
+        "net_annualized_pct": -76.33111070172414
       },
       "same_hour_upper_bound": {
-        "gross_carry_bps": 48.87257413786697,
-        "gross_annualized_pct": 6.151203296662566
+        "gross_carry_bps": 29.976115000000004,
+        "gross_annualized_pct": 3.772855853448277
+      }
+    },
+    "LIT": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 16140649.8393,
+        "lighter": 8890681.540456,
+        "combined": 25031331.379756
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 479,
+      "lighter_rate_higher_hours": 217,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 57,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": -36.251650999999995,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": -45.251650999999995,
+        "gross_annualized_pct": -4.562707798275862,
+        "net_annualized_pct": -5.695466418965516
+      },
+      "lagged_switch": {
+        "direction_changes": 106,
+        "gross_carry_bps": 50.53236700000001,
+        "fee_hurdle_bps": 963.0,
+        "net_carry_bps": -912.467633,
+        "gross_annualized_pct": 6.360108260344829,
+        "net_annualized_pct": -114.84506415344828
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 70.51221700000002,
+        "gross_annualized_pct": 8.87481351896552
+      }
+    },
+    "XMR": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 18356118.46904001,
+        "lighter": 5872524.914384,
+        "combined": 24228643.38342401
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 472,
+      "lighter_rate_higher_hours": 224,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 91,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": 100.14027700000001,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": 91.14027700000001,
+        "gross_annualized_pct": 12.603862450000001,
+        "net_annualized_pct": 11.471103829310346
+      },
+      "lagged_switch": {
+        "direction_changes": 118,
+        "gross_carry_bps": 342.85177300000004,
+        "fee_hurdle_bps": 1071.0,
+        "net_carry_bps": -728.1482269999999,
+        "gross_annualized_pct": 43.15203349827586,
+        "net_annualized_pct": -91.64624236379309
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 426.4226730000001,
+        "gross_annualized_pct": 53.67043987758621
+      }
+    },
+    "STRK": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 19622137.66230698,
+        "lighter": 1809039.744782,
+        "combined": 21431177.40708898
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 527,
+      "lighter_rate_higher_hours": 169,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 2.0,
+      "max_nonzero_sign_run_hours": 140,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": 123.546639,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": 114.546639,
+        "gross_annualized_pct": 15.549835598275864,
+        "net_annualized_pct": 14.417076977586206
+      },
+      "lagged_switch": {
+        "direction_changes": 80,
+        "gross_carry_bps": 193.038593,
+        "fee_hurdle_bps": 729.0,
+        "net_carry_bps": -535.961407,
+        "gross_annualized_pct": 24.296236705172415,
+        "net_annualized_pct": -67.45721157068967
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 218.97094300000003,
+        "gross_annualized_pct": 27.56013592931035
+      }
+    },
+    "ONDO": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 17723720.96119997,
+        "lighter": 664326.056937,
+        "combined": 18388047.01813697
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 383,
+      "lighter_rate_higher_hours": 313,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 2.0,
+      "max_nonzero_sign_run_hours": 57,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": -47.06782599999999,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": -56.06782599999999,
+        "gross_annualized_pct": -5.924053962068964,
+        "net_annualized_pct": -7.056812582758619
+      },
+      "lagged_switch": {
+        "direction_changes": 113,
+        "gross_carry_bps": 92.62667800000001,
+        "fee_hurdle_bps": 1026.0,
+        "net_carry_bps": -933.373322,
+        "gross_annualized_pct": 11.658185334482761,
+        "net_annualized_pct": -117.47629742413794
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 115.04976199999999,
+        "gross_annualized_pct": 14.480401079310342
+      }
+    },
+    "WLD": {
+      "ranking_day_quote_volume": {
+        "hyperliquid": 14014893.971249,
+        "lighter": 744976.289574,
+        "combined": 14759870.260823
+      },
+      "elapsed_hours": 696,
+      "paired_hours": 696,
+      "unpaired_hours": 0,
+      "eligible_hours": 695,
+      "scored_hours": 695,
+      "hyperliquid_rate_higher_hours": 397,
+      "lighter_rate_higher_hours": 299,
+      "tied_hours": 0,
+      "median_nonzero_sign_run_hours": 3.0,
+      "max_nonzero_sign_run_hours": 46,
+      "hold": {
+        "direction_changes": 0,
+        "gross_carry_bps": -22.778468999999998,
+        "fee_hurdle_bps": 9.0,
+        "net_carry_bps": -31.778468999999998,
+        "gross_annualized_pct": -2.8669452362068966,
+        "net_annualized_pct": -3.9997038568965517
+      },
+      "lagged_switch": {
+        "direction_changes": 150,
+        "gross_carry_bps": 95.63663100000001,
+        "fee_hurdle_bps": 1359.0,
+        "net_carry_bps": -1263.363369,
+        "gross_annualized_pct": 12.037024246551725,
+        "net_annualized_pct": -159.0095274775862
+      },
+      "same_hour_upper_bound": {
+        "gross_carry_bps": 123.115195,
+        "gross_annualized_pct": 15.495533163793104
       }
     },
     "VVV": {
       "ranking_day_quote_volume": {
-        "hyperliquid": 18084264.36492999,
-        "lighter": 3424564.955683,
-        "combined": 21508829.32061299
+        "hyperliquid": 13191997.65064997,
+        "lighter": 1485166.47341,
+        "combined": 14677164.124059971
       },
       "elapsed_hours": 696,
       "paired_hours": 696,
       "unpaired_hours": 0,
       "eligible_hours": 695,
       "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 441,
-      "lighter_rate_higher_hours": 255,
+      "hyperliquid_rate_higher_hours": 536,
+      "lighter_rate_higher_hours": 160,
       "tied_hours": 0,
       "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 68,
+      "max_nonzero_sign_run_hours": 75,
       "hold": {
         "direction_changes": 0,
-        "gross_carry_bps": -89.73420361504992,
+        "gross_carry_bps": -29.13617899999999,
         "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -98.73420361504992,
-        "gross_annualized_pct": -11.29413252396318,
-        "net_annualized_pct": -12.426891144652837
+        "net_carry_bps": -38.13617899999999,
+        "gross_annualized_pct": -3.667139770689654,
+        "net_annualized_pct": -4.799898391379309
       },
       "lagged_switch": {
-        "direction_changes": 104,
-        "gross_carry_bps": 161.0555682239871,
-        "fee_hurdle_bps": 945.0,
-        "net_carry_bps": -783.9444317760128,
-        "gross_annualized_pct": 20.27078703508803,
-        "net_annualized_pct": -98.66886813732576
+        "direction_changes": 89,
+        "gross_carry_bps": 54.35666499999999,
+        "fee_hurdle_bps": 810.0,
+        "net_carry_bps": -755.643335,
+        "gross_annualized_pct": 6.841442318965516,
+        "net_annualized_pct": -95.10683354310346
       },
       "same_hour_upper_bound": {
-        "gross_carry_bps": 195.18979603847248,
-        "gross_annualized_pct": 24.566991570359466
-      }
-    },
-    "XPL": {
-      "ranking_day_quote_volume": {
-        "hyperliquid": 18070595.38762695,
-        "lighter": 1110807.340244,
-        "combined": 19181402.72787095
-      },
-      "elapsed_hours": 696,
-      "paired_hours": 696,
-      "unpaired_hours": 0,
-      "eligible_hours": 695,
-      "scored_hours": 695,
-      "hyperliquid_rate_higher_hours": 545,
-      "lighter_rate_higher_hours": 151,
-      "tied_hours": 0,
-      "median_nonzero_sign_run_hours": 2.0,
-      "max_nonzero_sign_run_hours": 67,
-      "hold": {
-        "direction_changes": 0,
-        "gross_carry_bps": -13.398184651149192,
-        "fee_hurdle_bps": 9.0,
-        "net_carry_bps": -22.398184651149194,
-        "gross_annualized_pct": -1.6863232405756743,
-        "net_annualized_pct": -2.8190818612653294
-      },
-      "lagged_switch": {
-        "direction_changes": 116,
-        "gross_carry_bps": 21.44494631781624,
-        "fee_hurdle_bps": 1053.0,
-        "net_carry_bps": -1031.5550536821838,
-        "gross_annualized_pct": 2.6991053124148023,
-        "net_annualized_pct": -129.83365330827485
-      },
-      "same_hour_upper_bound": {
-        "gross_carry_bps": 35.5101888155174,
-        "gross_annualized_pct": 4.46938583367719
+        "gross_carry_bps": 67.797335,
+        "gross_annualized_pct": 8.533112853448277
       }
     }
   },
-  "pages_from_empty_cache": 220,
-  "estimated_credits": 220,
-  "estimated_credits_fetched_this_run": 0,
-  "runtime_seconds": 16.302,
-  "usage": "220 API pages, about 220 credits from an empty cache (0 fetched this run, 220 read from data/cache)"
+  "pages_from_empty_cache": 190,
+  "estimated_credits": 190,
+  "estimated_credits_fetched_this_run": 2,
+  "runtime_seconds": 3.409,
+  "usage": "190 API pages, about 190 credits from an empty cache (2 fetched this run, 188 read from data/cache)"
 }

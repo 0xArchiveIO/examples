@@ -1,0 +1,987 @@
+{
+  "window": [
+    "2026-11-25 00:00 UTC",
+    "2026-12-24 00:00 UTC"
+  ],
+  "fee_bps_per_fill": {
+    "hyperliquid": "4.5",
+    "lighter": "0.0"
+  },
+  "position": "equal base size on both legs: USD per leg divided by the average of the two entry mids",
+  "books": {
+    "hyperliquid": "/v1/hyperliquid/orderbook/{symbol}/l2, depth 1000",
+    "lighter": "/v1/lighter/orderbook/{symbol}",
+    "max_age_seconds": 60,
+    "exit": "1 ms before the window ends"
+  },
+  "funding": "settled rates after entry and before the window ends, at the last archived Hyperliquid oracle price",
+  "sizes": {
+    "1000": {
+      "markets": {
+        "BTC": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "0.422206",
+            "fees": "-0.805017",
+            "book_cost": "-0.067101",
+            "price_gap": "0.276770",
+            "after_fees_only": "-0.382811",
+            "net": "-0.173142"
+          },
+          "bp": {
+            "funding": "4.222061",
+            "fees": "-8.050166",
+            "book_cost": "-0.671014",
+            "price_gap": "2.767703",
+            "after_fees_only": "-3.828105",
+            "net": "-1.731416"
+          }
+        },
+        "ETH": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "0.171966",
+            "fees": "-0.860379",
+            "book_cost": "-0.155463",
+            "price_gap": "0.089690",
+            "after_fees_only": "-0.688413",
+            "net": "-0.754186"
+          },
+          "bp": {
+            "funding": "1.719664",
+            "fees": "-8.603794",
+            "book_cost": "-1.554629",
+            "price_gap": "0.896901",
+            "after_fees_only": "-6.884130",
+            "net": "-7.541858"
+          }
+        },
+        "ZEC": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-1.038332",
+            "fees": "-0.887266",
+            "book_cost": "-0.105489",
+            "price_gap": "0.281746",
+            "after_fees_only": "-1.925598",
+            "net": "-1.749341"
+          },
+          "bp": {
+            "funding": "-10.383321",
+            "fees": "-8.872662",
+            "book_cost": "-1.054886",
+            "price_gap": "2.817459",
+            "after_fees_only": "-19.255983",
+            "net": "-17.493410"
+          }
+        },
+        "HYPE": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "0.551301",
+            "fees": "-0.969478",
+            "book_cost": "-0.094602",
+            "price_gap": "-0.667537",
+            "after_fees_only": "-0.418177",
+            "net": "-1.180316"
+          },
+          "bp": {
+            "funding": "5.513005",
+            "fees": "-9.694783",
+            "book_cost": "-0.946016",
+            "price_gap": "-6.675369",
+            "after_fees_only": "-4.181778",
+            "net": "-11.803163"
+          }
+        },
+        "SOL": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "0.130029",
+            "fees": "-0.832654",
+            "book_cost": "-0.147064",
+            "price_gap": "0.524327",
+            "after_fees_only": "-0.702625",
+            "net": "-0.325362"
+          },
+          "bp": {
+            "funding": "1.300287",
+            "fees": "-8.326541",
+            "book_cost": "-1.470639",
+            "price_gap": "5.243274",
+            "after_fees_only": "-7.026254",
+            "net": "-3.253619"
+          }
+        },
+        "XRP": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-1.934347",
+            "fees": "-0.828124",
+            "book_cost": "-0.208836",
+            "price_gap": "0.116108",
+            "after_fees_only": "-2.762471",
+            "net": "-2.855199"
+          },
+          "bp": {
+            "funding": "-19.343467",
+            "fees": "-8.281240",
+            "book_cost": "-2.088364",
+            "price_gap": "1.161082",
+            "after_fees_only": "-27.624707",
+            "net": "-28.551989"
+          }
+        },
+        "NEAR": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-2.033709",
+            "fees": "-0.799270",
+            "book_cost": "-0.666069",
+            "price_gap": "0.762152",
+            "after_fees_only": "-2.832979",
+            "net": "-2.736896"
+          },
+          "bp": {
+            "funding": "-20.337090",
+            "fees": "-7.992700",
+            "book_cost": "-6.660690",
+            "price_gap": "7.621517",
+            "after_fees_only": "-28.329790",
+            "net": "-27.368963"
+          }
+        },
+        "PUMP": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "0.512737",
+            "fees": "-0.964311",
+            "book_cost": "-1.288673",
+            "price_gap": "1.022704",
+            "after_fees_only": "-0.451574",
+            "net": "-0.717543"
+          },
+          "bp": {
+            "funding": "5.127369",
+            "fees": "-9.643107",
+            "book_cost": "-12.886726",
+            "price_gap": "10.227040",
+            "after_fees_only": "-4.515738",
+            "net": "-7.175424"
+          }
+        },
+        "ENA": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "2.244290",
+            "fees": "-1.032760",
+            "book_cost": "-0.560791",
+            "price_gap": "0.456948",
+            "after_fees_only": "1.211530",
+            "net": "1.107687"
+          },
+          "bp": {
+            "funding": "22.442897",
+            "fees": "-10.327598",
+            "book_cost": "-5.607909",
+            "price_gap": "4.569480",
+            "after_fees_only": "12.115299",
+            "net": "11.076870"
+          }
+        },
+        "LIT": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-3.641378",
+            "fees": "-0.889652",
+            "book_cost": "-0.729472",
+            "price_gap": "-1.904923",
+            "after_fees_only": "-4.531030",
+            "net": "-7.165425"
+          },
+          "bp": {
+            "funding": "-36.413778",
+            "fees": "-8.896516",
+            "book_cost": "-7.294719",
+            "price_gap": "-19.049232",
+            "after_fees_only": "-45.310294",
+            "net": "-71.654245"
+          }
+        },
+        "XMR": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "4.901013",
+            "fees": "-0.785994",
+            "book_cost": "-0.328819",
+            "price_gap": "-1.179998",
+            "after_fees_only": "4.115019",
+            "net": "2.606202"
+          },
+          "bp": {
+            "funding": "49.010129",
+            "fees": "-7.859939",
+            "book_cost": "-3.288194",
+            "price_gap": "-11.799975",
+            "after_fees_only": "41.150190",
+            "net": "26.062021"
+          }
+        },
+        "STRK": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "21.344136",
+            "fees": "-1.285513",
+            "book_cost": "-1.641561",
+            "price_gap": "-0.674252",
+            "after_fees_only": "20.058623",
+            "net": "17.742810"
+          },
+          "bp": {
+            "funding": "213.441355",
+            "fees": "-12.855134",
+            "book_cost": "-16.415610",
+            "price_gap": "-6.742520",
+            "after_fees_only": "200.586221",
+            "net": "177.428091"
+          }
+        },
+        "ONDO": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-3.459219",
+            "fees": "-0.712966",
+            "book_cost": "-1.054009",
+            "price_gap": "-0.126571",
+            "after_fees_only": "-4.172185",
+            "net": "-5.352765"
+          },
+          "bp": {
+            "funding": "-34.592186",
+            "fees": "-7.129662",
+            "book_cost": "-10.540087",
+            "price_gap": "-1.265708",
+            "after_fees_only": "-41.721848",
+            "net": "-53.527643"
+          }
+        },
+        "WLD": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "-2.175793",
+            "fees": "-0.947747",
+            "book_cost": "-0.764997",
+            "price_gap": "0.364697",
+            "after_fees_only": "-3.123540",
+            "net": "-3.523840"
+          },
+          "bp": {
+            "funding": "-21.757927",
+            "fees": "-9.477468",
+            "book_cost": "-7.649972",
+            "price_gap": "3.646973",
+            "after_fees_only": "-31.235395",
+            "net": "-35.238394"
+          }
+        },
+        "VVV": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-2.858659",
+            "fees": "-1.041727",
+            "book_cost": "-1.356935",
+            "price_gap": "-0.486919",
+            "after_fees_only": "-3.900386",
+            "net": "-5.744240"
+          },
+          "bp": {
+            "funding": "-28.586595",
+            "fees": "-10.417275",
+            "book_cost": "-13.569354",
+            "price_gap": "-4.869191",
+            "after_fees_only": "-39.003870",
+            "net": "-57.442415"
+          }
+        }
+      },
+      "scored": 15,
+      "positive_after_fees": 3,
+      "positive_net": 3
+    },
+    "10000": {
+      "markets": {
+        "BTC": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "4.222061",
+            "fees": "-8.050166",
+            "book_cost": "-1.001584",
+            "price_gap": "2.767703",
+            "after_fees_only": "-3.828105",
+            "net": "-2.061986"
+          },
+          "bp": {
+            "funding": "4.222061",
+            "fees": "-8.050166",
+            "book_cost": "-1.001584",
+            "price_gap": "2.767703",
+            "after_fees_only": "-3.828105",
+            "net": "-2.061986"
+          }
+        },
+        "ETH": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "1.719664",
+            "fees": "-8.603794",
+            "book_cost": "-1.554629",
+            "price_gap": "0.896901",
+            "after_fees_only": "-6.884130",
+            "net": "-7.541858"
+          },
+          "bp": {
+            "funding": "1.719664",
+            "fees": "-8.603794",
+            "book_cost": "-1.554629",
+            "price_gap": "0.896901",
+            "after_fees_only": "-6.884130",
+            "net": "-7.541858"
+          }
+        },
+        "ZEC": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-10.383321",
+            "fees": "-8.872422",
+            "book_cost": "-3.598005",
+            "price_gap": "2.817459",
+            "after_fees_only": "-19.255743",
+            "net": "-20.036289"
+          },
+          "bp": {
+            "funding": "-10.383321",
+            "fees": "-8.872422",
+            "book_cost": "-3.598005",
+            "price_gap": "2.817459",
+            "after_fees_only": "-19.255743",
+            "net": "-20.036289"
+          }
+        },
+        "HYPE": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "5.513005",
+            "fees": "-9.694493",
+            "book_cost": "-5.215262",
+            "price_gap": "-6.675369",
+            "after_fees_only": "-4.181488",
+            "net": "-16.072119"
+          },
+          "bp": {
+            "funding": "5.513005",
+            "fees": "-9.694493",
+            "book_cost": "-5.215262",
+            "price_gap": "-6.675369",
+            "after_fees_only": "-4.181488",
+            "net": "-16.072119"
+          }
+        },
+        "SOL": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "1.300287",
+            "fees": "-8.326630",
+            "book_cost": "-2.190175",
+            "price_gap": "5.243274",
+            "after_fees_only": "-7.026343",
+            "net": "-3.973244"
+          },
+          "bp": {
+            "funding": "1.300287",
+            "fees": "-8.326630",
+            "book_cost": "-2.190175",
+            "price_gap": "5.243274",
+            "after_fees_only": "-7.026343",
+            "net": "-3.973244"
+          }
+        },
+        "XRP": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-19.343467",
+            "fees": "-8.281161",
+            "book_cost": "-3.134936",
+            "price_gap": "1.161082",
+            "after_fees_only": "-27.624628",
+            "net": "-29.598482"
+          },
+          "bp": {
+            "funding": "-19.343467",
+            "fees": "-8.281161",
+            "book_cost": "-3.134936",
+            "price_gap": "1.161082",
+            "after_fees_only": "-27.624628",
+            "net": "-29.598482"
+          }
+        },
+        "NEAR": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-20.337090",
+            "fees": "-7.992741",
+            "book_cost": "-10.176627",
+            "price_gap": "7.621517",
+            "after_fees_only": "-28.329831",
+            "net": "-30.884941"
+          },
+          "bp": {
+            "funding": "-20.337090",
+            "fees": "-7.992741",
+            "book_cost": "-10.176627",
+            "price_gap": "7.621517",
+            "after_fees_only": "-28.329831",
+            "net": "-30.884941"
+          }
+        },
+        "PUMP": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "5.127369",
+            "fees": "-9.643998",
+            "book_cost": "-17.442834",
+            "price_gap": "10.227040",
+            "after_fees_only": "-4.516629",
+            "net": "-11.732423"
+          },
+          "bp": {
+            "funding": "5.127369",
+            "fees": "-9.643998",
+            "book_cost": "-17.442834",
+            "price_gap": "10.227040",
+            "after_fees_only": "-4.516629",
+            "net": "-11.732423"
+          }
+        },
+        "ENA": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "22.442897",
+            "fees": "-10.327943",
+            "book_cost": "-8.802405",
+            "price_gap": "4.569480",
+            "after_fees_only": "12.114954",
+            "net": "7.882029"
+          },
+          "bp": {
+            "funding": "22.442897",
+            "fees": "-10.327943",
+            "book_cost": "-8.802405",
+            "price_gap": "4.569480",
+            "after_fees_only": "12.114954",
+            "net": "7.882029"
+          }
+        },
+        "LIT": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-36.413778",
+            "fees": "-8.895753",
+            "book_cost": "-22.018604",
+            "price_gap": "-19.049232",
+            "after_fees_only": "-45.309531",
+            "net": "-86.377367"
+          },
+          "bp": {
+            "funding": "-36.413778",
+            "fees": "-8.895753",
+            "book_cost": "-22.018604",
+            "price_gap": "-19.049232",
+            "after_fees_only": "-45.309531",
+            "net": "-86.377367"
+          }
+        },
+        "XMR": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "49.010129",
+            "fees": "-7.856739",
+            "book_cost": "-11.975511",
+            "price_gap": "-11.799975",
+            "after_fees_only": "41.153390",
+            "net": "17.377904"
+          },
+          "bp": {
+            "funding": "49.010129",
+            "fees": "-7.856739",
+            "book_cost": "-11.975511",
+            "price_gap": "-11.799975",
+            "after_fees_only": "41.153390",
+            "net": "17.377904"
+          }
+        },
+        "STRK": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "213.441355",
+            "fees": "-12.859004",
+            "book_cost": "-47.946926",
+            "price_gap": "-6.742520",
+            "after_fees_only": "200.582351",
+            "net": "145.892905"
+          },
+          "bp": {
+            "funding": "213.441355",
+            "fees": "-12.859004",
+            "book_cost": "-47.946926",
+            "price_gap": "-6.742520",
+            "after_fees_only": "200.582351",
+            "net": "145.892905"
+          }
+        },
+        "ONDO": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-34.592186",
+            "fees": "-7.129205",
+            "book_cost": "-15.343609",
+            "price_gap": "-1.265708",
+            "after_fees_only": "-41.721391",
+            "net": "-58.330708"
+          },
+          "bp": {
+            "funding": "-34.592186",
+            "fees": "-7.129205",
+            "book_cost": "-15.343609",
+            "price_gap": "-1.265708",
+            "after_fees_only": "-41.721391",
+            "net": "-58.330708"
+          }
+        },
+        "WLD": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "-21.757927",
+            "fees": "-9.477774",
+            "book_cost": "-20.357769",
+            "price_gap": "3.646973",
+            "after_fees_only": "-31.235701",
+            "net": "-47.946497"
+          },
+          "bp": {
+            "funding": "-21.757927",
+            "fees": "-9.477774",
+            "book_cost": "-20.357769",
+            "price_gap": "3.646973",
+            "after_fees_only": "-31.235701",
+            "net": "-47.946497"
+          }
+        },
+        "VVV": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-28.586595",
+            "fees": "-10.416361",
+            "book_cost": "-33.237521",
+            "price_gap": "-4.869191",
+            "after_fees_only": "-39.002956",
+            "net": "-77.109668"
+          },
+          "bp": {
+            "funding": "-28.586595",
+            "fees": "-10.416361",
+            "book_cost": "-33.237521",
+            "price_gap": "-4.869191",
+            "after_fees_only": "-39.002956",
+            "net": "-77.109668"
+          }
+        }
+      },
+      "scored": 15,
+      "positive_after_fees": 3,
+      "positive_net": 3
+    },
+    "100000": {
+      "markets": {
+        "BTC": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "42.220605",
+            "fees": "-80.501551",
+            "book_cost": "-15.156176",
+            "price_gap": "27.677029",
+            "after_fees_only": "-38.280946",
+            "net": "-25.760093"
+          },
+          "bp": {
+            "funding": "4.222061",
+            "fees": "-8.050155",
+            "book_cost": "-1.515618",
+            "price_gap": "2.767703",
+            "after_fees_only": "-3.828094",
+            "net": "-2.576009"
+          }
+        },
+        "ETH": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "17.196644",
+            "fees": "-86.037939",
+            "book_cost": "-20.844380",
+            "price_gap": "8.969012",
+            "after_fees_only": "-68.841295",
+            "net": "-80.716663"
+          },
+          "bp": {
+            "funding": "1.719664",
+            "fees": "-8.603794",
+            "book_cost": "-2.084438",
+            "price_gap": "0.896901",
+            "after_fees_only": "-6.884130",
+            "net": "-8.071667"
+          }
+        },
+        "ZEC": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-103.833213",
+            "fees": "-88.725901",
+            "book_cost": "-120.924234",
+            "price_gap": "28.174587",
+            "after_fees_only": "-192.559114",
+            "net": "-285.308761"
+          },
+          "bp": {
+            "funding": "-10.383321",
+            "fees": "-8.872590",
+            "book_cost": "-12.092423",
+            "price_gap": "2.817459",
+            "after_fees_only": "-19.255911",
+            "net": "-28.530875"
+          }
+        },
+        "HYPE": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "55.130052",
+            "fees": "-96.944445",
+            "book_cost": "-117.330488",
+            "price_gap": "-66.753695",
+            "after_fees_only": "-41.814393",
+            "net": "-225.898576"
+          },
+          "bp": {
+            "funding": "5.513005",
+            "fees": "-9.694444",
+            "book_cost": "-11.733049",
+            "price_gap": "-6.675369",
+            "after_fees_only": "-4.181439",
+            "net": "-22.589857"
+          }
+        },
+        "SOL": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "13.002869",
+            "fees": "-83.265793",
+            "book_cost": "-55.471298",
+            "price_gap": "52.432735",
+            "after_fees_only": "-70.262924",
+            "net": "-73.301487"
+          },
+          "bp": {
+            "funding": "1.300287",
+            "fees": "-8.326579",
+            "book_cost": "-5.547130",
+            "price_gap": "5.243274",
+            "after_fees_only": "-7.026292",
+            "net": "-7.330148"
+          }
+        },
+        "XRP": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-193.434665",
+            "fees": "-82.815168",
+            "book_cost": "-90.176995",
+            "price_gap": "11.610823",
+            "after_fees_only": "-276.249833",
+            "net": "-354.816005"
+          },
+          "bp": {
+            "funding": "-19.343467",
+            "fees": "-8.281517",
+            "book_cost": "-9.017699",
+            "price_gap": "1.161082",
+            "after_fees_only": "-27.624984",
+            "net": "-35.481601"
+          }
+        },
+        "NEAR": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-203.370901",
+            "fees": "-79.927666",
+            "book_cost": "-202.935095",
+            "price_gap": "76.215172",
+            "after_fees_only": "-283.298567",
+            "net": "-410.018490"
+          },
+          "bp": {
+            "funding": "-20.337090",
+            "fees": "-7.992767",
+            "book_cost": "-20.293510",
+            "price_gap": "7.621517",
+            "after_fees_only": "-28.329857",
+            "net": "-41.001850"
+          }
+        },
+        "PUMP": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "51.273694",
+            "fees": "-96.427558",
+            "book_cost": "-435.336764",
+            "price_gap": "102.270403",
+            "after_fees_only": "-45.153864",
+            "net": "-378.220225"
+          },
+          "bp": {
+            "funding": "5.127369",
+            "fees": "-9.642756",
+            "book_cost": "-43.533676",
+            "price_gap": "10.227040",
+            "after_fees_only": "-4.515387",
+            "net": "-37.822023"
+          }
+        },
+        "ENA": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "224.428969",
+            "fees": "-103.245154",
+            "book_cost": "-448.678292",
+            "price_gap": "45.694805",
+            "after_fees_only": "121.183815",
+            "net": "-281.799672"
+          },
+          "bp": {
+            "funding": "22.442897",
+            "fees": "-10.324515",
+            "book_cost": "-44.867829",
+            "price_gap": "4.569480",
+            "after_fees_only": "12.118382",
+            "net": "-28.179967"
+          }
+        },
+        "LIT": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-364.137784",
+            "fees": "-88.958434",
+            "book_cost": "-967.125389",
+            "price_gap": "-190.492317",
+            "after_fees_only": "-453.096218",
+            "net": "-1610.713924"
+          },
+          "bp": {
+            "funding": "-36.413778",
+            "fees": "-8.895843",
+            "book_cost": "-96.712539",
+            "price_gap": "-19.049232",
+            "after_fees_only": "-45.309621",
+            "net": "-161.071392"
+          }
+        },
+        "XMR": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "490.101286",
+            "fees": "-78.547583",
+            "book_cost": "-540.263703",
+            "price_gap": "-117.999751",
+            "after_fees_only": "411.553703",
+            "net": "-246.709751"
+          },
+          "bp": {
+            "funding": "49.010129",
+            "fees": "-7.854758",
+            "book_cost": "-54.026370",
+            "price_gap": "-11.799975",
+            "after_fees_only": "41.155371",
+            "net": "-24.670974"
+          }
+        },
+        "STRK": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "2134.413553",
+            "fees": "-128.730994",
+            "book_cost": "-2004.360870",
+            "price_gap": "-67.425200",
+            "after_fees_only": "2005.682559",
+            "net": "-66.103511"
+          },
+          "bp": {
+            "funding": "213.441355",
+            "fees": "-12.873099",
+            "book_cost": "-200.436087",
+            "price_gap": "-6.742520",
+            "after_fees_only": "200.568256",
+            "net": "-6.610351"
+          }
+        },
+        "ONDO": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-345.921858",
+            "fees": "-71.280172",
+            "book_cost": "-612.710742",
+            "price_gap": "-12.657083",
+            "after_fees_only": "-417.202030",
+            "net": "-1042.569855"
+          },
+          "bp": {
+            "funding": "-34.592186",
+            "fees": "-7.128017",
+            "book_cost": "-61.271074",
+            "price_gap": "-1.265708",
+            "after_fees_only": "-41.720203",
+            "net": "-104.256985"
+          }
+        },
+        "WLD": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "long Hyperliquid, short Lighter",
+          "usd": {
+            "funding": "-217.579269",
+            "fees": "-94.761229",
+            "book_cost": "-1047.927808",
+            "price_gap": "36.469730",
+            "after_fees_only": "-312.340498",
+            "net": "-1323.798576"
+          },
+          "bp": {
+            "funding": "-21.757927",
+            "fees": "-9.476123",
+            "book_cost": "-104.792781",
+            "price_gap": "3.646973",
+            "after_fees_only": "-31.234050",
+            "net": "-132.379858"
+          }
+        },
+        "VVV": {
+          "entry": "2026-11-25 01:00 UTC",
+          "settlements": 694,
+          "direction": "short Hyperliquid, long Lighter",
+          "usd": {
+            "funding": "-285.865947",
+            "fees": "-104.167556",
+            "book_cost": "-921.997499",
+            "price_gap": "-48.691912",
+            "after_fees_only": "-390.033503",
+            "net": "-1360.722914"
+          },
+          "bp": {
+            "funding": "-28.586595",
+            "fees": "-10.416756",
+            "book_cost": "-92.199750",
+            "price_gap": "-4.869191",
+            "after_fees_only": "-39.003351",
+            "net": "-136.072292"
+          }
+        }
+      },
+      "scored": 15,
+      "positive_after_fees": 3,
+      "positive_net": 0
+    }
+  },
+  "usage": "880 API pages, about 880 credits from an empty cache (0 fetched this run, 880 read from data/cache)"
+}

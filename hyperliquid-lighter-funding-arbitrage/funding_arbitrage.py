@@ -1,10 +1,11 @@
-"""Compare archived hourly Hyperliquid and Lighter perp funding.
+"""Compare hourly funding settled on Hyperliquid and Lighter perps.
 
     python funding_arbitrage.py                       # top 15, 29 full UTC days
     python funding_arbitrage.py --top 5 --days 7
     python funding_arbitrage.py --coins BTC ETH --days 14
     python funding_arbitrage.py --lighter-fee-bps 2.8 # fee sensitivity example
 
+Markets are ranked on 0xArchive candles; settled rates come from each venue's public API.
 Set OXARCHIVE_API_KEY first. Raw responses go only to data/cache/.
 """
 import argparse
@@ -18,6 +19,7 @@ import numpy as np
 import pandas as pd
 
 import oxa
+from settlements import Settlements
 
 VENUES = ("hyperliquid", "lighter")
 HOURS_PER_YEAR = 24 * 365
@@ -49,9 +51,13 @@ def timestamp(ms):
     return pd.Timestamp(ms, unit="ms", tz="UTC")
 
 
-def active_symbols(client, venue):
+def active_symbols(client, venue, end):
+    """Current instrument list, saved per window end so a later window never reuses an old list."""
     name, contract = ("name", "instrument_type") if venue == "hyperliquid" else ("symbol", "market_type")
+    cache, client.cache_dir = client.cache_dir, str(Path(client.cache_dir) / f"instruments-{timestamp(end):%Y-%m-%d}")
+    Path(client.cache_dir).mkdir(exist_ok=True)
     rows = client.get(f"/v1/{venue}/instruments", kind="flat")["data"]
+    client.cache_dir = cache
     return {row[name] for row in rows if row[contract] == "perp" and row["is_active"]}
 
 
@@ -73,7 +79,7 @@ def daily_candle(client, venue, coin, end):
 
 
 def select_markets(client, coins, top, end):
-    hl, lighter = [active_symbols(client, venue) for venue in VENUES]
+    hl, lighter = [active_symbols(client, venue, end) for venue in VENUES]
     common = hl & lighter  # Exact case-sensitive symbols; no multiplier/alias guessing.
     if coins and (unknown := set(coins) - common):
         raise SystemExit(f"Not exact active perp matches on both venues: {', '.join(sorted(unknown))}")
@@ -107,18 +113,6 @@ def select_markets(client, coins, top, end):
     universe["passed_screens"] = len(volumes)
     ranked = list(volumes) if coins else sorted(volumes, key=lambda s: (-volumes[s]["combined"], s))[:top]
     return {coin: volumes[coin] for coin in ranked}, universe
-
-
-def hourly_rate(client, venue, coin, start, end, index):
-    rows = history(client, venue, "funding", coin, start, end, "1h", "rows", 1000)
-    if not rows:
-        return pd.Series(np.nan, index=index)
-    frame = pd.DataFrame(rows)
-    times = pd.to_datetime(frame["timestamp"], utc=True, format="ISO8601")
-    result = pd.Series(pd.to_numeric(frame["funding_rate"]).to_numpy(dtype=float), index=times)
-    if result.index.has_duplicates or not result.index.isin(index).all() or np.isinf(result).any():
-        raise ValueError(f"Invalid hourly funding rows for {venue} {coin}")
-    return result.reindex(index)
 
 
 def spread_sign(diff):
@@ -188,7 +182,7 @@ def charts(focus, rates, carry, runs, start, end, days):
     from matplotlib.ticker import MaxNLocator, StrMethodFormatter
 
     last_day = end - pd.Timedelta(days=1)
-    source = f"{start:%b %-d} through {last_day:%b %-d, %Y} (UTC) · Source: 0xArchive REST API."
+    source = f"{start:%b} {start.day} through {last_day:%b} {last_day.day}, {last_day.year} (UTC) · Rates: venue APIs. Market selection: 0xArchive."
 
     def save(fig, name, detail, top=0.98):
         fig.tight_layout(rect=(0, 0, 1, top))
@@ -207,8 +201,8 @@ def charts(focus, rates, carry, runs, start, end, days):
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.01), borderaxespad=0, ncol=2, fontsize=10)
     x = diff.index
     bottom.axhline(0, color=oxa.MUTED, linewidth=0.65)
-    bottom.fill_between(x, diff.clip(lower=0), 0, color=oxa.GREEN, alpha=0.8)
-    bottom.fill_between(x, diff.clip(upper=0), 0, color=oxa.AMBER, alpha=0.8)
+    bottom.fill_between(x, diff, 0, where=diff > 0, interpolate=True, color=oxa.GREEN, alpha=0.8)
+    bottom.fill_between(x, diff, 0, where=diff < 0, interpolate=True, color=oxa.AMBER, alpha=0.8)
     bottom.set_ylabel("HL minus Lighter\n(annualized pp)")
     for pane in (ax, bottom):
         oxa.thousands(pane)
@@ -242,8 +236,8 @@ def charts(focus, rates, carry, runs, start, end, days):
     handles, labels = axes[1].get_legend_handles_labels()
     fig.legend(handles, labels, ncol=2, loc="upper right", bbox_to_anchor=(0.98, 1.0), fontsize=9)
     save(fig, "carry_gross_vs_net.png",
-         "Rate model, not settled payments. Panels use different scales.\n"
-         "Fees charged on entry, exit and direction changes only; annualized over every hour in the window.",
+         "Settled rates times a fixed notional, not account payments. Panels use different scales.\n"
+         "Fees on entry, exit and direction changes only. Order book cost and price moves are not included.",
          top=0.94)
 
     if runs:
@@ -262,8 +256,8 @@ def charts(focus, rates, carry, runs, start, end, days):
         save(fig, "spread_persistence.png", "Ties and missing paired observations break a run.")
 
 
-def parse_args():
-    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+def parse_args(ap=None):
+    ap = ap if ap is not None else argparse.ArgumentParser(description=(__doc__ or "").partition("\n")[0])
     ap.add_argument("--coins", nargs="+", help="Space-separated exact active symbols on both venues")
     ap.add_argument("--top", type=int, default=15, help="Markets by combined final-day quote volume")
     ap.add_argument("--days", type=int, default=29)
@@ -273,7 +267,7 @@ def parse_args():
     ap.add_argument("--lighter-fee-bps", type=float, default=0.0,
                     help="Assumed Lighter fee per fill in bps (a model input, not a live quote)")
     args = ap.parse_args()
-    if args.top < 1 or not 1 <= args.days <= 30:
+    if (not args.coins and args.top < 1) or not 1 <= args.days <= 30:
         ap.error("--top must be positive and --days must be between 1 and 30")
     if args.end:
         try:
@@ -294,14 +288,18 @@ def main():
     start, end = oxa.window(args.days, args.end)
     index = pd.date_range(timestamp(start), timestamp(end), freq="h", inclusive="left")
     client = client_with_pacing()
+    for name in ("summary.json", "venue_funding_spread.png", "carry_gross_vs_net.png", "spread_persistence.png"):
+        (OUTPUT / name).unlink(missing_ok=True)  # A run that stops early must not leave older results.
     markets, universe = select_markets(client, args.coins, args.top, end)
-    selection_pages = client.requests
     if not markets:
         raise SystemExit("No exact pairs with positive day volume and comparable closes.")
-    print(f"Reading hourly funding for {len(markets)} pairs.", flush=True)
+    venues = Settlements(client.cache_dir)
+    print(f"Reading settled funding for {len(markets)} pairs.", flush=True)
     rates, carry, runs = {}, {}, []
     for coin, volume in markets.items():
-        frame = pd.DataFrame({venue: hourly_rate(client, venue, coin, start, end, index) for venue in VENUES})
+        settled = venues.rates(coin, start, end)
+        frame = pd.DataFrame({v: pd.Series({timestamp(h): r for h, r in settled[v].items()}, dtype=float).reindex(index)
+                              for v in VENUES})
         stats, lengths = model_carry(frame.hyperliquid - frame.lighter, args.hl_fee_bps + args.lighter_fee_bps)
         rates[coin] = frame
         carry[coin] = {"ranking_day_quote_volume": volume, **stats}
@@ -323,9 +321,9 @@ def main():
     summary = {
         "window": [oxa.iso(start), oxa.iso(end)], "expected_hours": len(index), "focus_market": focus,
         "ranking_window": [oxa.iso(end - oxa.DAY_MS), oxa.iso(end)], "universe": universe,
-        "routes": ["/v1/hyperliquid/funding/{symbol}", "/v1/lighter/funding/{symbol}"],
+        "rate_sources": ["Hyperliquid info fundingHistory", "Lighter /api/v1/fundings"],
         "spread": "Signed hourly spread: Hyperliquid rate minus Lighter rate.",
-        "rate_basis": "archived 1h funding_rate values as signed hourly fractions; not settled payments",
+        "rate_basis": "rates each venue settled, as signed hourly fractions; not account payments",
         "sign_rule": f"spread rounded to {SIGN_DECIMALS} decimals for its sign; zero is a tie; "
                      "models keep their last direction through ties",
         "quote_volume_note": "each venue's reported daily quote_volume, summed as reported",
@@ -341,8 +339,7 @@ def main():
             "lagged_switch_net_negative": count("lagged_switch", "net_carry_bps", lambda v: v < 0),
         },
         "nonzero_sign_runs": len(runs), "median_run_hours": float(np.median(runs)) if runs else None,
-        "pages_by_stage": {"instruments_and_ranking_candles": selection_pages,
-                           "hourly_funding": client.requests - selection_pages},
+        "venue_requests_this_run": venues.fetched,
         "markets": carry, "pages_from_empty_cache": client.requests,
         "estimated_credits": client.credits, "estimated_credits_fetched_this_run": client.fresh_credits,
         "runtime_seconds": round(time.monotonic() - started, 3), "usage": client.receipt(),
