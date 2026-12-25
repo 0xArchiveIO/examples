@@ -1,0 +1,90 @@
+{
+  "window": [
+    "2026-11-26T00:00:00+00:00",
+    "2026-12-25T00:00:00+00:00"
+  ],
+  "hours": 696,
+  "notional_usd": 10000,
+  "ranking_rule": "Sum 0xArchive daily candle quote_volume for the current Hyperliquid core universe; coin breaks ties",
+  "universe_size": 235,
+  "fixed_rate": "0.0001",
+  "fixed_hours_utc": [
+    0,
+    8,
+    16
+  ],
+  "fixed_settlements": 87,
+  "fixed_paid_usd": 87.0,
+  "coins": [
+    {
+      "coin": "BTC",
+      "candle_days": 29,
+      "quote_volume_usd": 122021472333,
+      "settled_hours": 696,
+      "funding_paid_usd": 56.59
+    },
+    {
+      "coin": "ETH",
+      "candle_days": 29,
+      "quote_volume_usd": 28647427453,
+      "settled_hours": 696,
+      "funding_paid_usd": 58.5
+    },
+    {
+      "coin": "HYPE",
+      "candle_days": 29,
+      "quote_volume_usd": 11947356288,
+      "settled_hours": 696,
+      "funding_paid_usd": 72.54
+    },
+    {
+      "coin": "ZEC",
+      "candle_days": 29,
+      "quote_volume_usd": 10243425873,
+      "settled_hours": 696,
+      "funding_paid_usd": 79.41
+    },
+    {
+      "coin": "SOL",
+      "candle_days": 29,
+      "quote_volume_usd": 5882960313,
+      "settled_hours": 696,
+      "funding_paid_usd": 40.56
+    },
+    {
+      "coin": "NEAR",
+      "candle_days": 29,
+      "quote_volume_usd": 1575926980,
+      "settled_hours": 696,
+      "funding_paid_usd": 58.28
+    },
+    {
+      "coin": "XRP",
+      "candle_days": 29,
+      "quote_volume_usd": 1290042410,
+      "settled_hours": 696,
+      "funding_paid_usd": 5.01
+    },
+    {
+      "coin": "XMR",
+      "candle_days": 29,
+      "quote_volume_usd": 1094651694,
+      "settled_hours": 696,
+      "funding_paid_usd": -15.57
+    },
+    {
+      "coin": "STRK",
+      "candle_days": 29,
+      "quote_volume_usd": 598752634,
+      "settled_hours": 696,
+      "funding_paid_usd": -261.56
+    },
+    {
+      "coin": "ENA",
+      "candle_days": 29,
+      "quote_volume_usd": 524898864,
+      "settled_hours": 696,
+      "funding_paid_usd": 59.43
+    }
+  ]
+}
