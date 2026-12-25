@@ -1,0 +1,3 @@
+nautilus_trader==2.0.0rc11
+requests
+matplotlib
