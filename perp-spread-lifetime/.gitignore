@@ -1,0 +1,8 @@
+output/*
+!output/summary.json
+!output/gaps_after_fees.png
+!output/survival.png
+.env
+__pycache__/
+.pytest_cache/
+data/
