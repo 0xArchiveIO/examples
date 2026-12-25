@@ -1,0 +1,188 @@
+{
+  "api": {
+    "cold_cost_credits": 896,
+    "pages": 91
+  },
+  "archive_comparison": {
+    "both_empty": 0,
+    "compared": 1440,
+    "differences": 0,
+    "exact_matches": 455,
+    "max_within_tolerance_base_volume_delta": "0.0000000000008",
+    "mismatch_causes": {},
+    "mismatch_fields": {},
+    "only_candidate": 0,
+    "only_reference": 0,
+    "substantive_mismatches": 0,
+    "volume_only_within_tolerance": 985
+  },
+  "backtests": [
+    {
+      "bars_emitted": 1440,
+      "bars_reaching_outside_download": 1,
+      "boundary_trades": {
+        "earlier": 4,
+        "later": 0,
+        "other": 0,
+        "unassigned": 0
+      },
+      "emitted_base_volume": "50421.73353",
+      "expected_boundary_trades": 4,
+      "fill_events": 1,
+      "iterations": 447159,
+      "observed_trades": 447159,
+      "orders": 1,
+      "origin_offset_seconds": 0,
+      "rejected": 0,
+      "replay_order_mismatches": 0,
+      "submitted": 1,
+      "trades_received_in_closed_bars": 447159,
+      "unclosed_trades": 0,
+      "vs_archive_utc_candles": {
+        "both_empty": 0,
+        "compared": 1440,
+        "differences": 6,
+        "exact_matches": 453,
+        "max_within_tolerance_base_volume_delta": "0.0000000000008",
+        "mismatch_causes": {
+          "boundary_assignment": 6
+        },
+        "mismatch_fields": {
+          "close": 1,
+          "open": 2,
+          "trade_count": 6,
+          "volume": 6
+        },
+        "only_candidate": 0,
+        "only_reference": 0,
+        "substantive_mismatches": 6,
+        "volume_only_within_tolerance": 981
+      },
+      "vs_source_earlier": {
+        "compared": 1440,
+        "differences": 0,
+        "exact_matches": 1440,
+        "max_within_tolerance_base_volume_delta": "0",
+        "mismatch_causes": {},
+        "mismatch_fields": {},
+        "only_candidate": 0,
+        "only_reference": 0,
+        "substantive_mismatches": 0,
+        "volume_only_within_tolerance": 0
+      },
+      "vs_source_later": {
+        "compared": 1440,
+        "differences": 6,
+        "exact_matches": 1434,
+        "max_within_tolerance_base_volume_delta": "0",
+        "mismatch_causes": {
+          "boundary_assignment": 6
+        },
+        "mismatch_fields": {
+          "close": 1,
+          "open": 2,
+          "trade_count": 6,
+          "volume": 6
+        },
+        "only_candidate": 0,
+        "only_reference": 0,
+        "substantive_mismatches": 6,
+        "volume_only_within_tolerance": 0
+      }
+    },
+    {
+      "bars_emitted": 1441,
+      "bars_reaching_outside_download": 2,
+      "boundary_trades": {
+        "earlier": 13,
+        "later": 0,
+        "other": 0,
+        "unassigned": 0
+      },
+      "emitted_base_volume": "50421.73353",
+      "expected_boundary_trades": 13,
+      "fill_events": 1,
+      "iterations": 447159,
+      "observed_trades": 447159,
+      "orders": 1,
+      "origin_offset_seconds": 30,
+      "rejected": 0,
+      "replay_order_mismatches": 0,
+      "submitted": 1,
+      "trades_received_in_closed_bars": 447159,
+      "unclosed_trades": 0,
+      "vs_source_earlier": {
+        "compared": 1441,
+        "differences": 0,
+        "exact_matches": 1441,
+        "max_within_tolerance_base_volume_delta": "0",
+        "mismatch_causes": {},
+        "mismatch_fields": {},
+        "only_candidate": 0,
+        "only_reference": 0,
+        "substantive_mismatches": 0,
+        "volume_only_within_tolerance": 0
+      },
+      "vs_source_later": {
+        "compared": 1441,
+        "differences": 10,
+        "exact_matches": 1431,
+        "max_within_tolerance_base_volume_delta": "0",
+        "mismatch_causes": {
+          "boundary_assignment": 10
+        },
+        "mismatch_fields": {
+          "close": 3,
+          "high": 1,
+          "open": 1,
+          "trade_count": 10,
+          "volume": 10
+        },
+        "only_candidate": 0,
+        "only_reference": 0,
+        "substantive_mismatches": 10,
+        "volume_only_within_tolerance": 0
+      }
+    }
+  ],
+  "catalog": {
+    "first_trade_equal": true,
+    "last_trade_equal": true,
+    "passed": true,
+    "positional_trade_mismatches": 0,
+    "read_base_volume": "50421.73353",
+    "read_trades": 447159,
+    "source_base_volume": "50421.73353",
+    "source_trades": 447159
+  },
+  "day": "2026-12-23",
+  "instrument": "BTC-USD-PERP.HYPERLIQUID",
+  "native_config": {
+    "build_empty_bars": false,
+    "delay_us": 0,
+    "interval": "left-open",
+    "label": "open"
+  },
+  "nautilus_version": "2.0.0rc11",
+  "pairing": {
+    "contradiction_reasons": {},
+    "contradictory_ids": 0,
+    "duplicate_fills": 0,
+    "duplicate_ids": 0,
+    "equal_order_liquidation_pairs": 0,
+    "fills": 894318,
+    "ids": 447159,
+    "non_book_pairs": 0,
+    "pairs": 447159,
+    "taker_buy": 228536,
+    "taker_sell": 218623,
+    "trades_tied_on_time_block_and_index": 0,
+    "unpaired_ids": 0
+  },
+  "precision": {
+    "price": 1,
+    "size": 5
+  },
+  "symbol": "BTC",
+  "utc_bars_with_changed_open_or_close_in_api_order": 261
+}
