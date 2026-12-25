@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
-  <img alt="0xArchive examples: notebooks that chart the market. Twenty-five API projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
+  <img alt="0xArchive examples: notebooks that chart the market. Twenty-seven API projects on Hyperliquid and Lighter data: candles, funding, books, liquidations, HIP-3, HIP-4. Real output from the liquidation heatmap, funding scanner, HIP-3 dashboard and Lighter live stream notebooks." src="assets/readme/hero-light.png" width="800">
 </picture>
 
 <img alt="Repository baseline: Python 3.10+" src="https://img.shields.io/badge/python_baseline-3.10+-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="notebooks: Jupyter" src="https://img.shields.io/badge/notebooks-Jupyter-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-21C55E?style=flat-square&labelColor=3a3a37"> <img alt="data: Hyperliquid · Lighter" src="https://img.shields.io/badge/data-Hyperliquid_·_Lighter-21C55E?style=flat-square&labelColor=3a3a37">
@@ -11,7 +11,7 @@
 
 </div>
 
-Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty-five API projects include eight Jupyter notebooks, sixteen command-line scripts and a webhook dashboard. Some examples run on a free data sample. Python 3.10 is the repository baseline. Check each project’s README for its minimum version, run instructions and outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
+Export candles and trades as CSV, compare hourly funding across Hyperliquid and Lighter, and measure historical order book depth. The twenty-seven API projects include nine Jupyter notebooks, seventeen command-line scripts and a webhook dashboard. Some examples run on a free data sample. Python 3.10 is the repository baseline. Check each project’s README for its minimum version, run instructions and outputs. Run one as it is, check the output against what you expect, then adapt it into your own pipeline.
 
 ## Start Here
 
@@ -48,6 +48,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [Perps Dashboard Cold Start](perps-dashboard-cold-start/) | Hourly means of funding observations and open interest | Hyperliquid | Any tier for the default window; Python 3.11+ | SQLite history for BTC, ETH and SOL, missing hours and a day-one comparison chart |
 | [Funding Rate History](hyperliquid-funding-rate-history/) | Funding rates and open interest | Hyperliquid | Any tier; Free covers the most recent 30 days | Average funding ranked across 25 perps, a daily heatmap, BTC funding against open interest |
 | [Funding Spreads, Hyperliquid vs Lighter](hyperliquid-lighter-funding-arbitrage/) | Settled funding rates from the venues; candles, prices and order books from 0xArchive | Hyperliquid and Lighter | Any tier; Free covers the most recent 30 days | Funding spread per market after fees, order book cost and price gap, at three position sizes |
+| [Price Gaps, Hyperliquid vs Lighter](perp-spread-lifetime/) | Order books on both venues, one per second | Hyperliquid and Lighter | Any tier; Free covers the most recent 30 days; Python 3.11+ | How often prices cross at $1,000, $10,000 and $100,000 a side, what is left after fees, and how many seconds gaps last |
 | [Lighter Order Book History](lighter-order-book-history/) | Historical L2 books | Lighter | Any tier; Free covers the most recent 30 days | Depth within 10, 25 and 50 bps of mid and quoted spread, by UTC hour |
 | [L4 Wallet Concentration](hyperliquid-l4-order-book/) | L4 orders with wallets | Hyperliquid | Any tier; Free covers the most recent 30 days | Share of near-mid size from the ten largest wallets, snapshot by snapshot |
 | [Liquidation Data and Cascades](hyperliquid-liquidation-data/) | Liquidation fills and candles | Hyperliquid | Any tier; Free covers the most recent 30 days | Daily long and short liquidation notional, cascades and the price move around them |
