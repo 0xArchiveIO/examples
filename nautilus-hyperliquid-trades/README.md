@@ -85,6 +85,7 @@ The downloaded pages and catalog took 266 MB, and a run used about 1.1 GB of mem
 
 - [Second Bars from Trades](../trades-to-second-bars/): 1, 5 and 15-second bars as CSV
 - [Candles to CSV](../hyperliquid-candles-to-csv/): candles from 1 minute to 1 week
+- [Backtest Hyperliquid in Freqtrade, NautilusTrader or Jesse](https://docs.0xarchive.io/recipes/backtest-hyperliquid-freqtrade-nautilus-jesse) shows what each tool can download by itself and what our scripts add.
 - [Trades API reference](https://docs.0xarchive.io/rest-api/trades)
 - [All 0xArchive examples](../)
 
