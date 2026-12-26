@@ -94,3 +94,5 @@ The script also stops if Hyperliquid returns no funding rate for an hour, becaus
 - `output/summary.json`: the figures from the 21-month run
 
 For CSV files, see [candles to CSV](../hyperliquid-candles-to-csv/). For Jesse, see [Hyperliquid history for Jesse](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/jesse-hyperliquid-history).
+
+[Backtest Hyperliquid in Freqtrade, NautilusTrader or Jesse](https://docs.0xarchive.io/recipes/backtest-hyperliquid-freqtrade-nautilus-jesse) shows what each tool can download by itself and what our scripts add.
