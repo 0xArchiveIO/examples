@@ -1,0 +1,111 @@
+{
+  "versions": {
+    "passivbot": "9.0.0",
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "rust": "1.90.0"
+  },
+  "window": {
+    "start_utc": "2026-08-26T00:00:00Z",
+    "end_exclusive_utc": "2026-12-24T00:00:00Z",
+    "days": 120
+  },
+  "credits": {
+    "export_120_days": 72,
+    "export_29_days": 20
+  },
+  "coins": {
+    "BTC": {
+      "observed_candles": 172762,
+      "candles": 172800,
+      "idle_minutes_written": 38
+    },
+    "ETH": {
+      "observed_candles": 172760,
+      "candles": 172800,
+      "idle_minutes_written": 40
+    },
+    "HYPE": {
+      "observed_candles": 172755,
+      "candles": 172800,
+      "idle_minutes_written": 45
+    },
+    "SOL": {
+      "observed_candles": 172759,
+      "candles": 172800,
+      "idle_minutes_written": 41
+    }
+  },
+  "cli": {
+    "default_trailing_martingale_long": {
+      "exit": 0,
+      "exported_days": 120,
+      "cache_rows_per_coin": 171361,
+      "cache_end_utc": "2026-12-23T00:00:00Z",
+      "simulated_minutes_per_coin": 117359,
+      "activation_warmup_minutes": 54000,
+      "history_fetch_warmup_minutes": 60001,
+      "per_coin_history_check_minutes": 43599,
+      "first_simulated_minute_utc": "2026-10-02T12:01:00Z",
+      "last_simulated_minute_utc": "2026-12-22T23:59:00Z"
+    },
+    "ema_anchor_long": {
+      "exit": 0,
+      "exported_days": 120,
+      "cache_rows_per_coin": 171361,
+      "cache_end_utc": "2026-12-23T00:00:00Z",
+      "simulated_minutes_per_coin": 106559,
+      "activation_warmup_minutes": 64800,
+      "history_fetch_warmup_minutes": 64800,
+      "per_coin_history_check_minutes": 62136,
+      "first_simulated_minute_utc": "2026-10-10T00:01:00Z",
+      "last_simulated_minute_utc": "2026-12-22T23:59:00Z"
+    },
+    "without_idle_minutes": {
+      "exit": 1,
+      "exported_days": 120,
+      "cache_rows_per_coin": 171361,
+      "cache_end_utc": "2026-12-23T00:00:00Z",
+      "error": "ValueError: HLCV data has no tradable candles after warmup",
+      "simulated_minutes_per_coin": 0,
+      "kept": {
+        "BTC": {
+          "minutes": 21673,
+          "valid_before_selection": 171323,
+          "start_utc": "2026-10-10T08:20:00Z",
+          "end_utc": "2026-10-25T09:32:00Z"
+        },
+        "ETH": {
+          "minutes": 21673,
+          "valid_before_selection": 171321,
+          "start_utc": "2026-10-10T08:20:00Z",
+          "end_utc": "2026-10-25T09:32:00Z"
+        },
+        "HYPE": {
+          "minutes": 21673,
+          "valid_before_selection": 171316,
+          "start_utc": "2026-10-10T08:20:00Z",
+          "end_utc": "2026-10-25T09:32:00Z"
+        },
+        "SOL": {
+          "minutes": 20142,
+          "valid_before_selection": 171320,
+          "start_utc": "2026-09-26T08:35:00Z",
+          "end_utc": "2026-10-10T08:16:00Z"
+        }
+      }
+    }
+  },
+  "seven_simulated_days": {
+    "default_trailing_martingale_long": {
+      "days_needed": 46,
+      "at_minimum_minutes": 10799,
+      "one_day_short_minutes": 9359
+    },
+    "ema_anchor_long": {
+      "days_needed": 54,
+      "at_minimum_minutes": 11519,
+      "one_day_short_minutes": 10079
+    }
+  }
+}
