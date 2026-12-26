@@ -1,0 +1,66 @@
+{
+  "freqtrade": "2026.11",
+  "strategy": "SampleStrategy",
+  "timeframe": "5m",
+  "window_utc": [
+    "2025-03-23",
+    "2026-12-25"
+  ],
+  "end_exclusive": true,
+  "stake_usdc": 50,
+  "wallet_usdc": 1000,
+  "max_open_trades": 4,
+  "download": {
+    "seconds": 103,
+    "credits": 214
+  },
+  "coins": {
+    "BTC": {
+      "candles_5m": 184877,
+      "candles_1h": 15408,
+      "funding_rates": 15408,
+      "trades": 218,
+      "funding_paid_usdc": 5.137,
+      "missing_5m": 19
+    },
+    "ETH": {
+      "candles_5m": 184878,
+      "candles_1h": 15408,
+      "funding_rates": 15408,
+      "trades": 323,
+      "funding_paid_usdc": 3.618,
+      "missing_5m": 18
+    },
+    "SOL": {
+      "candles_5m": 184875,
+      "candles_1h": 15408,
+      "funding_rates": 15408,
+      "trades": 369,
+      "funding_paid_usdc": 1.289,
+      "missing_5m": 21
+    },
+    "HYPE": {
+      "candles_5m": 184875,
+      "candles_1h": 15408,
+      "funding_rates": 15408,
+      "trades": 529,
+      "funding_paid_usdc": 4.798,
+      "missing_5m": 21
+    }
+  },
+  "with_funding": {
+    "trades": 1439,
+    "funding_paid_usdc": 14.8416
+  },
+  "without_funding_file": {
+    "trades": 1447,
+    "funding_paid_usdc": 0
+  },
+  "mark_price_check": {
+    "days": 29,
+    "coins": 4,
+    "trades": 117,
+    "funding_with_1h_candles_usdc": 0.460653,
+    "funding_with_mark_prices_usdc": 0.460623
+  }
+}
