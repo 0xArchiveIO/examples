@@ -1,0 +1,7 @@
+data/
+run-*/
+.venv/
+.empty-home/
+__pycache__/
+.env
+.env.*
