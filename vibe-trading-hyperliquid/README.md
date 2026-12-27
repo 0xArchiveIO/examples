@@ -89,3 +89,5 @@ Vibe-Trading recognizes perps by names ending in `-USDT-PERP`, so the example us
 - `test_example.py`: offline tests, run with `python -m unittest -v`
 
 To look at funding on its own, see [Hyperliquid funding rate history](../hyperliquid-funding-rate-history/).
+
+[Backtest Hyperliquid in Freqtrade, NautilusTrader or Jesse](https://docs.0xarchive.io/recipes/backtest-hyperliquid-freqtrade-nautilus-jesse) shows what each tool can download by itself and what our scripts add.
