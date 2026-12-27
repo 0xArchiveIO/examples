@@ -108,3 +108,5 @@ The export stops just before the `--end` date, so this one's last day is Novembe
 - `output/summary.json`: candle counts, credits and backtest results
 
 For other formats, see [candles to CSV](../hyperliquid-candles-to-csv/).
+
+[Backtest Hyperliquid in Freqtrade, NautilusTrader or Jesse](https://docs.0xarchive.io/recipes/backtest-hyperliquid-freqtrade-nautilus-jesse) shows what each tool can download by itself and what our scripts add.
