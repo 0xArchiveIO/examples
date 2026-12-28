@@ -15,7 +15,7 @@ Export candles and trades as CSV, compare hourly funding across Hyperliquid and 
 
 ## Start Here
 
-Run [BSE on a Real BTC Day](bse-real-btc-day/), [AlphaPilot Turtle](alphapilot-turtle/), [Order Book Features](orderbook-features/), [Order Book Replay Book](hyperliquid-order-book-replay-book/) or [Crypto Anomaly Detection](crypto-anomaly-detection/) without an account. For the API projects:
+Run [BSE on a Real BTC Day](bse-real-btc-day/), [AlphaPilot Turtle](alphapilot-turtle/), [Order Book Features](orderbook-features/), [Order Book Replay Book](hyperliquid-order-book-replay-book/), [Crypto Anomaly Detection](crypto-anomaly-detection/) or [Declustering with pyextremes](pyextremes-declustering/) without an account. For the API projects:
 
 1. Create an account at [0xArchive signup](https://www.0xarchive.io/signup).
 2. Copy an API key from the dashboard.
@@ -67,6 +67,7 @@ export OXARCHIVE_API_KEY=0xa_your_api_key
 | [AlphaPilot Turtle](alphapilot-turtle/) | BTC minute candles rolled into complete hours | Hyperliquid | Free sample, no API key | Daily equity and trading costs |
 | [Order Book Replay Book](hyperliquid-order-book-replay-book/) | One hour of L4 snapshots and order changes, top 10 levels | Hyperliquid | Free sample, no API key | A Jupyter Book that rebuilds BTC's book order by order and matches the next snapshot on all 60,922 orders |
 | [Crypto Anomaly Detection](crypto-anomaly-detection/) | One-minute BTC candles | Hyperliquid and Lighter | Free sample, no API key; Python 3.11+ | How many planted price moves PySAD catches on each exchange alone, and on the gap between their one-minute returns |
+| [Declustering with pyextremes](pyextremes-declustering/) | BTC liquidation fills per minute | Hyperliquid | Free sample, no API key; Python 3.11+ | How many peaks are left as the declustering window grows from 1 minute to 24 hours, with and without de-trending |
 
 To simulate BTC orders against stored 20-level Hyperliquid L2 books, see [hyperliquid-backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-backtest) in the 0xarchive-quant repo.
 
@@ -270,6 +271,6 @@ python3 plot_run.py
 
 - Python 3.10+
 - Jupyter Notebook for `.ipynb` files
-- An 0xArchive API key except for BSE, AlphaPilot, Order Book Features, the Order Book Replay Book and Crypto Anomaly Detection
+- An 0xArchive API key except for BSE, AlphaPilot, Order Book Features, the Order Book Replay Book, Crypto Anomaly Detection and Declustering with pyextremes
 
 No notebook should require secrets in source control. Keep API keys in local `.env` files only.
