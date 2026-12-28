@@ -37,7 +37,7 @@ jobs:
 
           warnings.simplefilter('error', DuplicateCellId)
           warnings.simplefilter('error', MissingIDFieldWarning)
-          files = subprocess.check_output(['git', 'ls-files', '-z', '*.ipynb', '*.py', '*.js'])
+          files = subprocess.check_output(['git', 'ls-files', '-z', '*.ipynb', '*.py', '*.js', '*.mjs', '*.cjs'])
           for name in files.decode().split('\0')[:-1]:
               path = Path(name)
               if path.suffix == '.ipynb':
