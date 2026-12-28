@@ -6,11 +6,11 @@ from unittest.mock import Mock
 from dashboard import HOUR, SCHEMA, change, sync, utc
 
 
-def page(*hours):
+def page(*hours, venue="hyperliquid"):
     return {
         "success": True,
         "data": [dict(timestamp=utc(t * HOUR), symbol="BTC", open_interest="10") for t in hours],
-        "meta": dict(venue="hyperliquid", symbol="BTC", count=len(hours), has_more=False),
+        "meta": dict(venue=venue, symbol="BTC", count=len(hours), has_more=False),
     }
 
 
@@ -21,8 +21,16 @@ class SyncTests(unittest.TestCase):
         self.db.execute(SCHEMA)
         self.api = Mock()
 
-    def read(self, start, end):
-        return sync(self.db, self.api, "BTC", "openinterest", start * HOUR, end * HOUR)
+    def read(self, start, end, venue="hyperliquid"):
+        return sync(self.db, self.api, venue, "BTC", "openinterest", start * HOUR, end * HOUR)
+
+    def test_lighter_uses_its_own_route_and_rejects_the_other_venue(self):
+        self.api.get.return_value = page(0, venue="lighter")
+        self.assertEqual(set(self.read(0, 1, "lighter")), {0})
+        self.assertEqual(self.api.get.call_args.args[0], "/v1/lighter/openinterest/BTC")
+        self.api.get.return_value = page(1)
+        with self.assertRaises(ValueError):
+            self.read(1, 2, "lighter")
 
     def test_hole_then_restart_then_new_hour(self):
         self.api.get.side_effect = [page(0, 2), page(1), page(3)]

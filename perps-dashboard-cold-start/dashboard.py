@@ -1,6 +1,7 @@
-"""Backfill Hyperliquid perpetuals, then request only absent UTC hours.
+"""Backfill Hyperliquid or Lighter perpetuals, then request only absent UTC hours.
 
 python dashboard.py
+python dashboard.py --venue lighter
 python dashboard.py --end 2026-12-21
 """
 import argparse
@@ -17,6 +18,8 @@ import oxa
 HOUR = 3_600_000
 DAY = 24 * HOUR
 MARKETS = ('BTC', 'ETH', 'SOL')
+# What open_interest counts on each venue: https://docs.0xarchive.io/rest-api/open-interest
+VENUES = {'hyperliquid': 'coins, both sides', 'lighter': 'US dollars, one side'}
 SERIES = {'funding': ('funding_rate', 14), 'openinterest': ('open_interest', 8)}
 SCHEMA = '''CREATE TABLE IF NOT EXISTS hourly (
     symbol TEXT NOT NULL, series TEXT NOT NULL, hour_ms INTEGER NOT NULL,
@@ -39,13 +42,13 @@ def missing_ranges(start, end, stored):
         yield left, end
 
 
-def fetch(api, symbol, series, start, end):
+def fetch(api, venue, symbol, series, start, end):
     # Even the longest gap (14 days) fits in a single 1,000-row page.
     params = dict(start=start, end=end - 1, interval='1h', limit=1000)
-    body = api.get(f'/v1/hyperliquid/{series}/{symbol}', params)
+    body = api.get(f'/v1/{venue}/{series}/{symbol}', params)
     rows, meta = body['data'], body['meta']
     if (body.get('success') is not True or not isinstance(rows, list)
-            or meta.get('venue') != 'hyperliquid' or meta.get('symbol') != symbol
+            or meta.get('venue') != venue or meta.get('symbol') != symbol
             or meta.get('has_more') is not False or meta.get('next_cursor')
             or meta.get('count') != len(rows)):
         raise ValueError(f'Incomplete or unexpected page for {symbol} {series}')
@@ -64,13 +67,13 @@ def fetch(api, symbol, series, start, end):
     return values
 
 
-def sync(db, api, symbol, series, start, end):
+def sync(db, api, venue, symbol, series, start, end):
     stored = db.execute('''SELECT hour_ms, value FROM hourly
                            WHERE symbol=? AND series=? AND hour_ms>=? AND hour_ms<?''',
                         (symbol, series, start, end))
     values = {hour: Decimal(value) for hour, value in stored}
     for left, right in missing_ranges(start, end, values):
-        batch = fetch(api, symbol, series, left, right)
+        batch = fetch(api, venue, symbol, series, left, right)
         # Commit each validated range. A restart can resume after a later failure.
         with db:
             db.executemany('INSERT INTO hourly VALUES (?, ?, ?, ?)',
@@ -87,7 +90,7 @@ def change(oi, end):
     return round(float(100 * (oi[latest] - before) / before), 2)
 
 
-def backfill(db, api, end):
+def backfill(db, api, end, venue):
     db.execute(SCHEMA)
     initial = db.total_changes
     markets = {}
@@ -95,7 +98,7 @@ def backfill(db, api, end):
         market = markets[symbol] = {}
         for series, (field, days) in SERIES.items():
             start = end - days * DAY
-            values = sync(db, api, symbol, series, start, end)
+            values = sync(db, api, venue, symbol, series, start, end)
             gaps = [utc(t) for t in range(start, end, HOUR) if t not in values]
             day_one = {t: v for t, v in values.items() if t >= end - DAY}
             market[field] = dict(start=utc(start), days=days, expected_hours=days * 24,
@@ -104,7 +107,7 @@ def backfill(db, api, end):
                 market[field]['change_24h_pct'] = change(values, end)
                 market[field]['last_day_only_change_24h_pct'] = change(day_one, end)
             print(f'{symbol} {field}: {len(values)}/{days * 24} hours, {len(gaps)} missing')
-    return dict(venue='hyperliquid', interval='1h', end_exclusive=utc(end), markets=markets,
+    return dict(venue=venue, interval='1h', open_interest_unit=VENUES[venue], end_exclusive=utc(end), markets=markets,
                 inserted=db.total_changes - initial, requests=api.fetched,
                 estimated_credits=api.fresh_credits)
 
@@ -143,29 +146,31 @@ def chart(report, path):
             n = series[key]
             ax.barh(y - dy, scale * n, height=.045, left=.04, color=color)
             text(.055 + scale * n, y - dy, f'{n}h', 16, bold=True)
-    text(.04, .05, f'0xArchive  ·  Hyperliquid  ·  Through {day:%b %d, %Y} UTC', 14, '#50555a')
+    text(.04, .05, f"0xArchive  ·  {report['venue'].title()}  ·  Through {day:%b %d, %Y} UTC", 14, '#50555a')
     fig.savefig(path, dpi=200, pad_inches=0)
     plt.close(fig)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--venue', choices=VENUES, default='hyperliquid')
     parser.add_argument('--end', help='Exclusive date YYYY-MM-DD (default: today UTC)')
     args = parser.parse_args()
     _, end = oxa.window(14, args.end)
-    data = Path('data')
-    data.mkdir(exist_ok=True)
+    # Lighter gets its own folder, so one venue's rows never fill the other's gaps.
+    data = Path('data') if args.venue == 'hyperliquid' else Path('data') / args.venue
+    data.mkdir(parents=True, exist_ok=True)
     # SQLite is the persistent cache. Never replay an old response for a gap.
     with TemporaryDirectory(dir=data) as tmp, closing(sqlite3.connect(data / 'perps.sqlite')) as db:
         api = oxa.Client(cache_dir=tmp)
         with api.session:
-            report = backfill(db, api, end)
+            report = backfill(db, api, end, args.venue)
         chart(report, Path(tmp) / 'startup.png')
         (Path(tmp) / 'summary.json').write_text(json.dumps(report, indent=2) + '\n')
         for name in ('startup.png', 'summary.json'):
             (Path(tmp) / name).replace(data / name)
     print(f"{report['inserted']} inserted, {report['requests']} requests, "
-          f"{report['estimated_credits']} estimated credits. See data/summary.json for gaps.")
+          f"{report['estimated_credits']} estimated credits. See {data / 'summary.json'} for gaps.")
 
 
 if __name__ == '__main__':

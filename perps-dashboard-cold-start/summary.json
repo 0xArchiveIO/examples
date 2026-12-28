@@ -1,6 +1,7 @@
 {
   "venue": "hyperliquid",
   "interval": "1h",
+  "open_interest_unit": "coins, both sides",
   "end_exclusive": "2026-12-21T00:00:00Z",
   "markets": {
     "BTC": {
