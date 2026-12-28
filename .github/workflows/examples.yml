@@ -1,0 +1,84 @@
+name: Examples
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  examples-required:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.14'
+      - name: Validate notebooks and source syntax without running examples
+        run: |
+          python -m pip install --only-binary=:all: nbformat==5.11.1
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import subprocess
+          import warnings
+
+          import nbformat
+          from nbformat.warnings import DuplicateCellId, MissingIDFieldWarning
+
+          warnings.simplefilter('error', DuplicateCellId)
+          warnings.simplefilter('error', MissingIDFieldWarning)
+          files = subprocess.check_output(['git', 'ls-files', '-z', '*.ipynb', '*.py', '*.js'])
+          for name in files.decode().split('\0')[:-1]:
+              path = Path(name)
+              if path.suffix == '.ipynb':
+                  nbformat.validate(json.loads(path.read_bytes()))
+              elif path.suffix == '.py':
+                  compile(path.read_bytes(), name, 'exec')
+              else:
+                  subprocess.run(['node', '--check', name], check=True)
+              print(f'Validated {name}')
+          PY
+      - name: Run each example's offline tests in a clean environment
+        env:
+          MPLBACKEND: Agg
+          PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+        run: |
+          shopt -s globstar nullglob
+          checked=0
+          for example in */; do
+            tests=("$example"**/test_*.py "$example"**/*_test.py)
+            if (( ${#tests[@]} == 0 )); then continue; fi
+            echo "::group::$example"
+            venv="$RUNNER_TEMP/example-tests/${example%/}"
+            python -m venv "$venv"
+            requirements=()
+            if [[ -f "${example}requirements.txt" ]]; then
+              requirements=(-r "${example}requirements.txt")
+            fi
+            case "$example" in
+              orderbook-features/) requirements+=(pyarrow) ;;
+              vibe-trading-hyperliquid/) requirements+=(pandas) ;;
+            esac
+            "$venv/bin/python" -m pip install --only-binary=:all: pytest "${requirements[@]}"
+            (
+              cd "$example"
+              unset OXA_API_KEY OXARCHIVE_API_KEY ZEROXARCHIVE_API_KEY API_KEY
+              # Dependencies are installed above; tests have no network route.
+              sudo --preserve-env=MPLBACKEND,PYTEST_DISABLE_PLUGIN_AUTOLOAD unshare --net -- \
+                setpriv --reuid="$(id -u)" --regid="$(id -g)" --clear-groups -- \
+                "$venv/bin/python" -m pytest -q -p no:cacheprovider
+            )
+            echo '::endgroup::'
+            checked=$((checked + 1))
+          done
+          test "$checked" -gt 0
