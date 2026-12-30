@@ -35,13 +35,13 @@ python dashboard.py --venue lighter
 
 This loads the same three markets and lookbacks from Lighter mainnet. The database, chart and summary go to `data/lighter/`, separate from the Hyperliquid ones.
 
-The [recorded Lighter run](summary-lighter.json) ends at midnight UTC on December 28, 2026, and all three markets had every requested hour. This is their mean open interest during the 23:00 UTC hour on two days:
+The [recorded Lighter run](summary-lighter.json) ends at midnight UTC on December 28, 2026, and all three markets had every requested hour. This is their mean open interest, in millions of US dollars, during the 23:00 UTC hour on two days:
 
 | Market | Dec 26 | Dec 27 | Change |
 | --- | ---: | ---: | ---: |
-| BTC | $98.10M | $115.15M | +17.38% |
-| ETH | $69.79M | $70.04M | +0.37% |
-| SOL | $6.46M | $6.19M | -4.21% |
+| BTC | 98.10 | 115.15 | +17.38% |
+| ETH | 69.79 | 70.04 | +0.37% |
+| SOL | 6.46 | 6.19 | -4.21% |
 
 - **Open interest is in US dollars and counts one side.** Hyperliquid’s is in coins and counts both. To compare them, [halve Hyperliquid’s figure and multiply by the mark price](https://docs.0xarchive.io/rest-api/open-interest), which this script doesn’t store. A change in dollars includes price moves: BTC’s hourly mean mark price fell 0.16% between those two hours.
 - **Funding is a fraction, and positive means longs pay shorts.** As percentages rounded to four decimals, all 1,008 values from December 14 to 27 matched Lighter’s own funding history.
