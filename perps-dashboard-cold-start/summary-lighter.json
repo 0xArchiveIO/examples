@@ -1,0 +1,71 @@
+{
+  "venue": "lighter",
+  "interval": "1h",
+  "open_interest_unit": "US dollars, one side",
+  "end_exclusive": "2026-12-28T00:00:00Z",
+  "markets": {
+    "BTC": {
+      "funding_rate": {
+        "start": "2026-12-14T00:00:00Z",
+        "days": 14,
+        "expected_hours": 336,
+        "hours": 336,
+        "last_day_hours": 24,
+        "missing_utc": []
+      },
+      "open_interest": {
+        "start": "2026-12-20T00:00:00Z",
+        "days": 8,
+        "expected_hours": 192,
+        "hours": 192,
+        "last_day_hours": 24,
+        "missing_utc": [],
+        "change_24h_pct": 17.38,
+        "last_day_only_change_24h_pct": null
+      }
+    },
+    "ETH": {
+      "funding_rate": {
+        "start": "2026-12-14T00:00:00Z",
+        "days": 14,
+        "expected_hours": 336,
+        "hours": 336,
+        "last_day_hours": 24,
+        "missing_utc": []
+      },
+      "open_interest": {
+        "start": "2026-12-20T00:00:00Z",
+        "days": 8,
+        "expected_hours": 192,
+        "hours": 192,
+        "last_day_hours": 24,
+        "missing_utc": [],
+        "change_24h_pct": 0.37,
+        "last_day_only_change_24h_pct": null
+      }
+    },
+    "SOL": {
+      "funding_rate": {
+        "start": "2026-12-14T00:00:00Z",
+        "days": 14,
+        "expected_hours": 336,
+        "hours": 336,
+        "last_day_hours": 24,
+        "missing_utc": []
+      },
+      "open_interest": {
+        "start": "2026-12-20T00:00:00Z",
+        "days": 8,
+        "expected_hours": 192,
+        "hours": 192,
+        "last_day_hours": 24,
+        "missing_utc": [],
+        "change_24h_pct": -4.21,
+        "last_day_only_change_24h_pct": null
+      }
+    }
+  },
+  "inserted": 1584,
+  "requests": 6,
+  "estimated_credits": 6
+}
