@@ -46,6 +46,40 @@ This script keeps the dollar size of the position fixed and leaves out order boo
 
 It also writes `output/spread_persistence.png`, a histogram of how long the same venue's rate stayed higher, and `output/summary.json` with the figures for every market.
 
+## What the widest spreads paid a week later
+
+Every seven days, `spread_payoff.py` ranks the shared markets by the gap between the funding rates both venues just settled and takes the ten widest, with ties in alphabetical order. It models a short on the venue with the higher rate and a long of the same dollar size on the other, then adds up the next 168 hourly settlements.
+
+From January 5 to December 21, 2026, that made 51 starts at 00:00 UTC on Mondays and 510 pairs. The table shows funding before fees and order book costs. Changes in the price gap between venues can raise or lower the return but are not included. The medians and the fee threshold are in bps of one leg:
+
+| Smallest open interest on each venue | Median if the gap held | Median paid | Paid more than 9 | Paid below zero |
+| --- | ---: | ---: | ---: | ---: |
+| $1M | 32.6 | 3.8 | 35% | 34% |
+| None | 107.6 | 14.5 | 58% | 24% |
+
+Nine basis points is the fee for the Hyperliquid leg, in and out, with Lighter Standard at zero. `--fee-bps` changes it.
+
+```bash
+# Last four weeks: about 8 minutes and 200 credits, fits Free
+python spread_payoff.py
+
+# Last four weeks with no open interest limit, no key needed
+python spread_payoff.py --min-oi 0
+
+# The table's first row: about 90 minutes and 1,600 credits, needs a Build key
+python spread_payoff.py --start 2026-01-05 --end 2026-12-29
+
+# The table's second row: about as long, no key needed
+python spread_payoff.py --start 2026-01-05 --end 2026-12-29 --min-oi 0
+```
+
+- **Markets.** The 98 contracts active on both venues on December 31, 2026, so earlier delistings are missing. A rerun uses the markets active that day. Unlike the other two scripts, it matches names such as `kPEPE` and `1000PEPE`.
+- **Complete weeks.** A market counts at a start only if both venues settled every hour of the following week. In 2026 this changed none of the picks. A start with fewer than ten markets is skipped.
+- **Open interest.** The latest hourly reading on each venue in the 72 hours before the start. Without dates, the first start looks back less, to stay inside the 30 days a Free key can read.
+- **`--rank-hours`.** Ranks and picks sides by the average gap over more hours. `--top` and `--days-held` change the number of pairs and the holding time.
+
+Every pair is in `output/spread_payoff.json`. The sections below cover the other two scripts.
+
 ## Options
 
 ```bash

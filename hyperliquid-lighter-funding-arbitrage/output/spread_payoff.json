@@ -1,0 +1,3991 @@
+{
+  "window": [
+    "2026-01-05T00:00+00:00",
+    "2026-12-29T00:00+00:00"
+  ],
+  "top": 10,
+  "days_held": 7,
+  "min_oi_usd": 1000000,
+  "fee_bps": 9,
+  "rank_hours": 1,
+  "starts": 51,
+  "skipped_starts": 0,
+  "picks": 510,
+  "eligible_per_start": {
+    "min": 17,
+    "median": 24,
+    "max": 40
+  },
+  "median_showed_bps": 32.637528,
+  "median_paid_bps": 3.792057,
+  "mean_paid_bps": 6.4462529862745095,
+  "share_above_fee": 0.35294117647058826,
+  "share_below_zero": 0.3411764705882353,
+  "contracts": {
+    "0G": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "0G",
+      "lighter_market_id": 84
+    },
+    "2Z": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "2Z",
+      "lighter_market_id": 88
+    },
+    "AAVE": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "AAVE",
+      "lighter_market_id": 27
+    },
+    "ADA": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ADA",
+      "lighter_market_id": 39
+    },
+    "AERO": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "AERO",
+      "lighter_market_id": 65
+    },
+    "ALGO": {
+      "first_paired_settlement_in_read": "2026-12-07T22:00+00:00",
+      "lighter_symbol": "ALGO",
+      "lighter_market_id": 15796
+    },
+    "APT": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "APT",
+      "lighter_market_id": 31
+    },
+    "ARB": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ARB",
+      "lighter_market_id": 50
+    },
+    "ASTER": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ASTER",
+      "lighter_market_id": 83
+    },
+    "AVAX": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "AVAX",
+      "lighter_market_id": 9
+    },
+    "AVNT": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "AVNT",
+      "lighter_market_id": 82
+    },
+    "AXS": {
+      "first_paired_settlement_in_read": "2026-01-23T18:00+00:00",
+      "lighter_symbol": "AXS",
+      "lighter_market_id": 131
+    },
+    "AZTEC": {
+      "first_paired_settlement_in_read": "2026-02-12T09:00+00:00",
+      "lighter_symbol": "AZTEC",
+      "lighter_market_id": 144
+    },
+    "BCH": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "BCH",
+      "lighter_market_id": 58
+    },
+    "BERA": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "BERA",
+      "lighter_market_id": 20
+    },
+    "BIO": {
+      "first_paired_settlement_in_read": "2026-05-11T21:00+00:00",
+      "lighter_symbol": "BIO",
+      "lighter_market_id": 171
+    },
+    "BNB": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "BNB",
+      "lighter_market_id": 25
+    },
+    "BTC": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "BTC",
+      "lighter_market_id": 1
+    },
+    "CASHCAT": {
+      "first_paired_settlement_in_read": "2026-08-06T17:00+00:00",
+      "lighter_symbol": "CASHCAT",
+      "lighter_market_id": 221
+    },
+    "CC": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "CC",
+      "lighter_market_id": 101
+    },
+    "CHIP": {
+      "first_paired_settlement_in_read": "2026-04-22T03:00+00:00",
+      "lighter_symbol": "CHIP",
+      "lighter_market_id": 163
+    },
+    "CRV": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "CRV",
+      "lighter_market_id": 36
+    },
+    "DASH": {
+      "first_paired_settlement_in_read": "2026-01-22T16:00+00:00",
+      "lighter_symbol": "DASH",
+      "lighter_market_id": 127
+    },
+    "DOGE": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "DOGE",
+      "lighter_market_id": 3
+    },
+    "DOT": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "DOT",
+      "lighter_market_id": 11
+    },
+    "DYDX": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "DYDX",
+      "lighter_market_id": 62
+    },
+    "EIGEN": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "EIGEN",
+      "lighter_market_id": 49
+    },
+    "ENA": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ENA",
+      "lighter_market_id": 29
+    },
+    "ETH": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ETH",
+      "lighter_market_id": 0
+    },
+    "ETHFI": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ETHFI",
+      "lighter_market_id": 64
+    },
+    "FARTCOIN": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "FARTCOIN",
+      "lighter_market_id": 21
+    },
+    "FIL": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "FIL",
+      "lighter_market_id": 103
+    },
+    "GMX": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "GMX",
+      "lighter_market_id": 61
+    },
+    "GRAM": {
+      "first_paired_settlement_in_read": "2026-07-02T10:00+00:00",
+      "lighter_symbol": "GRAM",
+      "lighter_market_id": 12
+    },
+    "GRASS": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "GRASS",
+      "lighter_market_id": 52
+    },
+    "HBAR": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "HBAR",
+      "lighter_market_id": 59
+    },
+    "HYPE": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "HYPE",
+      "lighter_market_id": 24
+    },
+    "ICP": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ICP",
+      "lighter_market_id": 102
+    },
+    "INJ": {
+      "first_paired_settlement_in_read": "2026-11-30T18:00+00:00",
+      "lighter_symbol": "INJ",
+      "lighter_market_id": 14072
+    },
+    "JTO": {
+      "first_paired_settlement_in_read": "2026-02-05T20:00+00:00",
+      "lighter_symbol": "JTO",
+      "lighter_market_id": 134
+    },
+    "JUP": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "JUP",
+      "lighter_market_id": 26
+    },
+    "KAITO": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "KAITO",
+      "lighter_market_id": 33
+    },
+    "LDO": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "LDO",
+      "lighter_market_id": 46
+    },
+    "LINEA": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "LINEA",
+      "lighter_market_id": 76
+    },
+    "LINK": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "LINK",
+      "lighter_market_id": 8
+    },
+    "LIT": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "LIT",
+      "lighter_market_id": 120
+    },
+    "LTC": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "LTC",
+      "lighter_market_id": 35
+    },
+    "MEGA": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "MEGA",
+      "lighter_market_id": 94
+    },
+    "MET": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "MET",
+      "lighter_market_id": 95
+    },
+    "MNT": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "MNT",
+      "lighter_market_id": 63
+    },
+    "MON": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "MON",
+      "lighter_market_id": 91
+    },
+    "MORPHO": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "MORPHO",
+      "lighter_market_id": 68
+    },
+    "NEAR": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "NEAR",
+      "lighter_market_id": 10
+    },
+    "ONDO": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ONDO",
+      "lighter_market_id": 38
+    },
+    "OP": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "OP",
+      "lighter_market_id": 55
+    },
+    "PAXG": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "PAXG",
+      "lighter_market_id": 48
+    },
+    "PENDLE": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "PENDLE",
+      "lighter_market_id": 37
+    },
+    "PENGU": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "PENGU",
+      "lighter_market_id": 47
+    },
+    "POL": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "POL",
+      "lighter_market_id": 14
+    },
+    "PONS": {
+      "first_paired_settlement_in_read": "2026-09-02T18:00+00:00",
+      "lighter_symbol": "PONS",
+      "lighter_market_id": 231
+    },
+    "POPCAT": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "POPCAT",
+      "lighter_market_id": 23
+    },
+    "PUMP": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "PUMP",
+      "lighter_market_id": 45
+    },
+    "PYTH": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "PYTH",
+      "lighter_market_id": 78
+    },
+    "S": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "S",
+      "lighter_market_id": 40
+    },
+    "SEI": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "SEI",
+      "lighter_market_id": 32
+    },
+    "SKR": {
+      "first_paired_settlement_in_read": "2026-01-23T18:00+00:00",
+      "lighter_symbol": "SKR",
+      "lighter_market_id": 130
+    },
+    "SKY": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "SKY",
+      "lighter_market_id": 79
+    },
+    "SOL": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "SOL",
+      "lighter_market_id": 2
+    },
+    "SPX": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "SPX",
+      "lighter_market_id": 42
+    },
+    "STABLE": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "STABLE",
+      "lighter_market_id": 118
+    },
+    "STBL": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "STBL",
+      "lighter_market_id": 85
+    },
+    "STRK": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "STRK",
+      "lighter_market_id": 104
+    },
+    "SUI": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "SUI",
+      "lighter_market_id": 16
+    },
+    "SYRUP": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "SYRUP",
+      "lighter_market_id": 44
+    },
+    "TAO": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "TAO",
+      "lighter_market_id": 13
+    },
+    "TIA": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "TIA",
+      "lighter_market_id": 67
+    },
+    "TRUMP": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "TRUMP",
+      "lighter_market_id": 15
+    },
+    "TRX": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "TRX",
+      "lighter_market_id": 43
+    },
+    "UNI": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "UNI",
+      "lighter_market_id": 30
+    },
+    "USELESS": {
+      "first_paired_settlement_in_read": "2026-09-08T17:00+00:00",
+      "lighter_symbol": "USELESS",
+      "lighter_market_id": 66
+    },
+    "VIRTUAL": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "VIRTUAL",
+      "lighter_market_id": 41
+    },
+    "VVV": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "VVV",
+      "lighter_market_id": 69
+    },
+    "WIF": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "WIF",
+      "lighter_market_id": 5
+    },
+    "WLD": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "WLD",
+      "lighter_market_id": 6
+    },
+    "WLFI": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "WLFI",
+      "lighter_market_id": 72
+    },
+    "XLM": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "XLM",
+      "lighter_market_id": 119
+    },
+    "XMR": {
+      "first_paired_settlement_in_read": "2026-01-15T09:00+00:00",
+      "lighter_symbol": "XMR",
+      "lighter_market_id": 77
+    },
+    "XPL": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "XPL",
+      "lighter_market_id": 71
+    },
+    "XRP": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "XRP",
+      "lighter_market_id": 7
+    },
+    "XTEN": {
+      "first_paired_settlement_in_read": "2026-10-27T07:00+00:00",
+      "lighter_symbol": "XTEN",
+      "lighter_market_id": 5628
+    },
+    "ZEC": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ZEC",
+      "lighter_market_id": 90
+    },
+    "ZK": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ZK",
+      "lighter_market_id": 56
+    },
+    "ZORA": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ZORA",
+      "lighter_market_id": 53
+    },
+    "ZRO": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "ZRO",
+      "lighter_market_id": 60
+    },
+    "kBONK": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "1000BONK",
+      "lighter_market_id": 18
+    },
+    "kFLOKI": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "1000FLOKI",
+      "lighter_market_id": 19
+    },
+    "kPEPE": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "1000PEPE",
+      "lighter_market_id": 4
+    },
+    "kSHIB": {
+      "first_paired_settlement_in_read": "2026-01-05T00:00+00:00",
+      "lighter_symbol": "1000SHIB",
+      "lighter_market_id": 17
+    }
+  },
+  "by_start": [
+    {
+      "date": "2026-01-05T00:00+00:00",
+      "eligible": 40,
+      "picks": [
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 103.32,
+          "paid_bps": 75.786749
+        },
+        {
+          "symbol": "TRUMP",
+          "short": "hyperliquid",
+          "showed_bps": 90.597864,
+          "paid_bps": -32.217382
+        },
+        {
+          "symbol": "TAO",
+          "short": "hyperliquid",
+          "showed_bps": 68.04,
+          "paid_bps": 7.675679
+        },
+        {
+          "symbol": "SYRUP",
+          "short": "hyperliquid",
+          "showed_bps": 48.970992,
+          "paid_bps": -20.506033
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 32.921616,
+          "paid_bps": 17.705451
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 17.019072,
+          "paid_bps": -4.870466
+        },
+        {
+          "symbol": "LDO",
+          "short": "lighter",
+          "showed_bps": 13.102152,
+          "paid_bps": -0.337466
+        },
+        {
+          "symbol": "UNI",
+          "short": "hyperliquid",
+          "showed_bps": 12.964392,
+          "paid_bps": 8.382185
+        },
+        {
+          "symbol": "PUMP",
+          "short": "hyperliquid",
+          "showed_bps": 5.546184,
+          "paid_bps": -17.894787
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 4.6914,
+          "paid_bps": 12.041921
+        }
+      ],
+      "median_showed_bps": 24.970344,
+      "median_paid_bps": 3.6691065
+    },
+    {
+      "date": "2026-01-12T00:00+00:00",
+      "eligible": 34,
+      "picks": [
+        {
+          "symbol": "TRUMP",
+          "short": "lighter",
+          "showed_bps": 93.374736,
+          "paid_bps": -15.301006
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 89.88,
+          "paid_bps": 13.260655
+        },
+        {
+          "symbol": "APT",
+          "short": "lighter",
+          "showed_bps": 51.019248,
+          "paid_bps": 18.852899
+        },
+        {
+          "symbol": "AVAX",
+          "short": "lighter",
+          "showed_bps": 49.795872,
+          "paid_bps": 16.392738
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 40.60896,
+          "paid_bps": 14.878092
+        },
+        {
+          "symbol": "BCH",
+          "short": "lighter",
+          "showed_bps": 37.113384,
+          "paid_bps": -4.8252
+        },
+        {
+          "symbol": "WLFI",
+          "short": "lighter",
+          "showed_bps": 33.766992,
+          "paid_bps": -53.620748
+        },
+        {
+          "symbol": "kSHIB",
+          "short": "lighter",
+          "showed_bps": 19.320168,
+          "paid_bps": -61.582868
+        },
+        {
+          "symbol": "PENGU",
+          "short": "lighter",
+          "showed_bps": 19.276152,
+          "paid_bps": 13.796751
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 10.92,
+          "paid_bps": 1.248176
+        }
+      ],
+      "median_showed_bps": 38.861172,
+      "median_paid_bps": 7.2544155
+    },
+    {
+      "date": "2026-01-19T00:00+00:00",
+      "eligible": 36,
+      "picks": [
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 226.475592,
+          "paid_bps": 28.141498
+        },
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 48.06312,
+          "paid_bps": -38.116027
+        },
+        {
+          "symbol": "BERA",
+          "short": "hyperliquid",
+          "showed_bps": 47.994912,
+          "paid_bps": -52.18482
+        },
+        {
+          "symbol": "AVAX",
+          "short": "lighter",
+          "showed_bps": 46.661496,
+          "paid_bps": 41.323948
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 33.055848,
+          "paid_bps": 6.932919
+        },
+        {
+          "symbol": "KAITO",
+          "short": "lighter",
+          "showed_bps": 28.602168,
+          "paid_bps": 113.164862
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 26.881344,
+          "paid_bps": 14.651826
+        },
+        {
+          "symbol": "ASTER",
+          "short": "lighter",
+          "showed_bps": 26.846064,
+          "paid_bps": 8.651628
+        },
+        {
+          "symbol": "LINK",
+          "short": "lighter",
+          "showed_bps": 25.3638,
+          "paid_bps": 10.021212
+        },
+        {
+          "symbol": "ZEC",
+          "short": "lighter",
+          "showed_bps": 23.190216,
+          "paid_bps": 26.963825
+        }
+      ],
+      "median_showed_bps": 30.829007999999998,
+      "median_paid_bps": 12.336519
+    },
+    {
+      "date": "2026-01-26T00:00+00:00",
+      "eligible": 35,
+      "picks": [
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 349.079472,
+          "paid_bps": 25.237823
+        },
+        {
+          "symbol": "STABLE",
+          "short": "lighter",
+          "showed_bps": 286.943664,
+          "paid_bps": 42.644312
+        },
+        {
+          "symbol": "TRUMP",
+          "short": "lighter",
+          "showed_bps": 141.840552,
+          "paid_bps": 83.456367
+        },
+        {
+          "symbol": "DOGE",
+          "short": "lighter",
+          "showed_bps": 96.17916,
+          "paid_bps": 37.468237
+        },
+        {
+          "symbol": "APT",
+          "short": "lighter",
+          "showed_bps": 74.64408,
+          "paid_bps": 61.470418
+        },
+        {
+          "symbol": "PENGU",
+          "short": "lighter",
+          "showed_bps": 74.36184,
+          "paid_bps": 35.975091
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 66.637536,
+          "paid_bps": 41.734836
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 66.285744,
+          "paid_bps": -15.540365
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 65.0622,
+          "paid_bps": 28.901979
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 57.91128,
+          "paid_bps": -12.594745
+        }
+      ],
+      "median_showed_bps": 74.50296,
+      "median_paid_bps": 36.721664000000004
+    },
+    {
+      "date": "2026-02-02T00:00+00:00",
+      "eligible": 33,
+      "picks": [
+        {
+          "symbol": "AVAX",
+          "short": "lighter",
+          "showed_bps": 71.551032,
+          "paid_bps": -0.705549
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 68.121144,
+          "paid_bps": 4.02418
+        },
+        {
+          "symbol": "APT",
+          "short": "lighter",
+          "showed_bps": 66.796632,
+          "paid_bps": 38.64113
+        },
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 64.533,
+          "paid_bps": 9.239706
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 59.252928,
+          "paid_bps": 4.306795
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 54.805632,
+          "paid_bps": -31.510645
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 43.474032,
+          "paid_bps": -3.681713
+        },
+        {
+          "symbol": "BCH",
+          "short": "hyperliquid",
+          "showed_bps": 43.364496,
+          "paid_bps": 43.213034
+        },
+        {
+          "symbol": "kSHIB",
+          "short": "lighter",
+          "showed_bps": 42.777,
+          "paid_bps": 17.587509
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 36.47868,
+          "paid_bps": -12.004099
+        }
+      ],
+      "median_showed_bps": 57.02928,
+      "median_paid_bps": 4.1654875
+    },
+    {
+      "date": "2026-02-09T00:00+00:00",
+      "eligible": 27,
+      "picks": [
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 67.064592,
+          "paid_bps": 44.34473
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 64.38684,
+          "paid_bps": 27.233538
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 57.077328,
+          "paid_bps": 25.28912
+        },
+        {
+          "symbol": "LTC",
+          "short": "lighter",
+          "showed_bps": 41.738928,
+          "paid_bps": -1.684927
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 32.376288,
+          "paid_bps": -1.331786
+        },
+        {
+          "symbol": "DOGE",
+          "short": "lighter",
+          "showed_bps": 23.991576,
+          "paid_bps": 14.318327
+        },
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 17.85,
+          "paid_bps": 11.808546
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 16.68744,
+          "paid_bps": -7.259484
+        },
+        {
+          "symbol": "AAVE",
+          "short": "lighter",
+          "showed_bps": 13.627488,
+          "paid_bps": 9.194721
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 13.012944,
+          "paid_bps": 7.78505
+        }
+      ],
+      "median_showed_bps": 28.183932,
+      "median_paid_bps": 10.5016335
+    },
+    {
+      "date": "2026-02-16T00:00+00:00",
+      "eligible": 30,
+      "picks": [
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 72.183552,
+          "paid_bps": 11.507282
+        },
+        {
+          "symbol": "UNI",
+          "short": "lighter",
+          "showed_bps": 62.816208,
+          "paid_bps": 30.438917
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 48.98124,
+          "paid_bps": -6.859634
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 40.15956,
+          "paid_bps": -4.544194
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 39.871608,
+          "paid_bps": -1.473973
+        },
+        {
+          "symbol": "ENA",
+          "short": "hyperliquid",
+          "showed_bps": 38.836728,
+          "paid_bps": 1.659887
+        },
+        {
+          "symbol": "TRUMP",
+          "short": "hyperliquid",
+          "showed_bps": 31.493616,
+          "paid_bps": 24.274067
+        },
+        {
+          "symbol": "SUI",
+          "short": "lighter",
+          "showed_bps": 30.05688,
+          "paid_bps": -14.317551
+        },
+        {
+          "symbol": "ASTER",
+          "short": "lighter",
+          "showed_bps": 29.20344,
+          "paid_bps": -9.497142
+        },
+        {
+          "symbol": "LTC",
+          "short": "lighter",
+          "showed_bps": 28.398048,
+          "paid_bps": 7.507758
+        }
+      ],
+      "median_showed_bps": 39.354168,
+      "median_paid_bps": 0.09295699999999996
+    },
+    {
+      "date": "2026-02-23T00:00+00:00",
+      "eligible": 25,
+      "picks": [
+        {
+          "symbol": "kBONK",
+          "short": "lighter",
+          "showed_bps": 83.812848,
+          "paid_bps": -20.671359
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 78.12,
+          "paid_bps": 3.832317
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 60.73788,
+          "paid_bps": 2.853279
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 44.52,
+          "paid_bps": 19.386254
+        },
+        {
+          "symbol": "SUI",
+          "short": "hyperliquid",
+          "showed_bps": 39.548208,
+          "paid_bps": 14.464257
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 37.328928,
+          "paid_bps": 6.575251
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 25.95852,
+          "paid_bps": 13.560379
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 25.109952,
+          "paid_bps": 5.78931
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 21.16296,
+          "paid_bps": -1.281719
+        },
+        {
+          "symbol": "DOGE",
+          "short": "lighter",
+          "showed_bps": 20.043912,
+          "paid_bps": 12.997669
+        }
+      ],
+      "median_showed_bps": 38.438568000000004,
+      "median_paid_bps": 6.1822805
+    },
+    {
+      "date": "2026-03-02T00:00+00:00",
+      "eligible": 25,
+      "picks": [
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 163.891224,
+          "paid_bps": -14.601119
+        },
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 102.818352,
+          "paid_bps": 40.810424
+        },
+        {
+          "symbol": "DOGE",
+          "short": "lighter",
+          "showed_bps": 46.917192,
+          "paid_bps": 12.184285
+        },
+        {
+          "symbol": "HYPE",
+          "short": "lighter",
+          "showed_bps": 46.016376,
+          "paid_bps": 1.611686
+        },
+        {
+          "symbol": "PUMP",
+          "short": "hyperliquid",
+          "showed_bps": 44.52,
+          "paid_bps": 1.12808
+        },
+        {
+          "symbol": "BCH",
+          "short": "hyperliquid",
+          "showed_bps": 43.700832,
+          "paid_bps": -14.374142
+        },
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 34.062504,
+          "paid_bps": 15.314321
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 27.716136,
+          "paid_bps": 9.286937
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 26.679408,
+          "paid_bps": -3.914304
+        },
+        {
+          "symbol": "ASTER",
+          "short": "hyperliquid",
+          "showed_bps": 21.0,
+          "paid_bps": 6.708252
+        }
+      ],
+      "median_showed_bps": 44.110416,
+      "median_paid_bps": 4.159969
+    },
+    {
+      "date": "2026-03-09T00:00+00:00",
+      "eligible": 29,
+      "picks": [
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 108.120936,
+          "paid_bps": 28.589242
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 60.467904,
+          "paid_bps": -7.991403
+        },
+        {
+          "symbol": "DOGE",
+          "short": "lighter",
+          "showed_bps": 53.6592,
+          "paid_bps": -0.643716
+        },
+        {
+          "symbol": "SUI",
+          "short": "lighter",
+          "showed_bps": 47.509728,
+          "paid_bps": 24.967014
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 45.69432,
+          "paid_bps": 8.693721
+        },
+        {
+          "symbol": "NEAR",
+          "short": "lighter",
+          "showed_bps": 41.783784,
+          "paid_bps": 4.386346
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 27.68808,
+          "paid_bps": 8.709974
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 25.66368,
+          "paid_bps": 2.127885
+        },
+        {
+          "symbol": "BNB",
+          "short": "hyperliquid",
+          "showed_bps": 24.443832,
+          "paid_bps": -1.980688
+        },
+        {
+          "symbol": "BCH",
+          "short": "lighter",
+          "showed_bps": 22.070664,
+          "paid_bps": 15.067349
+        }
+      ],
+      "median_showed_bps": 43.739052,
+      "median_paid_bps": 6.5400335
+    },
+    {
+      "date": "2026-03-16T00:00+00:00",
+      "eligible": 25,
+      "picks": [
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 57.96,
+          "paid_bps": 19.437062
+        },
+        {
+          "symbol": "TRUMP",
+          "short": "lighter",
+          "showed_bps": 39.220272,
+          "paid_bps": 1.233033
+        },
+        {
+          "symbol": "TAO",
+          "short": "lighter",
+          "showed_bps": 32.833416,
+          "paid_bps": 4.816194
+        },
+        {
+          "symbol": "AAVE",
+          "short": "lighter",
+          "showed_bps": 22.402968,
+          "paid_bps": 2.340153
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 16.334976,
+          "paid_bps": 7.171009
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 10.92,
+          "paid_bps": 19.62635
+        },
+        {
+          "symbol": "ASTER",
+          "short": "hyperliquid",
+          "showed_bps": 9.24,
+          "paid_bps": -3.442765
+        },
+        {
+          "symbol": "DOT",
+          "short": "hyperliquid",
+          "showed_bps": 7.881552,
+          "paid_bps": -5.083343
+        },
+        {
+          "symbol": "ENA",
+          "short": "hyperliquid",
+          "showed_bps": 7.56,
+          "paid_bps": 9.410347
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 6.813408,
+          "paid_bps": 2.34833
+        }
+      ],
+      "median_showed_bps": 13.627488,
+      "median_paid_bps": 3.582262
+    },
+    {
+      "date": "2026-03-23T00:00+00:00",
+      "eligible": 23,
+      "picks": [
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 125.203344,
+          "paid_bps": 6.588786
+        },
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 112.912968,
+          "paid_bps": 33.729236
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 60.74208,
+          "paid_bps": -21.707929
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 42.952392,
+          "paid_bps": 16.787209
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 40.2654,
+          "paid_bps": 8.733476
+        },
+        {
+          "symbol": "DOGE",
+          "short": "lighter",
+          "showed_bps": 31.739232,
+          "paid_bps": 15.421451
+        },
+        {
+          "symbol": "TAO",
+          "short": "lighter",
+          "showed_bps": 30.170448,
+          "paid_bps": 21.269468
+        },
+        {
+          "symbol": "TRX",
+          "short": "hyperliquid",
+          "showed_bps": 28.406616,
+          "paid_bps": -12.767677
+        },
+        {
+          "symbol": "WLFI",
+          "short": "lighter",
+          "showed_bps": 22.668408,
+          "paid_bps": 16.873656
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 21.661584,
+          "paid_bps": 16.892316
+        }
+      ],
+      "median_showed_bps": 36.002316,
+      "median_paid_bps": 16.10433
+    },
+    {
+      "date": "2026-03-30T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 57.990912,
+          "paid_bps": 9.706261
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 51.892008,
+          "paid_bps": 17.738555
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 51.874704,
+          "paid_bps": 3.278053
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 37.200408,
+          "paid_bps": 6.986363
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 29.050392,
+          "paid_bps": -8.758209
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 21.394968,
+          "paid_bps": -10.165228
+        },
+        {
+          "symbol": "AVAX",
+          "short": "lighter",
+          "showed_bps": 20.70516,
+          "paid_bps": -7.847049
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 18.863712,
+          "paid_bps": 3.922061
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 17.138352,
+          "paid_bps": -4.923068
+        },
+        {
+          "symbol": "BCH",
+          "short": "lighter",
+          "showed_bps": 15.202152,
+          "paid_bps": -7.127705
+        }
+      ],
+      "median_showed_bps": 25.222679999999997,
+      "median_paid_bps": -0.8225075
+    },
+    {
+      "date": "2026-04-06T00:00+00:00",
+      "eligible": 25,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 62.679288,
+          "paid_bps": -3.270551
+        },
+        {
+          "symbol": "ZEC",
+          "short": "hyperliquid",
+          "showed_bps": 46.2,
+          "paid_bps": 35.448796
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 28.50372,
+          "paid_bps": -1.505986
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 28.14672,
+          "paid_bps": -14.279276
+        },
+        {
+          "symbol": "LDO",
+          "short": "lighter",
+          "showed_bps": 19.32,
+          "paid_bps": -0.26508
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 14.361312,
+          "paid_bps": -19.479839
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 12.6,
+          "paid_bps": -12.171093
+        },
+        {
+          "symbol": "DOGE",
+          "short": "lighter",
+          "showed_bps": 6.134856,
+          "paid_bps": -0.31394
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 4.854528,
+          "paid_bps": -1.360087
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 3.171504,
+          "paid_bps": -1.943566
+        }
+      ],
+      "median_showed_bps": 16.840656,
+      "median_paid_bps": -1.7247759999999999
+    },
+    {
+      "date": "2026-04-13T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "WLFI",
+          "short": "lighter",
+          "showed_bps": 92.102808,
+          "paid_bps": -20.865311
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 29.4,
+          "paid_bps": 16.05227
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 17.497032,
+          "paid_bps": 7.343965
+        },
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 15.687504,
+          "paid_bps": -0.290404
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 14.53284,
+          "paid_bps": -11.911393
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 11.652816,
+          "paid_bps": 3.454704
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 7.900032,
+          "paid_bps": -8.578233
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 3.478272,
+          "paid_bps": -20.36901
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 2.570736,
+          "paid_bps": -1.57274
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 6.257062
+        }
+      ],
+      "median_showed_bps": 13.092828,
+      "median_paid_bps": -0.9315720000000001
+    },
+    {
+      "date": "2026-04-20T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 163.8,
+          "paid_bps": 15.561728
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 87.359328,
+          "paid_bps": 13.445044
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 81.03312,
+          "paid_bps": 2.347069
+        },
+        {
+          "symbol": "XPL",
+          "short": "hyperliquid",
+          "showed_bps": 79.341864,
+          "paid_bps": 38.134179
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 71.4,
+          "paid_bps": 17.775921
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 68.600448,
+          "paid_bps": 13.158588
+        },
+        {
+          "symbol": "MON",
+          "short": "hyperliquid",
+          "showed_bps": 59.64,
+          "paid_bps": 25.20769
+        },
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 59.133144,
+          "paid_bps": -0.551143
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 42.84,
+          "paid_bps": 1.59
+        },
+        {
+          "symbol": "TAO",
+          "short": "hyperliquid",
+          "showed_bps": 42.105672,
+          "paid_bps": 11.691189
+        }
+      ],
+      "median_showed_bps": 70.000224,
+      "median_paid_bps": 13.301815999999999
+    },
+    {
+      "date": "2026-04-27T00:00+00:00",
+      "eligible": 23,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 122.982048,
+          "paid_bps": -12.113758
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 52.92,
+          "paid_bps": -7.120757
+        },
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 52.329984,
+          "paid_bps": -37.996258
+        },
+        {
+          "symbol": "BNB",
+          "short": "hyperliquid",
+          "showed_bps": 34.44,
+          "paid_bps": -4.894642
+        },
+        {
+          "symbol": "TAO",
+          "short": "hyperliquid",
+          "showed_bps": 32.76,
+          "paid_bps": 2.232802
+        },
+        {
+          "symbol": "VVV",
+          "short": "lighter",
+          "showed_bps": 32.76,
+          "paid_bps": 12.785048
+        },
+        {
+          "symbol": "ASTER",
+          "short": "hyperliquid",
+          "showed_bps": 27.72,
+          "paid_bps": 5.03926
+        },
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 26.010432,
+          "paid_bps": 2.460258
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 25.371024,
+          "paid_bps": -2.556019
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 18.419016,
+          "paid_bps": 12.552238
+        }
+      ],
+      "median_showed_bps": 32.76,
+      "median_paid_bps": -0.16160850000000004
+    },
+    {
+      "date": "2026-05-04T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "ASTER",
+          "short": "hyperliquid",
+          "showed_bps": 98.28,
+          "paid_bps": 6.868899
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 16.612512,
+          "paid_bps": 1.242822
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 15.96,
+          "paid_bps": 16.470307
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 10.92,
+          "paid_bps": 7.146963
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 7.929096,
+          "paid_bps": -0.070631
+        },
+        {
+          "symbol": "XRP",
+          "short": "hyperliquid",
+          "showed_bps": 6.195504,
+          "paid_bps": -0.990487
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 5.956944,
+          "paid_bps": -12.247
+        },
+        {
+          "symbol": "WLFI",
+          "short": "lighter",
+          "showed_bps": 5.929392,
+          "paid_bps": -12.188974
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 5.88,
+          "paid_bps": 22.581221
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 4.482072,
+          "paid_bps": 2.906373
+        }
+      ],
+      "median_showed_bps": 7.0623000000000005,
+      "median_paid_bps": 2.0745975
+    },
+    {
+      "date": "2026-05-11T00:00+00:00",
+      "eligible": 24,
+      "picks": [
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 85.441272,
+          "paid_bps": 2.883576
+        },
+        {
+          "symbol": "WLFI",
+          "short": "hyperliquid",
+          "showed_bps": 83.884416,
+          "paid_bps": 9.710499
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 71.4,
+          "paid_bps": 1.959061
+        },
+        {
+          "symbol": "ASTER",
+          "short": "hyperliquid",
+          "showed_bps": 47.990376,
+          "paid_bps": 4.97285
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 41.092128,
+          "paid_bps": 0.134913
+        },
+        {
+          "symbol": "HYPE",
+          "short": "hyperliquid",
+          "showed_bps": 38.813544,
+          "paid_bps": -2.457781
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 27.72,
+          "paid_bps": 1.457926
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 21.022512,
+          "paid_bps": -8.295359
+        },
+        {
+          "symbol": "VVV",
+          "short": "hyperliquid",
+          "showed_bps": 18.373152,
+          "paid_bps": 8.137227
+        },
+        {
+          "symbol": "LIT",
+          "short": "hyperliquid",
+          "showed_bps": 11.602584,
+          "paid_bps": -20.573553
+        }
+      ],
+      "median_showed_bps": 39.952836000000005,
+      "median_paid_bps": 1.7084934999999999
+    },
+    {
+      "date": "2026-05-18T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "HYPE",
+          "short": "lighter",
+          "showed_bps": 50.653512,
+          "paid_bps": -1.573149
+        },
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 41.16,
+          "paid_bps": 21.103374
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 25.863264,
+          "paid_bps": 20.351426
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 17.170608,
+          "paid_bps": 12.64514
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 7.551096,
+          "paid_bps": 13.216705
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 3.531024,
+          "paid_bps": 4.171416
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 1.713432,
+          "paid_bps": 10.054572
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -7.41
+        },
+        {
+          "symbol": "ASTER",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 0.25639
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -1.876531
+        }
+      ],
+      "median_showed_bps": 5.54106,
+      "median_paid_bps": 7.1129940000000005
+    },
+    {
+      "date": "2026-05-25T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "NEAR",
+          "short": "lighter",
+          "showed_bps": 115.08,
+          "paid_bps": 32.723055
+        },
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 68.04,
+          "paid_bps": 18.874663
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 53.030376,
+          "paid_bps": 21.875585
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 36.409632,
+          "paid_bps": 1.372379
+        },
+        {
+          "symbol": "TAO",
+          "short": "lighter",
+          "showed_bps": 24.36,
+          "paid_bps": 39.849972
+        },
+        {
+          "symbol": "WLFI",
+          "short": "lighter",
+          "showed_bps": 21.548184,
+          "paid_bps": 2.991481
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 18.39012,
+          "paid_bps": 23.233268
+        },
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 18.129384,
+          "paid_bps": 22.873995
+        },
+        {
+          "symbol": "LINK",
+          "short": "lighter",
+          "showed_bps": 16.471392,
+          "paid_bps": -1.273612
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 5.384568,
+          "paid_bps": -9.12902
+        }
+      ],
+      "median_showed_bps": 22.954092,
+      "median_paid_bps": 20.375124
+    },
+    {
+      "date": "2026-06-01T00:00+00:00",
+      "eligible": 24,
+      "picks": [
+        {
+          "symbol": "VVV",
+          "short": "hyperliquid",
+          "showed_bps": 290.472168,
+          "paid_bps": 36.582637
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 237.72,
+          "paid_bps": 73.856499
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 20.287848,
+          "paid_bps": 23.775924
+        },
+        {
+          "symbol": "HYPE",
+          "short": "hyperliquid",
+          "showed_bps": 19.44852,
+          "paid_bps": 16.276987
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 19.195176,
+          "paid_bps": 13.015445
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 10.92,
+          "paid_bps": 0.18339
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 7.877352,
+          "paid_bps": 52.294351
+        },
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 5.88,
+          "paid_bps": 5.493916
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 2.246142
+        },
+        {
+          "symbol": "ASTER",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -0.398939
+        }
+      ],
+      "median_showed_bps": 15.057587999999999,
+      "median_paid_bps": 14.646215999999999
+    },
+    {
+      "date": "2026-06-08T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "ZEC",
+          "short": "hyperliquid",
+          "showed_bps": 184.459632,
+          "paid_bps": -31.938367
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 166.36704,
+          "paid_bps": -3.768297
+        },
+        {
+          "symbol": "BNB",
+          "short": "hyperliquid",
+          "showed_bps": 57.96,
+          "paid_bps": 2.137113
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 55.801368,
+          "paid_bps": -13.120157
+        },
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 28.036848,
+          "paid_bps": -12.205516
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 23.436168,
+          "paid_bps": -0.439162
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 23.399208,
+          "paid_bps": 22.011286
+        },
+        {
+          "symbol": "AAVE",
+          "short": "lighter",
+          "showed_bps": 15.878352,
+          "paid_bps": 4.86119
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 15.1956,
+          "paid_bps": 12.072716
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 9.3954,
+          "paid_bps": -22.543131
+        }
+      ],
+      "median_showed_bps": 25.736508,
+      "median_paid_bps": -2.1037295
+    },
+    {
+      "date": "2026-06-15T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 160.425888,
+          "paid_bps": 28.732044
+        },
+        {
+          "symbol": "TRUMP",
+          "short": "lighter",
+          "showed_bps": 90.231288,
+          "paid_bps": 22.364441
+        },
+        {
+          "symbol": "TAO",
+          "short": "hyperliquid",
+          "showed_bps": 69.826848,
+          "paid_bps": -1.192534
+        },
+        {
+          "symbol": "NEAR",
+          "short": "hyperliquid",
+          "showed_bps": 62.568072,
+          "paid_bps": 2.038406
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 47.88,
+          "paid_bps": 16.275357
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 31.08,
+          "paid_bps": 14.146949
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 11.415096,
+          "paid_bps": 0.2832
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 7.413168,
+          "paid_bps": 7.821765
+        },
+        {
+          "symbol": "AVAX",
+          "short": "lighter",
+          "showed_bps": 5.63388,
+          "paid_bps": 10.106359
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 4.2,
+          "paid_bps": 8.460549
+        }
+      ],
+      "median_showed_bps": 39.480000000000004,
+      "median_paid_bps": 9.283453999999999
+    },
+    {
+      "date": "2026-06-22T00:00+00:00",
+      "eligible": 23,
+      "picks": [
+        {
+          "symbol": "ZEC",
+          "short": "hyperliquid",
+          "showed_bps": 53.570328,
+          "paid_bps": 21.670437
+        },
+        {
+          "symbol": "NEAR",
+          "short": "lighter",
+          "showed_bps": 43.246056,
+          "paid_bps": -26.413286
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 31.603152,
+          "paid_bps": 32.614997
+        },
+        {
+          "symbol": "VVV",
+          "short": "hyperliquid",
+          "showed_bps": 26.826744,
+          "paid_bps": 44.168724
+        },
+        {
+          "symbol": "LINK",
+          "short": "lighter",
+          "showed_bps": 20.654088,
+          "paid_bps": -2.605163
+        },
+        {
+          "symbol": "AAVE",
+          "short": "lighter",
+          "showed_bps": 18.992064,
+          "paid_bps": 5.566653
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 17.64,
+          "paid_bps": -11.451786
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 16.93776,
+          "paid_bps": -26.518213
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 16.241904,
+          "paid_bps": 8.921256
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 15.770832,
+          "paid_bps": 3.750309
+        }
+      ],
+      "median_showed_bps": 19.823076,
+      "median_paid_bps": 4.658481
+    },
+    {
+      "date": "2026-06-29T00:00+00:00",
+      "eligible": 21,
+      "picks": [
+        {
+          "symbol": "XPL",
+          "short": "hyperliquid",
+          "showed_bps": 145.32,
+          "paid_bps": 27.082323
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 82.970328,
+          "paid_bps": -25.175832
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 44.52,
+          "paid_bps": -0.245935
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 35.70336,
+          "paid_bps": 6.275807
+        },
+        {
+          "symbol": "WLFI",
+          "short": "lighter",
+          "showed_bps": 35.432712,
+          "paid_bps": 2.925024
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 28.48692,
+          "paid_bps": 2.049169
+        },
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 21.0,
+          "paid_bps": -15.784184
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 12.3396,
+          "paid_bps": -9.215275
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 9.789696,
+          "paid_bps": -0.731643
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 9.24,
+          "paid_bps": -2.075785
+        }
+      ],
+      "median_showed_bps": 31.959816000000004,
+      "median_paid_bps": -0.48878900000000003
+    },
+    {
+      "date": "2026-07-06T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 52.765104,
+          "paid_bps": 1.862919
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 51.24,
+          "paid_bps": 27.287742
+        },
+        {
+          "symbol": "LTC",
+          "short": "hyperliquid",
+          "showed_bps": 47.88,
+          "paid_bps": 7.62
+        },
+        {
+          "symbol": "XPL",
+          "short": "hyperliquid",
+          "showed_bps": 15.96,
+          "paid_bps": 32.171152
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 1.484637
+        },
+        {
+          "symbol": "APT",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -10.2338
+        },
+        {
+          "symbol": "BNB",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 3.875006
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 6.37
+        },
+        {
+          "symbol": "ENA",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -7.988973
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 1.389152
+        }
+      ],
+      "median_showed_bps": 0.84,
+      "median_paid_bps": 2.8689625
+    },
+    {
+      "date": "2026-07-13T00:00+00:00",
+      "eligible": 24,
+      "picks": [
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 116.279184,
+          "paid_bps": 13.447316
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 91.56,
+          "paid_bps": 21.128532
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 74.54664,
+          "paid_bps": 15.725007
+        },
+        {
+          "symbol": "kBONK",
+          "short": "lighter",
+          "showed_bps": 51.871176,
+          "paid_bps": 127.413413
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 18.688488,
+          "paid_bps": 1.050356
+        },
+        {
+          "symbol": "XPL",
+          "short": "lighter",
+          "showed_bps": 12.367656,
+          "paid_bps": -6.031728
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 9.24,
+          "paid_bps": 7.778643
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 7.89096,
+          "paid_bps": -8.026604
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 4.689552,
+          "paid_bps": 18.986041
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 2.52,
+          "paid_bps": 0.734862
+        }
+      ],
+      "median_showed_bps": 15.528072,
+      "median_paid_bps": 10.6129795
+    },
+    {
+      "date": "2026-07-20T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "GRAM",
+          "short": "hyperliquid",
+          "showed_bps": 115.08,
+          "paid_bps": 5.61
+        },
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 48.206928,
+          "paid_bps": 41.666409
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 44.514792,
+          "paid_bps": 1.904244
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 35.014224,
+          "paid_bps": -10.131418
+        },
+        {
+          "symbol": "PUMP",
+          "short": "hyperliquid",
+          "showed_bps": 25.1454,
+          "paid_bps": -0.134082
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 15.96,
+          "paid_bps": 26.594434
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 7.468104,
+          "paid_bps": 48.060504
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 4.2,
+          "paid_bps": 11.308867
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 0.980616,
+          "paid_bps": -5.109019
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 12.056295
+        }
+      ],
+      "median_showed_bps": 20.5527,
+      "median_paid_bps": 8.4594335
+    },
+    {
+      "date": "2026-07-27T00:00+00:00",
+      "eligible": 24,
+      "picks": [
+        {
+          "symbol": "kSHIB",
+          "short": "lighter",
+          "showed_bps": 221.223744,
+          "paid_bps": 10.311814
+        },
+        {
+          "symbol": "kPEPE",
+          "short": "lighter",
+          "showed_bps": 163.8,
+          "paid_bps": -12.906231
+        },
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 55.712664,
+          "paid_bps": -8.096876
+        },
+        {
+          "symbol": "APT",
+          "short": "lighter",
+          "showed_bps": 43.656312,
+          "paid_bps": 39.512159
+        },
+        {
+          "symbol": "XRP",
+          "short": "hyperliquid",
+          "showed_bps": 28.90524,
+          "paid_bps": 2.419049
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 22.68,
+          "paid_bps": 1.310158
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 14.28,
+          "paid_bps": 20.497465
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 10.92,
+          "paid_bps": -2.329213
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 5.957616,
+          "paid_bps": 1.755744
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 4.810176,
+          "paid_bps": -15.160297
+        }
+      ],
+      "median_showed_bps": 25.79262,
+      "median_paid_bps": 1.532951
+    },
+    {
+      "date": "2026-08-03T00:00+00:00",
+      "eligible": 22,
+      "picks": [
+        {
+          "symbol": "KAITO",
+          "short": "hyperliquid",
+          "showed_bps": 174.70236,
+          "paid_bps": 87.558752
+        },
+        {
+          "symbol": "APT",
+          "short": "lighter",
+          "showed_bps": 90.386856,
+          "paid_bps": 16.835831
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 40.597872,
+          "paid_bps": 0.068183
+        },
+        {
+          "symbol": "WLD",
+          "short": "hyperliquid",
+          "showed_bps": 35.010024,
+          "paid_bps": -1.004398
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 34.652352,
+          "paid_bps": 11.179771
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 33.782952,
+          "paid_bps": 2.891781
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 30.51804,
+          "paid_bps": 1.146412
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 24.597048,
+          "paid_bps": 5.217945
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 4.2,
+          "paid_bps": 6.242718
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -4.151496
+        }
+      ],
+      "median_showed_bps": 34.217652,
+      "median_paid_bps": 4.054863
+    },
+    {
+      "date": "2026-08-10T00:00+00:00",
+      "eligible": 21,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 319.87284,
+          "paid_bps": 21.629138
+        },
+        {
+          "symbol": "APT",
+          "short": "lighter",
+          "showed_bps": 81.320064,
+          "paid_bps": 29.293321
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 32.76,
+          "paid_bps": -8.639743
+        },
+        {
+          "symbol": "HYPE",
+          "short": "lighter",
+          "showed_bps": 25.628568,
+          "paid_bps": -13.381579
+        },
+        {
+          "symbol": "BNB",
+          "short": "hyperliquid",
+          "showed_bps": 21.0,
+          "paid_bps": -4.849839
+        },
+        {
+          "symbol": "PUMP",
+          "short": "hyperliquid",
+          "showed_bps": 17.64,
+          "paid_bps": 13.638278
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 15.96,
+          "paid_bps": 11.725491
+        },
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 11.477592,
+          "paid_bps": -28.200143
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 8.398656,
+          "paid_bps": -5.425301
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 4.311552,
+          "paid_bps": -9.171629
+        }
+      ],
+      "median_showed_bps": 19.32,
+      "median_paid_bps": -5.13757
+    },
+    {
+      "date": "2026-08-17T00:00+00:00",
+      "eligible": 23,
+      "picks": [
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 76.543824,
+          "paid_bps": -6.362271
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 27.991152,
+          "paid_bps": 0.305347
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 26.72712,
+          "paid_bps": -21.007215
+        },
+        {
+          "symbol": "WLFI",
+          "short": "lighter",
+          "showed_bps": 23.312688,
+          "paid_bps": -24.374421
+        },
+        {
+          "symbol": "ETHFI",
+          "short": "lighter",
+          "showed_bps": 17.64,
+          "paid_bps": -3.325055
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 16.024176,
+          "paid_bps": -30.715221
+        },
+        {
+          "symbol": "PUMP",
+          "short": "hyperliquid",
+          "showed_bps": 14.28,
+          "paid_bps": 47.392342
+        },
+        {
+          "symbol": "LINK",
+          "short": "lighter",
+          "showed_bps": 11.269944,
+          "paid_bps": -33.894936
+        },
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 10.888248,
+          "paid_bps": -34.281964
+        },
+        {
+          "symbol": "ZEC",
+          "short": "lighter",
+          "showed_bps": 9.422784,
+          "paid_bps": -18.535502
+        }
+      ],
+      "median_showed_bps": 16.832088,
+      "median_paid_bps": -19.771358499999998
+    },
+    {
+      "date": "2026-08-24T00:00+00:00",
+      "eligible": 30,
+      "picks": [
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 124.91976,
+          "paid_bps": -18.551508
+        },
+        {
+          "symbol": "LIT",
+          "short": "hyperliquid",
+          "showed_bps": 122.651256,
+          "paid_bps": 2.857834
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 73.45548,
+          "paid_bps": -1.881436
+        },
+        {
+          "symbol": "UNI",
+          "short": "hyperliquid",
+          "showed_bps": 55.991208,
+          "paid_bps": 2.301005
+        },
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 54.510456,
+          "paid_bps": -14.692127
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 53.765376,
+          "paid_bps": 12.575158
+        },
+        {
+          "symbol": "MON",
+          "short": "lighter",
+          "showed_bps": 52.048752,
+          "paid_bps": 9.882144
+        },
+        {
+          "symbol": "PUMP",
+          "short": "hyperliquid",
+          "showed_bps": 51.226896,
+          "paid_bps": 4.038078
+        },
+        {
+          "symbol": "BNB",
+          "short": "hyperliquid",
+          "showed_bps": 49.909104,
+          "paid_bps": 1.442653
+        },
+        {
+          "symbol": "APT",
+          "short": "lighter",
+          "showed_bps": 46.2,
+          "paid_bps": -41.126846
+        }
+      ],
+      "median_showed_bps": 54.137916000000004,
+      "median_paid_bps": 1.871829
+    },
+    {
+      "date": "2026-08-31T00:00+00:00",
+      "eligible": 26,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 93.687216,
+          "paid_bps": -8.608162
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 89.648496,
+          "paid_bps": 7.194285
+        },
+        {
+          "symbol": "TRUMP",
+          "short": "lighter",
+          "showed_bps": 82.837608,
+          "paid_bps": 21.228862
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 65.721264,
+          "paid_bps": -5.49702
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 64.24824,
+          "paid_bps": -5.119754
+        },
+        {
+          "symbol": "XRP",
+          "short": "hyperliquid",
+          "showed_bps": 34.44,
+          "paid_bps": 4.806175
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 26.192712,
+          "paid_bps": -3.911048
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 23.602488,
+          "paid_bps": -12.869486
+        },
+        {
+          "symbol": "CASHCAT",
+          "short": "lighter",
+          "showed_bps": 22.68,
+          "paid_bps": 18.833304
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 22.28688,
+          "paid_bps": 27.481565
+        }
+      ],
+      "median_showed_bps": 49.34412,
+      "median_paid_bps": 0.4475634999999998
+    },
+    {
+      "date": "2026-09-07T00:00+00:00",
+      "eligible": 30,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 194.49864,
+          "paid_bps": -6.564688
+        },
+        {
+          "symbol": "TAO",
+          "short": "hyperliquid",
+          "showed_bps": 182.87136,
+          "paid_bps": 0.463437
+        },
+        {
+          "symbol": "PONS",
+          "short": "lighter",
+          "showed_bps": 152.04,
+          "paid_bps": 88.290502
+        },
+        {
+          "symbol": "ETHFI",
+          "short": "lighter",
+          "showed_bps": 145.32,
+          "paid_bps": 31.920484
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 96.061728,
+          "paid_bps": 10.989165
+        },
+        {
+          "symbol": "NEAR",
+          "short": "lighter",
+          "showed_bps": 91.56,
+          "paid_bps": 34.468146
+        },
+        {
+          "symbol": "ENA",
+          "short": "hyperliquid",
+          "showed_bps": 74.628624,
+          "paid_bps": 0.285207
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 62.197632,
+          "paid_bps": 10.879816
+        },
+        {
+          "symbol": "ZEC",
+          "short": "lighter",
+          "showed_bps": 56.28,
+          "paid_bps": 3.205102
+        },
+        {
+          "symbol": "GRAM",
+          "short": "lighter",
+          "showed_bps": 44.44692,
+          "paid_bps": -6.013225
+        }
+      ],
+      "median_showed_bps": 93.81086400000001,
+      "median_paid_bps": 7.042459
+    },
+    {
+      "date": "2026-09-14T00:00+00:00",
+      "eligible": 27,
+      "picks": [
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 80.746848,
+          "paid_bps": 2.351509
+        },
+        {
+          "symbol": "XRP",
+          "short": "hyperliquid",
+          "showed_bps": 52.92,
+          "paid_bps": 13.154369
+        },
+        {
+          "symbol": "ASTER",
+          "short": "lighter",
+          "showed_bps": 37.559592,
+          "paid_bps": -5.623829
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 37.26408,
+          "paid_bps": 10.216317
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 29.944656,
+          "paid_bps": 3.605071
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 21.0,
+          "paid_bps": 2.097509
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 19.32,
+          "paid_bps": 7.61676
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 18.967704,
+          "paid_bps": 1.146422
+        },
+        {
+          "symbol": "XPL",
+          "short": "lighter",
+          "showed_bps": 13.952568,
+          "paid_bps": -43.994262
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 8.03208,
+          "paid_bps": 24.426764
+        }
+      ],
+      "median_showed_bps": 25.472327999999997,
+      "median_paid_bps": 2.9782900000000003
+    },
+    {
+      "date": "2026-09-21T00:00+00:00",
+      "eligible": 32,
+      "picks": [
+        {
+          "symbol": "USELESS",
+          "short": "hyperliquid",
+          "showed_bps": 190.351056,
+          "paid_bps": 62.862539
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 171.273816,
+          "paid_bps": 14.480407
+        },
+        {
+          "symbol": "ZEC",
+          "short": "hyperliquid",
+          "showed_bps": 117.019056,
+          "paid_bps": -0.858615
+        },
+        {
+          "symbol": "XPL",
+          "short": "hyperliquid",
+          "showed_bps": 108.36,
+          "paid_bps": 87.399043
+        },
+        {
+          "symbol": "LTC",
+          "short": "hyperliquid",
+          "showed_bps": 85.605576,
+          "paid_bps": 15.400824
+        },
+        {
+          "symbol": "SUI",
+          "short": "hyperliquid",
+          "showed_bps": 77.597856,
+          "paid_bps": 19.829628
+        },
+        {
+          "symbol": "NEAR",
+          "short": "hyperliquid",
+          "showed_bps": 74.812416,
+          "paid_bps": -23.680713
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 69.29832,
+          "paid_bps": -1.174016
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 63.689136,
+          "paid_bps": 22.776303
+        },
+        {
+          "symbol": "PONS",
+          "short": "lighter",
+          "showed_bps": 60.273864,
+          "paid_bps": 43.589719
+        }
+      ],
+      "median_showed_bps": 81.601716,
+      "median_paid_bps": 17.615226
+    },
+    {
+      "date": "2026-09-28T00:00+00:00",
+      "eligible": 37,
+      "picks": [
+        {
+          "symbol": "JUP",
+          "short": "hyperliquid",
+          "showed_bps": 166.59216,
+          "paid_bps": -3.423275
+        },
+        {
+          "symbol": "PUMP",
+          "short": "hyperliquid",
+          "showed_bps": 75.13716,
+          "paid_bps": 15.110394
+        },
+        {
+          "symbol": "ONDO",
+          "short": "lighter",
+          "showed_bps": 74.950848,
+          "paid_bps": 1.725206
+        },
+        {
+          "symbol": "LDO",
+          "short": "lighter",
+          "showed_bps": 69.72,
+          "paid_bps": 5.141217
+        },
+        {
+          "symbol": "ZEC",
+          "short": "lighter",
+          "showed_bps": 64.68,
+          "paid_bps": 9.304634
+        },
+        {
+          "symbol": "GRAM",
+          "short": "hyperliquid",
+          "showed_bps": 58.906176,
+          "paid_bps": -15.002903
+        },
+        {
+          "symbol": "NEAR",
+          "short": "lighter",
+          "showed_bps": 50.034264,
+          "paid_bps": 9.748526
+        },
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 36.12,
+          "paid_bps": 29.2982
+        },
+        {
+          "symbol": "AERO",
+          "short": "hyperliquid",
+          "showed_bps": 35.842296,
+          "paid_bps": -1.293949
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 27.72,
+          "paid_bps": 19.140429
+        }
+      ],
+      "median_showed_bps": 61.793088000000004,
+      "median_paid_bps": 7.2229255000000006
+    },
+    {
+      "date": "2026-10-05T00:00+00:00",
+      "eligible": 31,
+      "picks": [
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 104.485584,
+          "paid_bps": 16.639571
+        },
+        {
+          "symbol": "PONS",
+          "short": "lighter",
+          "showed_bps": 83.188224,
+          "paid_bps": -14.353504
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 81.48,
+          "paid_bps": 3.55079
+        },
+        {
+          "symbol": "AERO",
+          "short": "hyperliquid",
+          "showed_bps": 44.587536,
+          "paid_bps": -4.297665
+        },
+        {
+          "symbol": "GRAM",
+          "short": "lighter",
+          "showed_bps": 34.44,
+          "paid_bps": 0.758689
+        },
+        {
+          "symbol": "VVV",
+          "short": "lighter",
+          "showed_bps": 31.08,
+          "paid_bps": -18.840126
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 29.819496,
+          "paid_bps": 8.593552
+        },
+        {
+          "symbol": "GRASS",
+          "short": "hyperliquid",
+          "showed_bps": 29.780016,
+          "paid_bps": -6.584508
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 26.04,
+          "paid_bps": 4.829216
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 21.0,
+          "paid_bps": 10.621831
+        }
+      ],
+      "median_showed_bps": 32.76,
+      "median_paid_bps": 2.1547395
+    },
+    {
+      "date": "2026-10-12T00:00+00:00",
+      "eligible": 30,
+      "picks": [
+        {
+          "symbol": "GRASS",
+          "short": "hyperliquid",
+          "showed_bps": 118.963152,
+          "paid_bps": 3.933558
+        },
+        {
+          "symbol": "XPL",
+          "short": "hyperliquid",
+          "showed_bps": 52.92,
+          "paid_bps": 24.985244
+        },
+        {
+          "symbol": "XRP",
+          "short": "hyperliquid",
+          "showed_bps": 41.16,
+          "paid_bps": 7.098014
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 36.12,
+          "paid_bps": 15.545548
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 34.44,
+          "paid_bps": 19.550384
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 31.08,
+          "paid_bps": -10.351903
+        },
+        {
+          "symbol": "GRAM",
+          "short": "lighter",
+          "showed_bps": 29.4,
+          "paid_bps": 4.375869
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 17.64,
+          "paid_bps": 6.249772
+        },
+        {
+          "symbol": "HYPE",
+          "short": "hyperliquid",
+          "showed_bps": 15.96,
+          "paid_bps": 8.34155
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 9.62976,
+          "paid_bps": -0.305159
+        }
+      ],
+      "median_showed_bps": 32.76,
+      "median_paid_bps": 6.673893
+    },
+    {
+      "date": "2026-10-19T00:00+00:00",
+      "eligible": 25,
+      "picks": [
+        {
+          "symbol": "PAXG",
+          "short": "hyperliquid",
+          "showed_bps": 64.68,
+          "paid_bps": 25.168517
+        },
+        {
+          "symbol": "GRAM",
+          "short": "lighter",
+          "showed_bps": 61.24776,
+          "paid_bps": 22.787792
+        },
+        {
+          "symbol": "LIT",
+          "short": "hyperliquid",
+          "showed_bps": 56.28,
+          "paid_bps": -1.191118
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 32.515056,
+          "paid_bps": 6.585055
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 28.244496,
+          "paid_bps": 0.752462
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 22.68,
+          "paid_bps": -4.818252
+        },
+        {
+          "symbol": "HYPE",
+          "short": "lighter",
+          "showed_bps": 20.624016,
+          "paid_bps": 0.44998
+        },
+        {
+          "symbol": "XPL",
+          "short": "hyperliquid",
+          "showed_bps": 19.32,
+          "paid_bps": -10.885067
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 17.64,
+          "paid_bps": 33.464118
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 10.92,
+          "paid_bps": 10.119042
+        }
+      ],
+      "median_showed_bps": 25.462248000000002,
+      "median_paid_bps": 3.6687585
+    },
+    {
+      "date": "2026-10-26T00:00+00:00",
+      "eligible": 25,
+      "picks": [
+        {
+          "symbol": "GRAM",
+          "short": "lighter",
+          "showed_bps": 108.329256,
+          "paid_bps": 12.411419
+        },
+        {
+          "symbol": "AVAX",
+          "short": "hyperliquid",
+          "showed_bps": 40.589976,
+          "paid_bps": 8.979627
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 33.581016,
+          "paid_bps": 2.271092
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 21.47796,
+          "paid_bps": 1.128543
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 14.063952,
+          "paid_bps": 6.631978
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 11.86836,
+          "paid_bps": 1.654935
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 11.731104,
+          "paid_bps": -1.561124
+        },
+        {
+          "symbol": "SUI",
+          "short": "lighter",
+          "showed_bps": 10.815168,
+          "paid_bps": -4.902645
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 10.244136,
+          "paid_bps": 1.992524
+        },
+        {
+          "symbol": "HYPE",
+          "short": "lighter",
+          "showed_bps": 8.850912,
+          "paid_bps": -26.376111
+        }
+      ],
+      "median_showed_bps": 12.966156,
+      "median_paid_bps": 1.8237295
+    },
+    {
+      "date": "2026-11-02T00:00+00:00",
+      "eligible": 23,
+      "picks": [
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 96.280632,
+          "paid_bps": 2.867102
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 90.373416,
+          "paid_bps": 7.969005
+        },
+        {
+          "symbol": "NEAR",
+          "short": "hyperliquid",
+          "showed_bps": 39.48,
+          "paid_bps": -1.166858
+        },
+        {
+          "symbol": "TRX",
+          "short": "lighter",
+          "showed_bps": 27.859608,
+          "paid_bps": -20.172311
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 14.408688,
+          "paid_bps": 3.263748
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 18.786654
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -9.821738
+        },
+        {
+          "symbol": "BNB",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": 3.651723
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -0.475212
+        },
+        {
+          "symbol": "ENA",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -0.397381
+        }
+      ],
+      "median_showed_bps": 7.624344,
+      "median_paid_bps": 1.2348605
+    },
+    {
+      "date": "2026-11-09T00:00+00:00",
+      "eligible": 21,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 310.51356,
+          "paid_bps": 158.968501
+        },
+        {
+          "symbol": "XPL",
+          "short": "lighter",
+          "showed_bps": 120.182328,
+          "paid_bps": 8.001263
+        },
+        {
+          "symbol": "PUMP",
+          "short": "lighter",
+          "showed_bps": 83.13312,
+          "paid_bps": 9.019912
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 73.74444,
+          "paid_bps": 25.432347
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 67.368168,
+          "paid_bps": 7.830138
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 65.78376,
+          "paid_bps": 9.281891
+        },
+        {
+          "symbol": "NEAR",
+          "short": "hyperliquid",
+          "showed_bps": 56.028168,
+          "paid_bps": 1.62189
+        },
+        {
+          "symbol": "ZEC",
+          "short": "hyperliquid",
+          "showed_bps": 50.349936,
+          "paid_bps": 1.297014
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 47.76408,
+          "paid_bps": 4.602975
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 33.690888,
+          "paid_bps": 12.481501
+        }
+      ],
+      "median_showed_bps": 66.575964,
+      "median_paid_bps": 8.5105875
+    },
+    {
+      "date": "2026-11-16T00:00+00:00",
+      "eligible": 21,
+      "picks": [
+        {
+          "symbol": "VVV",
+          "short": "lighter",
+          "showed_bps": 128.52,
+          "paid_bps": 81.307913
+        },
+        {
+          "symbol": "GRAM",
+          "short": "lighter",
+          "showed_bps": 112.06524,
+          "paid_bps": 24.936533
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 71.587488,
+          "paid_bps": 9.963906
+        },
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 37.8,
+          "paid_bps": -4.998919
+        },
+        {
+          "symbol": "AVAX",
+          "short": "lighter",
+          "showed_bps": 22.72956,
+          "paid_bps": 22.937809
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 20.594112,
+          "paid_bps": 30.804909
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 17.05368,
+          "paid_bps": 9.694096
+        },
+        {
+          "symbol": "ENA",
+          "short": "lighter",
+          "showed_bps": 13.627824,
+          "paid_bps": 1.28091
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 12.810168,
+          "paid_bps": -2.763486
+        },
+        {
+          "symbol": "AAVE",
+          "short": "lighter",
+          "showed_bps": 9.1728,
+          "paid_bps": -13.68437
+        }
+      ],
+      "median_showed_bps": 21.661836,
+      "median_paid_bps": 9.829001
+    },
+    {
+      "date": "2026-11-23T00:00+00:00",
+      "eligible": 19,
+      "picks": [
+        {
+          "symbol": "VVV",
+          "short": "lighter",
+          "showed_bps": 126.84,
+          "paid_bps": 9.708447
+        },
+        {
+          "symbol": "AVAX",
+          "short": "lighter",
+          "showed_bps": 71.31516,
+          "paid_bps": 5.14023
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 60.647832,
+          "paid_bps": 20.997614
+        },
+        {
+          "symbol": "LINK",
+          "short": "hyperliquid",
+          "showed_bps": 53.053728,
+          "paid_bps": 8.651336
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 41.270376,
+          "paid_bps": 3.013331
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 33.574464,
+          "paid_bps": 23.291569
+        },
+        {
+          "symbol": "SOL",
+          "short": "hyperliquid",
+          "showed_bps": 33.036024,
+          "paid_bps": 8.121873
+        },
+        {
+          "symbol": "AAVE",
+          "short": "lighter",
+          "showed_bps": 26.141808,
+          "paid_bps": -5.520692
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 22.182888,
+          "paid_bps": -10.71448
+        },
+        {
+          "symbol": "HYPE",
+          "short": "hyperliquid",
+          "showed_bps": 19.32,
+          "paid_bps": 2.996362
+        }
+      ],
+      "median_showed_bps": 37.42242,
+      "median_paid_bps": 6.6310515
+    },
+    {
+      "date": "2026-11-30T00:00+00:00",
+      "eligible": 19,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 63.80472,
+          "paid_bps": 20.234307
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 49.038192,
+          "paid_bps": 7.416656
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 41.16,
+          "paid_bps": 3.842157
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 24.51708,
+          "paid_bps": -7.811134
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 17.169264,
+          "paid_bps": -0.555677
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 14.539224,
+          "paid_bps": 7.756007
+        },
+        {
+          "symbol": "WLD",
+          "short": "lighter",
+          "showed_bps": 9.57852,
+          "paid_bps": 7.252466
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 6.93252,
+          "paid_bps": 2.483803
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 4.420416,
+          "paid_bps": 8.560549
+        },
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 2.303112,
+          "paid_bps": 1.58646
+        }
+      ],
+      "median_showed_bps": 15.854244,
+      "median_paid_bps": 5.5473115
+    },
+    {
+      "date": "2026-12-07T00:00+00:00",
+      "eligible": 18,
+      "picks": [
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 146.099856,
+          "paid_bps": -182.962913
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 81.3414,
+          "paid_bps": 8.20865
+        },
+        {
+          "symbol": "AAVE",
+          "short": "lighter",
+          "showed_bps": 46.889808,
+          "paid_bps": -16.447485
+        },
+        {
+          "symbol": "ZRO",
+          "short": "lighter",
+          "showed_bps": 36.937488,
+          "paid_bps": -9.775965
+        },
+        {
+          "symbol": "VVV",
+          "short": "lighter",
+          "showed_bps": 34.44,
+          "paid_bps": 4.629578
+        },
+        {
+          "symbol": "ADA",
+          "short": "hyperliquid",
+          "showed_bps": 28.595112,
+          "paid_bps": -24.88692
+        },
+        {
+          "symbol": "XRP",
+          "short": "hyperliquid",
+          "showed_bps": 20.600664,
+          "paid_bps": -7.275882
+        },
+        {
+          "symbol": "WLD",
+          "short": "hyperliquid",
+          "showed_bps": 11.898768,
+          "paid_bps": 29.387618
+        },
+        {
+          "symbol": "ETH",
+          "short": "hyperliquid",
+          "showed_bps": 7.2114,
+          "paid_bps": -0.111564
+        },
+        {
+          "symbol": "PAXG",
+          "short": "lighter",
+          "showed_bps": 4.276272,
+          "paid_bps": -4.134291
+        }
+      ],
+      "median_showed_bps": 31.517556,
+      "median_paid_bps": -5.7050865
+    },
+    {
+      "date": "2026-12-14T00:00+00:00",
+      "eligible": 17,
+      "picks": [
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 112.410312,
+          "paid_bps": 42.910733
+        },
+        {
+          "symbol": "XMR",
+          "short": "lighter",
+          "showed_bps": 95.696832,
+          "paid_bps": -27.249334
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 47.551224,
+          "paid_bps": 16.909346
+        },
+        {
+          "symbol": "XRP",
+          "short": "lighter",
+          "showed_bps": 25.462416,
+          "paid_bps": 2.465303
+        },
+        {
+          "symbol": "BTC",
+          "short": "hyperliquid",
+          "showed_bps": 25.437888,
+          "paid_bps": 2.131303
+        },
+        {
+          "symbol": "LIT",
+          "short": "lighter",
+          "showed_bps": 25.317432,
+          "paid_bps": 15.532626
+        },
+        {
+          "symbol": "ZRO",
+          "short": "hyperliquid",
+          "showed_bps": 21.0,
+          "paid_bps": 3.486919
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 11.934552,
+          "paid_bps": 4.072843
+        },
+        {
+          "symbol": "NEAR",
+          "short": "lighter",
+          "showed_bps": 5.502168,
+          "paid_bps": 0.353528
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 3.509856,
+          "paid_bps": 0.701622
+        }
+      ],
+      "median_showed_bps": 25.37766,
+      "median_paid_bps": 2.976111
+    },
+    {
+      "date": "2026-12-21T00:00+00:00",
+      "eligible": 17,
+      "picks": [
+        {
+          "symbol": "AAVE",
+          "short": "hyperliquid",
+          "showed_bps": 59.80128,
+          "paid_bps": 13.870157
+        },
+        {
+          "symbol": "SOL",
+          "short": "lighter",
+          "showed_bps": 32.890536,
+          "paid_bps": 3.751797
+        },
+        {
+          "symbol": "BTC",
+          "short": "lighter",
+          "showed_bps": 23.77032,
+          "paid_bps": 2.200264
+        },
+        {
+          "symbol": "XMR",
+          "short": "hyperliquid",
+          "showed_bps": 19.32,
+          "paid_bps": 48.906917
+        },
+        {
+          "symbol": "ADA",
+          "short": "lighter",
+          "showed_bps": 13.679232,
+          "paid_bps": 36.984165
+        },
+        {
+          "symbol": "ETH",
+          "short": "lighter",
+          "showed_bps": 8.203776,
+          "paid_bps": 7.533726
+        },
+        {
+          "symbol": "BNB",
+          "short": "lighter",
+          "showed_bps": 5.485872,
+          "paid_bps": 3.97638
+        },
+        {
+          "symbol": "XRP",
+          "short": "hyperliquid",
+          "showed_bps": 2.851968,
+          "paid_bps": -4.876249
+        },
+        {
+          "symbol": "ENA",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -0.824855
+        },
+        {
+          "symbol": "HYPE",
+          "short": "hyperliquid",
+          "showed_bps": 0.84,
+          "paid_bps": -0.614047
+        }
+      ],
+      "median_showed_bps": 10.941504,
+      "median_paid_bps": 3.8640885
+    }
+  ],
+  "venue_requests": 4510,
+  "archive_requests": 1608,
+  "estimated_credits": 1608,
+  "runtime_seconds": 5460.348,
+  "usage": "1,608 API pages, about 1,608 credits from an empty cache"
+}
