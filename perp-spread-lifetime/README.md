@@ -19,7 +19,11 @@ BTC's share after the fee to open ranged from 0.11% on December 23 to 1.31% on D
 | SOL | 0.69% | 0.36% | 0.10% |
 | HYPE | 73.25% | 55.21% | not enough depth |
 
-**HYPE usually traded higher on Lighter.** Lighter was the venue to sell on in all but 4 of the 320,757 seconds behind the 55%. The script also takes off the average midpoint difference between the venues over the previous five minutes, in basis points and with its sign. That leaves 0.02% for HYPE, and 0.02% to 0.05% for BTC, ETH and SOL, as shares of the priced seconds with enough history for the average.
+**HYPE usually had a higher quoted price on Lighter.** Hyperliquid [quotes its HYPE oracle price in USDC](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications) and its BTC, ETH and SOL oracle prices in USDT. On Coinbase, one USDT averaged 0.9991 USDC across 166 hourly closes that week. At that rate, the same HYPE price is a slightly higher number in USDT than in USDC.
+
+Across 168 hours, Lighter's HYPE index averaged 0.07% above Hyperliquid's oracle price and 0.008% below the OKX HYPE-USDT index. For BTC, ETH and SOL, Lighter's index averaged less than 0.01% below Hyperliquid's oracle price.
+
+The script compares order book prices as quoted, without converting currencies. Lighter was the venue to sell on in all but 4 of the 320,757 seconds behind the 55%. The script also takes off the average midpoint difference between the venues over the previous five minutes, in basis points and with its sign. That leaves 0.02% for HYPE, and 0.02% to 0.05% for BTC, ETH and SOL, as shares of the priced seconds with enough history for the average.
 
 ## How long they last
 
@@ -48,7 +52,7 @@ It writes `summary.json` and both charts to `output/`, replacing the ones on thi
 ```bash
 python spread_lifetime.py --day 2026-12-23 --coins BTC ETH SOL HYPE
 python spread_lifetime.py --hl-fee-bps 3.5 --lighter-fee-bps 2.8
-python spread_lifetime.py --published       # every figure on this page, about 12,200 credits
+python spread_lifetime.py --published       # reproduce the order book study and both charts, about 12,200 credits
 ```
 
 - `--day`: a UTC day that has ended. Default yesterday.
